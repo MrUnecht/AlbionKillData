@@ -3,8 +3,8 @@
     "fightSize": "2vs2",
     "minIP": 1300,
     "maxIPDiff": 300,
-    "totalKills": 90,
-    "totalWeapons": 54,
+    "totalKills": 91,
+    "totalWeapons": 55,
     "weapons": {
         "Bloodmoon Staff": {
             "name": "Bloodmoon Staff",
@@ -233,6 +233,48 @@
                     "winrate": 100.0,
                     "killerAvgIP": 1368.79,
                     "victimAvgIP": 1494.29,
+                    "gearUses": {
+                        "Head": {
+                            "Helmet of Valor": 1
+                        },
+                        "Armor": {
+                            "Knight Armor": 1
+                        },
+                        "Shoes": {
+                            "Hunter Shoes": 1
+                        },
+                        "Cape": {
+                            "Undead Cape": 1
+                        },
+                        "Potion": {
+                            "Minor Hellfire Potion": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Helmet of Valor": "https://render.albiononline.com/v1/item/T8_HEAD_PLATE_AVALON.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Knight Armor": "https://render.albiononline.com/v1/item/T8_ARMOR_PLATE_SET2.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Hunter Shoes": "https://render.albiononline.com/v1/item/T8_SHOES_LEATHER_SET2.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Undead Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_UNDEAD.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Minor Hellfire Potion": "https://render.albiononline.com/v1/item/T8_POTION_LAVA.png?quality=1&size=128"
+                        }
+                    }
+                },
+                "Great Hammer": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1549.23,
+                    "victimAvgIP": 1328.74,
                     "gearUses": {
                         "Head": {
                             "Helmet of Valor": 1
@@ -4859,6 +4901,22 @@
                     "winrate": 0.0,
                     "killerAvgIP": 1428.95,
                     "victimAvgIP": 1614.05,
+                    "gearUses": {},
+                    "gearImages": {}
+                }
+            }
+        },
+        "Great Hammer": {
+            "name": "Great Hammer",
+            "image": "https://render.albiononline.com/v1/item/T8_2H_HAMMER.png?quality=1&size=128",
+            "matchups": {
+                "Grailseeker": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1328.74,
+                    "victimAvgIP": 1549.23,
                     "gearUses": {},
                     "gearImages": {}
                 }

@@ -3,8 +3,8 @@
     "fightSize": "others",
     "minIP": 1500,
     "maxIPDiff": 200,
-    "totalKills": 31,
-    "totalWeapons": 39,
+    "totalKills": 32,
+    "totalWeapons": 41,
     "weapons": {
         "Infernal Scythe": {
             "name": "Infernal Scythe",
@@ -1997,6 +1997,76 @@
                             "Minor Gigantify Potion": "https://render.albiononline.com/v1/item/T7_POTION_REVIVE.png?quality=1&size=128"
                         }
                     }
+                }
+            }
+        },
+        "Grailseeker": {
+            "name": "Grailseeker",
+            "image": "https://render.albiononline.com/v1/item/T8_2H_QUARTERSTAFF_AVALON.png?quality=1&size=128",
+            "matchups": {
+                "Infinity Blade": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1582.72,
+                    "victimAvgIP": 1539.07,
+                    "gearUses": {
+                        "Head": {
+                            "Helmet of Valor": 1
+                        },
+                        "Armor": {
+                            "Graveguard Armor": 1
+                        },
+                        "Shoes": {
+                            "Hunter Shoes": 1
+                        },
+                        "Cape": {
+                            "Demon Cape": 1
+                        },
+                        "Potion": {
+                            "Invisibility Potion": 1
+                        },
+                        "Food": {
+                            "Avalonian Goat Sandwich": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Helmet of Valor": "https://render.albiononline.com/v1/item/T8_HEAD_PLATE_AVALON.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Graveguard Armor": "https://render.albiononline.com/v1/item/T8_ARMOR_PLATE_UNDEAD.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Hunter Shoes": "https://render.albiononline.com/v1/item/T8_SHOES_LEATHER_SET2.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Demon Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_DEMON.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Invisibility Potion": "https://render.albiononline.com/v1/item/T8_POTION_CLEANSE.png?quality=1&size=128"
+                        },
+                        "Food": {
+                            "Avalonian Goat Sandwich": "https://render.albiononline.com/v1/item/T8_MEAL_SANDWICH_AVALON.png?quality=1&size=128"
+                        }
+                    }
+                }
+            }
+        },
+        "Infinity Blade": {
+            "name": "Infinity Blade",
+            "image": "https://render.albiononline.com/v1/item/T8_MAIN_SWORD_CRYSTAL.png?quality=1&size=128",
+            "matchups": {
+                "Grailseeker": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1539.07,
+                    "victimAvgIP": 1582.72,
+                    "gearUses": {},
+                    "gearImages": {}
                 }
             }
         }
