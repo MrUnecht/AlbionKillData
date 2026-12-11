@@ -3,8 +3,8 @@
     "fightSize": "2vs2",
     "minIP": 1400,
     "maxIPDiff": 0,
-    "totalKills": 32,
-    "totalWeapons": 34,
+    "totalKills": 33,
+    "totalWeapons": 35,
     "weapons": {
         "Evensong": {
             "name": "Evensong",
@@ -1797,6 +1797,42 @@
                     "victimAvgIP": 1473.99,
                     "gearUses": {},
                     "gearImages": {}
+                },
+                "Ironroot Staff": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1422.96,
+                    "victimAvgIP": 1550.02,
+                    "gearUses": {
+                        "Head": {
+                            "Mage Cowl": 1
+                        },
+                        "Armor": {
+                            "Fiend Robe": 1
+                        },
+                        "Shoes": {
+                            "Mercenary Shoes": 1
+                        },
+                        "Cape": {
+                            "Caerleon Cape": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Mage Cowl": "https://render.albiononline.com/v1/item/T8_HEAD_CLOTH_SET3.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Fiend Robe": "https://render.albiononline.com/v1/item/T8_ARMOR_CLOTH_HELL.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Mercenary Shoes": "https://render.albiononline.com/v1/item/T8_SHOES_LEATHER_SET1.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Caerleon Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_FW_CAERLEON.png?quality=1&size=128"
+                        }
+                    }
                 }
             }
         },
@@ -2019,6 +2055,22 @@
                     "winrate": 0.0,
                     "killerAvgIP": 1532.93,
                     "victimAvgIP": 1529.01,
+                    "gearUses": {},
+                    "gearImages": {}
+                }
+            }
+        },
+        "Ironroot Staff": {
+            "name": "Ironroot Staff",
+            "image": "https://render.albiononline.com/v1/item/T8_MAIN_NATURESTAFF_AVALON.png?quality=1&size=128",
+            "matchups": {
+                "Prowling Staff": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1550.02,
+                    "victimAvgIP": 1422.96,
                     "gearUses": {},
                     "gearImages": {}
                 }
