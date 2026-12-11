@@ -3,7 +3,72 @@
     "fightSize": "1vs1",
     "minIP": 1300,
     "maxIPDiff": 300,
-    "totalKills": 0,
-    "totalWeapons": 0,
-    "weapons": {}
+    "totalKills": 1,
+    "totalWeapons": 2,
+    "weapons": {
+        "Hellfire Hands": {
+            "name": "Hellfire Hands",
+            "image": "https://render.albiononline.com/v1/item/T8_2H_KNUCKLES_HELL.png?quality=1&size=128",
+            "matchups": {
+                "Greataxe": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1391.09,
+                    "victimAvgIP": 1579.43,
+                    "gearUses": {
+                        "Head": {
+                            "Harvester Cap": 1
+                        },
+                        "Armor": {
+                            "Cleric Robe": 1
+                        },
+                        "Shoes": {
+                            "Hellion Shoes": 1
+                        },
+                        "Cape": {
+                            "Morgana Cape": 1
+                        },
+                        "Food": {
+                            "Goat Stew": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Harvester Cap": "https://render.albiononline.com/v1/item/T8_HEAD_GATHERER_FIBER.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Cleric Robe": "https://render.albiononline.com/v1/item/T8_ARMOR_CLOTH_SET2.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Hellion Shoes": "https://render.albiononline.com/v1/item/T8_SHOES_LEATHER_HELL.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Morgana Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_MORGANA.png?quality=1&size=128"
+                        },
+                        "Food": {
+                            "Goat Stew": "https://render.albiononline.com/v1/item/T8_MEAL_STEW.png?quality=1&size=128"
+                        }
+                    }
+                }
+            }
+        },
+        "Greataxe": {
+            "name": "Greataxe",
+            "image": "https://render.albiononline.com/v1/item/T8_2H_AXE.png?quality=1&size=128",
+            "matchups": {
+                "Hellfire Hands": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1579.43,
+                    "victimAvgIP": 1391.09,
+                    "gearUses": {},
+                    "gearImages": {}
+                }
+            }
+        }
+    }
 }

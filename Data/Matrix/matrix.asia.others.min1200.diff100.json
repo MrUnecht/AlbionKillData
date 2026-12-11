@@ -3,8 +3,8 @@
     "fightSize": "others",
     "minIP": 1200,
     "maxIPDiff": 100,
-    "totalKills": 2,
-    "totalWeapons": 4,
+    "totalKills": 3,
+    "totalWeapons": 5,
     "weapons": {
         "Dawnsong": {
             "name": "Dawnsong",
@@ -137,6 +137,70 @@
                     "victimAvgIP": 1380.9,
                     "gearUses": {},
                     "gearImages": {}
+                },
+                "Evensong": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1268.78,
+                    "victimAvgIP": 1309.43,
+                    "gearUses": {},
+                    "gearImages": {}
+                }
+            }
+        },
+        "Evensong": {
+            "name": "Evensong",
+            "image": "https://render.albiononline.com/v1/item/T8_2H_ARCANE_RINGPAIR_AVALON.png?quality=1&size=128",
+            "matchups": {
+                "Dual Swords": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1309.43,
+                    "victimAvgIP": 1268.78,
+                    "gearUses": {
+                        "Head": {
+                            "Cleric Cowl": 1
+                        },
+                        "Armor": {
+                            "Scholar Robe": 1
+                        },
+                        "Shoes": {
+                            "Demon Boots": 1
+                        },
+                        "Cape": {
+                            "Undead Cape": 1
+                        },
+                        "Potion": {
+                            "Invisibility Potion": 1
+                        },
+                        "Food": {
+                            "Chicken Omelette": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Cleric Cowl": "https://render.albiononline.com/v1/item/T8_HEAD_CLOTH_SET2.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Scholar Robe": "https://render.albiononline.com/v1/item/T8_ARMOR_CLOTH_SET1.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Demon Boots": "https://render.albiononline.com/v1/item/T8_SHOES_PLATE_HELL.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Undead Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_UNDEAD.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Invisibility Potion": "https://render.albiononline.com/v1/item/T8_POTION_CLEANSE.png?quality=1&size=128"
+                        },
+                        "Food": {
+                            "Chicken Omelette": "https://render.albiononline.com/v1/item/T7_MEAL_OMELETTE.png?quality=1&size=128"
+                        }
+                    }
                 }
             }
         }

@@ -3,8 +3,8 @@
     "fightSize": "others",
     "minIP": 1200,
     "maxIPDiff": 300,
-    "totalKills": 2,
-    "totalWeapons": 4,
+    "totalKills": 4,
+    "totalWeapons": 7,
     "weapons": {
         "Dawnsong": {
             "name": "Dawnsong",
@@ -137,6 +137,146 @@
                     "victimAvgIP": 1380.9,
                     "gearUses": {},
                     "gearImages": {}
+                },
+                "Evensong": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1268.78,
+                    "victimAvgIP": 1309.43,
+                    "gearUses": {},
+                    "gearImages": {}
+                }
+            }
+        },
+        "Heron Spear": {
+            "name": "Heron Spear",
+            "image": "https://render.albiononline.com/v1/item/T8_MAIN_SPEAR_KEEPER.png?quality=1&size=128",
+            "matchups": {
+                "Spiked Gauntlets": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1512.12,
+                    "victimAvgIP": 1397.4,
+                    "gearUses": {
+                        "Head": {
+                            "Assassin Hood": 1
+                        },
+                        "Armor": {
+                            "Hellion Jacket": 1
+                        },
+                        "Shoes": {
+                            "Hunter Shoes": 1
+                        },
+                        "OffHand": {
+                            "Muisak": 1
+                        },
+                        "Cape": {
+                            "Lymhurst Cape": 1
+                        },
+                        "Potion": {
+                            "Minor Gigantify Potion": 1
+                        },
+                        "Food": {
+                            "Goat Stew": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Assassin Hood": "https://render.albiononline.com/v1/item/T8_HEAD_LEATHER_SET3.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Hellion Jacket": "https://render.albiononline.com/v1/item/T8_ARMOR_LEATHER_HELL.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Hunter Shoes": "https://render.albiononline.com/v1/item/T8_SHOES_LEATHER_SET2.png?quality=1&size=128"
+                        },
+                        "OffHand": {
+                            "Muisak": "https://render.albiononline.com/v1/item/T8_OFF_DEMONSKULL_HELL.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Lymhurst Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_FW_LYMHURST.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Minor Gigantify Potion": "https://render.albiononline.com/v1/item/T7_POTION_REVIVE.png?quality=1&size=128"
+                        },
+                        "Food": {
+                            "Goat Stew": "https://render.albiononline.com/v1/item/T8_MEAL_STEW.png?quality=1&size=128"
+                        }
+                    }
+                }
+            }
+        },
+        "Spiked Gauntlets": {
+            "name": "Spiked Gauntlets",
+            "image": "https://render.albiononline.com/v1/item/T8_2H_KNUCKLES_SET3.png?quality=1&size=128",
+            "matchups": {
+                "Heron Spear": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1397.4,
+                    "victimAvgIP": 1512.12,
+                    "gearUses": {},
+                    "gearImages": {}
+                }
+            }
+        },
+        "Evensong": {
+            "name": "Evensong",
+            "image": "https://render.albiononline.com/v1/item/T8_2H_ARCANE_RINGPAIR_AVALON.png?quality=1&size=128",
+            "matchups": {
+                "Dual Swords": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1309.43,
+                    "victimAvgIP": 1268.78,
+                    "gearUses": {
+                        "Head": {
+                            "Cleric Cowl": 1
+                        },
+                        "Armor": {
+                            "Scholar Robe": 1
+                        },
+                        "Shoes": {
+                            "Demon Boots": 1
+                        },
+                        "Cape": {
+                            "Undead Cape": 1
+                        },
+                        "Potion": {
+                            "Invisibility Potion": 1
+                        },
+                        "Food": {
+                            "Chicken Omelette": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Cleric Cowl": "https://render.albiononline.com/v1/item/T8_HEAD_CLOTH_SET2.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Scholar Robe": "https://render.albiononline.com/v1/item/T8_ARMOR_CLOTH_SET1.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Demon Boots": "https://render.albiononline.com/v1/item/T8_SHOES_PLATE_HELL.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Undead Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_UNDEAD.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Invisibility Potion": "https://render.albiononline.com/v1/item/T8_POTION_CLEANSE.png?quality=1&size=128"
+                        },
+                        "Food": {
+                            "Chicken Omelette": "https://render.albiononline.com/v1/item/T7_MEAL_OMELETTE.png?quality=1&size=128"
+                        }
+                    }
                 }
             }
         }
