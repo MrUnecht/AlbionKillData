@@ -3,8 +3,8 @@
     "fightSize": "others",
     "minIP": 1600,
     "maxIPDiff": 300,
-    "totalKills": 19,
-    "totalWeapons": 28,
+    "totalKills": 20,
+    "totalWeapons": 30,
     "weapons": {
         "Quarterstaff": {
             "name": "Quarterstaff",
@@ -1259,6 +1259,70 @@
                     "winrate": 0.0,
                     "killerAvgIP": 1625.72,
                     "victimAvgIP": 1625.3,
+                    "gearUses": {},
+                    "gearImages": {}
+                }
+            }
+        },
+        "Bridled Fury": {
+            "name": "Bridled Fury",
+            "image": "https://render.albiononline.com/v1/item/T8_2H_DAGGER_KATAR_AVALON.png?quality=1&size=128",
+            "matchups": {
+                "Dreadstorm Monarch": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1747.33,
+                    "victimAvgIP": 1643.76,
+                    "gearUses": {
+                        "Head": {
+                            "Royal Hood": 1
+                        },
+                        "Armor": {
+                            "Assassin Jacket": 1
+                        },
+                        "Shoes": {
+                            "Mistwalker Shoes": 1
+                        },
+                        "Cape": {
+                            "Brecilien Cape": 1
+                        },
+                        "Potion": {
+                            "Minor Acid Potion": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Royal Hood": "https://render.albiononline.com/v1/item/T8_HEAD_LEATHER_ROYAL.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Assassin Jacket": "https://render.albiononline.com/v1/item/T8_ARMOR_LEATHER_SET3.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Mistwalker Shoes": "https://render.albiononline.com/v1/item/T8_SHOES_LEATHER_FEY.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Brecilien Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_FW_BRECILIEN.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Minor Acid Potion": "https://render.albiononline.com/v1/item/T7_POTION_ACID.png?quality=1&size=128"
+                        }
+                    }
+                }
+            }
+        },
+        "Dreadstorm Monarch": {
+            "name": "Dreadstorm Monarch",
+            "image": "https://render.albiononline.com/v1/item/T8_MAIN_MACE_CRYSTAL.png?quality=1&size=128",
+            "matchups": {
+                "Bridled Fury": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1643.76,
+                    "victimAvgIP": 1747.33,
                     "gearUses": {},
                     "gearImages": {}
                 }
