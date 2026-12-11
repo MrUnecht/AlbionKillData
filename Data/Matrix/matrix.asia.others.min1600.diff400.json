@@ -3,8 +3,8 @@
     "fightSize": "others",
     "minIP": 1600,
     "maxIPDiff": 400,
-    "totalKills": 68,
-    "totalWeapons": 39,
+    "totalKills": 69,
+    "totalWeapons": 40,
     "weapons": {
         "Earthrune Staff": {
             "name": "Earthrune Staff",
@@ -3271,6 +3271,48 @@
                     "victimAvgIP": 1635.64,
                     "gearUses": {},
                     "gearImages": {}
+                },
+                "Oathkeepers": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1609.44,
+                    "victimAvgIP": 1623.86,
+                    "gearUses": {
+                        "Head": {
+                            "Assassin Hood": 1
+                        },
+                        "Armor": {
+                            "Cultist Robe": 1
+                        },
+                        "Shoes": {
+                            "Royal Shoes": 1
+                        },
+                        "Cape": {
+                            "Smuggler Cape": 1
+                        },
+                        "Potion": {
+                            "Minor Gigantify Potion": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Assassin Hood": "https://render.albiononline.com/v1/item/T8_HEAD_LEATHER_SET3.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Cultist Robe": "https://render.albiononline.com/v1/item/T8_ARMOR_CLOTH_MORGANA.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Royal Shoes": "https://render.albiononline.com/v1/item/T8_SHOES_LEATHER_ROYAL.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Smuggler Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_SMUGGLER.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Minor Gigantify Potion": "https://render.albiononline.com/v1/item/T7_POTION_REVIVE.png?quality=1&size=128"
+                        }
+                    }
                 }
             }
         },
@@ -3537,6 +3579,22 @@
                     "winrate": 0.0,
                     "killerAvgIP": 1615.2,
                     "victimAvgIP": 1700.55,
+                    "gearUses": {},
+                    "gearImages": {}
+                }
+            }
+        },
+        "Oathkeepers": {
+            "name": "Oathkeepers",
+            "image": "https://render.albiononline.com/v1/item/T8_2H_DUALMACE_AVALON.png?quality=1&size=128",
+            "matchups": {
+                "Evensong": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1623.86,
+                    "victimAvgIP": 1609.44,
                     "gearUses": {},
                     "gearImages": {}
                 }

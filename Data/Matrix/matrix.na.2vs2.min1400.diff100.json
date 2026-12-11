@@ -3,8 +3,8 @@
     "fightSize": "2vs2",
     "minIP": 1400,
     "maxIPDiff": 100,
-    "totalKills": 10,
-    "totalWeapons": 17,
+    "totalKills": 11,
+    "totalWeapons": 18,
     "weapons": {
         "Spear": {
             "name": "Spear",
@@ -527,6 +527,16 @@
                     "victimAvgIP": 1572.1,
                     "gearUses": {},
                     "gearImages": {}
+                },
+                "Quarterstaff": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1479.43,
+                    "victimAvgIP": 1439.69,
+                    "gearUses": {},
+                    "gearImages": {}
                 }
             }
         },
@@ -661,6 +671,60 @@
                     "victimAvgIP": 1506.98,
                     "gearUses": {},
                     "gearImages": {}
+                }
+            }
+        },
+        "Quarterstaff": {
+            "name": "Quarterstaff",
+            "image": "https://render.albiononline.com/v1/item/T8_2H_QUARTERSTAFF.png?quality=1&size=128",
+            "matchups": {
+                "Lifecurse Staff": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1439.69,
+                    "victimAvgIP": 1479.43,
+                    "gearUses": {
+                        "Head": {
+                            "Fiend Cowl": 1
+                        },
+                        "Armor": {
+                            "Fiend Robe": 1
+                        },
+                        "Shoes": {
+                            "Assassin Shoes": 1
+                        },
+                        "Cape": {
+                            "Martlock Cape": 1
+                        },
+                        "Potion": {
+                            "Minor Gigantify Potion": 1
+                        },
+                        "Food": {
+                            "Carrot Soup": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Fiend Cowl": "https://render.albiononline.com/v1/item/T8_HEAD_CLOTH_HELL.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Fiend Robe": "https://render.albiononline.com/v1/item/T8_ARMOR_CLOTH_HELL.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Assassin Shoes": "https://render.albiononline.com/v1/item/T8_SHOES_LEATHER_SET3.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Martlock Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_FW_MARTLOCK.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Minor Gigantify Potion": "https://render.albiononline.com/v1/item/T7_POTION_REVIVE.png?quality=1&size=128"
+                        },
+                        "Food": {
+                            "Carrot Soup": "https://render.albiononline.com/v1/item/T5_MEAL_SOUP.png?quality=1&size=128"
+                        }
+                    }
                 }
             }
         }
