@@ -3,7 +3,78 @@
     "fightSize": "2vs2",
     "minIP": 1300,
     "maxIPDiff": 0,
-    "totalKills": 0,
-    "totalWeapons": 0,
-    "weapons": {}
+    "totalKills": 1,
+    "totalWeapons": 2,
+    "weapons": {
+        "Bear Paws": {
+            "name": "Bear Paws",
+            "image": "https://render.albiononline.com/v1/item/T8_2H_DUALAXE_KEEPER.png?quality=1&size=128",
+            "matchups": {
+                "Soulscythe": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1427.33,
+                    "victimAvgIP": 1358.26,
+                    "gearUses": {
+                        "Head": {
+                            "Fiend Cowl": 1
+                        },
+                        "Armor": {
+                            "Assassin Jacket": 1
+                        },
+                        "Shoes": {
+                            "Royal Sandals": 1
+                        },
+                        "Cape": {
+                            "Bridgewatch Cape": 1
+                        },
+                        "Potion": {
+                            "Minor Poison Potion": 1
+                        },
+                        "Food": {
+                            "Goat Stew": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Fiend Cowl": "https://render.albiononline.com/v1/item/T8_HEAD_CLOTH_HELL.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Assassin Jacket": "https://render.albiononline.com/v1/item/T8_ARMOR_LEATHER_SET3.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Royal Sandals": "https://render.albiononline.com/v1/item/T8_SHOES_CLOTH_ROYAL.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Bridgewatch Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_FW_BRIDGEWATCH.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Minor Poison Potion": "https://render.albiononline.com/v1/item/T8_POTION_COOLDOWN.png?quality=1&size=128"
+                        },
+                        "Food": {
+                            "Goat Stew": "https://render.albiononline.com/v1/item/T8_MEAL_STEW.png?quality=1&size=128"
+                        }
+                    }
+                }
+            }
+        },
+        "Soulscythe": {
+            "name": "Soulscythe",
+            "image": "https://render.albiononline.com/v1/item/T8_2H_TWINSCYTHE_HELL.png?quality=1&size=128",
+            "matchups": {
+                "Bear Paws": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1358.26,
+                    "victimAvgIP": 1427.33,
+                    "gearUses": {},
+                    "gearImages": {}
+                }
+            }
+        }
+    }
 }

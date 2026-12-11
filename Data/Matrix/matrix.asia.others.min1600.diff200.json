@@ -3,7 +3,72 @@
     "fightSize": "others",
     "minIP": 1600,
     "maxIPDiff": 200,
-    "totalKills": 0,
-    "totalWeapons": 0,
-    "weapons": {}
+    "totalKills": 1,
+    "totalWeapons": 2,
+    "weapons": {
+        "Earthrune Staff": {
+            "name": "Earthrune Staff",
+            "image": "https://render.albiononline.com/v1/item/T8_2H_SHAPESHIFTER_KEEPER.png?quality=1&size=128",
+            "matchups": {
+                "Bridled Fury": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1707.07,
+                    "victimAvgIP": 1774.28,
+                    "gearUses": {
+                        "Head": {
+                            "Assassin Hood": 1
+                        },
+                        "Armor": {
+                            "Judicator Armor": 1
+                        },
+                        "Shoes": {
+                            "Royal Shoes": 1
+                        },
+                        "Cape": {
+                            "Caerleon Cape": 1
+                        },
+                        "Potion": {
+                            "Minor Resistance Potion": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Assassin Hood": "https://render.albiononline.com/v1/item/T8_HEAD_LEATHER_SET3.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Judicator Armor": "https://render.albiononline.com/v1/item/T8_ARMOR_PLATE_KEEPER.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Royal Shoes": "https://render.albiononline.com/v1/item/T8_SHOES_LEATHER_ROYAL.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Caerleon Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_FW_CAERLEON.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Minor Resistance Potion": "https://render.albiononline.com/v1/item/T7_POTION_STONESKIN.png?quality=1&size=128"
+                        }
+                    }
+                }
+            }
+        },
+        "Bridled Fury": {
+            "name": "Bridled Fury",
+            "image": "https://render.albiononline.com/v1/item/T8_2H_DAGGER_KATAR_AVALON.png?quality=1&size=128",
+            "matchups": {
+                "Earthrune Staff": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1774.28,
+                    "victimAvgIP": 1707.07,
+                    "gearUses": {},
+                    "gearImages": {}
+                }
+            }
+        }
+    }
 }

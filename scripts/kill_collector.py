@@ -2,7 +2,7 @@
 import json
 import requests
 
-from datetime import datetime, timedelta, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 
@@ -109,14 +109,17 @@ def save_database(data):
 # TIMESTAMPS / 30-DAY RETENTION
 # --------------------------------------------------
 
-def parse_timestamp(value):
+def parse_event_date(value):
     """
-    Converts timestamps into timezone-aware UTC datetimes.
+    Converts a timestamp into a date.
 
     Supports:
-    - ISO timestamps: 2026-12-11T08:52:31.152880Z
+    - YYYY-MM-DD
+    - ISO timestamps, including Albion's 9-digit fractions
     - Unix timestamps in seconds
     - Unix timestamps in milliseconds
+
+    Only the UTC calendar date is retained.
     """
 
     if value is None:
@@ -133,7 +136,7 @@ def parse_timestamp(value):
             return datetime.fromtimestamp(
                 timestamp,
                 tz=timezone.utc
-            )
+            ).date()
 
         if isinstance(value, str):
 
@@ -152,20 +155,14 @@ def parse_timestamp(value):
                 return datetime.fromtimestamp(
                     timestamp,
                     tz=timezone.utc
-                )
+                ).date()
 
             except ValueError:
                 pass
 
-            # Handle ISO timestamps.
-            parsed = datetime.fromisoformat(
-                value.replace("Z", "+00:00")
-            )
-
-            if parsed.tzinfo is None:
-                parsed = parsed.replace(tzinfo=timezone.utc)
-
-            return parsed.astimezone(timezone.utc)
+            # ISO timestamps and existing YYYY-MM-DD values.
+            # Only the first 10 characters are needed.
+            return date.fromisoformat(value[:10])
 
     except (ValueError, TypeError, OverflowError, OSError):
         return None
@@ -175,35 +172,35 @@ def parse_timestamp(value):
 
 def get_event_timestamp(event):
     """
-    Extracts the original timestamp from the Albion event.
+    Extracts the Albion event date.
+
+    Albion uses the top-level field 'TimeStamp'.
+    Returns YYYY-MM-DD.
     """
 
-    timestamp = event.get("timestamp")
+    timestamp = get_value(
+        event,
+        "timestamp",
+        "TimeStamp",
+        "Timestamp"
+    )
 
-    if timestamp is None:
-        timestamp = get_value(
-            event,
-            "TimeStamp",
-            "Timestamp"
-        )
+    parsed_date = parse_event_date(timestamp)
 
-    if timestamp is None:
+    if parsed_date is None:
         return None
 
-    parsed = parse_timestamp(timestamp)
-
-    if parsed is None:
-        return None
-
-    return parsed.isoformat().replace("+00:00", "Z")
+    return parsed_date.isoformat()
 
 
-def remove_expired_kills(database, cutoff):
+def remove_expired_kills(database, cutoff_date):
     """
-    Removes kills older than 30 days.
+    Removes kills older than the cutoff date.
 
-    Entries without a valid timestamp are also removed,
-    because their age cannot be determined.
+    Existing full ISO timestamps are supported and automatically
+    normalized to dates when evaluated.
+
+    Entries without a valid timestamp are removed.
     """
 
     removed = 0
@@ -220,13 +217,16 @@ def remove_expired_kills(database, cutoff):
                     removed += 1
                     continue
 
-                timestamp = parse_timestamp(
+                kill_date = parse_event_date(
                     kill.get("timestamp")
                 )
 
-                if timestamp is None or timestamp < cutoff:
+                if kill_date is None or kill_date < cutoff_date:
                     removed += 1
                     continue
+
+                # Normalize old timestamps to YYYY-MM-DD.
+                kill["timestamp"] = kill_date.isoformat()
 
                 valid_kills.append(kill)
 
@@ -540,6 +540,7 @@ def collect_server(server, api_url, database):
                 continue
 
             if not is_valid_kill(event):
+
                 killer = get_value(event, "Killer")
                 victim = get_value(event, "Victim")
 
@@ -555,7 +556,7 @@ def collect_server(server, api_url, database):
 
                 continue
 
-            # Read timestamp, but do not reject the kill here.
+            # Store only YYYY-MM-DD.
             timestamp = get_event_timestamp(event)
 
             if timestamp is None:
@@ -629,6 +630,7 @@ def collect_all_servers():
 
     print(f"Database: {KILLDATA_FILE}")
     print(f"Retention: {RETENTION_DAYS} days")
+    print("Timestamp format: YYYY-MM-DD")
     print("Excluded equipment tiers: T2 and T3")
     print("Ignored equipment slots: Bag and Mount")
 
@@ -650,15 +652,15 @@ def collect_all_servers():
 
         total_new += new_kills
 
-    # 2. Remove old kills AFTER collecting.
-    cutoff = (
-        datetime.now(timezone.utc)
+    # 2. Remove old kills using dates only.
+    cutoff_date = (
+        datetime.now(timezone.utc).date()
         - timedelta(days=RETENTION_DAYS)
     )
 
     removed_kills = remove_expired_kills(
         database,
-        cutoff
+        cutoff_date
     )
 
     database_changed = (
