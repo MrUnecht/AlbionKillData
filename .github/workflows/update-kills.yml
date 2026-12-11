@@ -78,6 +78,9 @@ jobs:
         with:
           path: site
 
+      - name: Wait for artifact availability
+        run: sleep 60
+
       - name: Deploy GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v5
