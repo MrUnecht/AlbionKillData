@@ -3,8 +3,8 @@
     "fightSize": "1vs1",
     "minIP": 1500,
     "maxIPDiff": 200,
-    "totalKills": 28,
-    "totalWeapons": 32,
+    "totalKills": 29,
+    "totalWeapons": 33,
     "weapons": {
         "Lifecurse Staff": {
             "name": "Lifecurse Staff",
@@ -263,6 +263,16 @@
                     "winrate": 0.0,
                     "killerAvgIP": 1653.38,
                     "victimAvgIP": 1713.58,
+                    "gearUses": {},
+                    "gearImages": {}
+                },
+                "Great Cursed Staff": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1522.97,
+                    "victimAvgIP": 1576.32,
                     "gearUses": {},
                     "gearImages": {}
                 }
@@ -1767,6 +1777,60 @@
                         },
                         "Food": {
                             "Carrot Soup": "https://render.albiononline.com/v1/item/T5_MEAL_SOUP.png?quality=1&size=128"
+                        }
+                    }
+                }
+            }
+        },
+        "Great Cursed Staff": {
+            "name": "Great Cursed Staff",
+            "image": "https://render.albiononline.com/v1/item/T8_2H_CURSEDSTAFF.png?quality=1&size=128",
+            "matchups": {
+                "Dagger": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1576.32,
+                    "victimAvgIP": 1522.97,
+                    "gearUses": {
+                        "Head": {
+                            "Guardian Helmet": 1
+                        },
+                        "Armor": {
+                            "Mage Robe": 1
+                        },
+                        "Shoes": {
+                            "Shoes of Tenacity": 1
+                        },
+                        "Cape": {
+                            "Martlock Cape": 1
+                        },
+                        "Potion": {
+                            "Minor Gigantify Potion": 1
+                        },
+                        "Food": {
+                            "Avalonian Goat Stew": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Guardian Helmet": "https://render.albiononline.com/v1/item/T8_HEAD_PLATE_SET3.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Mage Robe": "https://render.albiononline.com/v1/item/T8_ARMOR_CLOTH_SET3.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Shoes of Tenacity": "https://render.albiononline.com/v1/item/T8_SHOES_LEATHER_AVALON.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Martlock Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_FW_MARTLOCK.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Minor Gigantify Potion": "https://render.albiononline.com/v1/item/T7_POTION_REVIVE.png?quality=1&size=128"
+                        },
+                        "Food": {
+                            "Avalonian Goat Stew": "https://render.albiononline.com/v1/item/T8_MEAL_STEW_AVALON.png?quality=1&size=128"
                         }
                     }
                 }
