@@ -3,8 +3,8 @@
     "fightSize": "2vs2",
     "minIP": 1300,
     "maxIPDiff": 400,
-    "totalKills": 13,
-    "totalWeapons": 20,
+    "totalKills": 14,
+    "totalWeapons": 22,
     "weapons": {
         "Bloodmoon Staff": {
             "name": "Bloodmoon Staff",
@@ -845,6 +845,76 @@
                     "winrate": 0.0,
                     "killerAvgIP": 1317.19,
                     "victimAvgIP": 1329.68,
+                    "gearUses": {},
+                    "gearImages": {}
+                }
+            }
+        },
+        "Twin Slayers": {
+            "name": "Twin Slayers",
+            "image": "https://render.albiononline.com/v1/item/T8_2H_DAGGERPAIR_CRYSTAL.png?quality=1&size=128",
+            "matchups": {
+                "Longbow": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1540.45,
+                    "victimAvgIP": 1301.38,
+                    "gearUses": {
+                        "Head": {
+                            "Royal Helmet": 1
+                        },
+                        "Armor": {
+                            "Dragonslayer Jacket": 1
+                        },
+                        "Shoes": {
+                            "Sandals of Purity": 1
+                        },
+                        "Cape": {
+                            "Smuggler Cape": 1
+                        },
+                        "Potion": {
+                            "Minor Hellfire Potion": 1
+                        },
+                        "Food": {
+                            "Goat Stew": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Royal Helmet": "https://render.albiononline.com/v1/item/T8_HEAD_PLATE_ROYAL.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Dragonslayer Jacket": "https://render.albiononline.com/v1/item/T8_ARMOR_LEATHER_DRAGON.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Sandals of Purity": "https://render.albiononline.com/v1/item/T8_SHOES_CLOTH_AVALON.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Smuggler Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_SMUGGLER.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Minor Hellfire Potion": "https://render.albiononline.com/v1/item/T8_POTION_LAVA.png?quality=1&size=128"
+                        },
+                        "Food": {
+                            "Goat Stew": "https://render.albiononline.com/v1/item/T8_MEAL_STEW.png?quality=1&size=128"
+                        }
+                    }
+                }
+            }
+        },
+        "Longbow": {
+            "name": "Longbow",
+            "image": "https://render.albiononline.com/v1/item/T8_2H_LONGBOW.png?quality=1&size=128",
+            "matchups": {
+                "Twin Slayers": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1301.38,
+                    "victimAvgIP": 1540.45,
                     "gearUses": {},
                     "gearImages": {}
                 }
