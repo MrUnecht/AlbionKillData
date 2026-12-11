@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Albion Online - Weapon Matrix</title>
+    <link rel="stylesheet" href="./style.css">
+    <script src="./dashboard.js" defer></script>
+</head>
+<body>
+<main class="container">
+
+    <header>
+        <h1>Albion Online - Weapon Matrix</h1>
+        <p class="subtitle">Weapon matchup statistics based on collected kill data</p>
+    </header>
+
+    <section class="panel">
+        <div class="filters">
+            <div class="filter">
+                <label for="server">Server</label>
+                <select id="server">
+                    <option value="eu">Europe</option>
+                    <option value="na">North America</option>
+                    <option value="asia">Asia</option>
+                </select>
+            </div>
+
+            <div class="filter">
+                <label for="fightType">Fight type</label>
+                <select id="fightType">
+                    <option value="1vs1">1 vs 1</option>
+                    <option value="2vs2">2 vs 2</option>
+                    <option value="others">Others</option>
+                </select>
+            </div>
+
+            <div class="filter">
+                <label for="minIP">Minimum IP</label>
+                <select id="minIP">
+                    <option value="1200">1200 IP</option>
+                    <option value="1300">1300 IP</option>
+                    <option value="1400">1400 IP</option>
+                    <option value="1500">1500 IP</option>
+                    <option value="1600">1600 IP</option>
+                </select>
+            </div>
+
+            <div class="filter">
+                <label for="maxIPDiff">Maximum IP difference</label>
+                <select id="maxIPDiff">
+                    <option value="0">Unlimited</option>
+                    <option value="100">100 IP</option>
+                    <option value="200">200 IP</option>
+                    <option value="300">300 IP</option>
+                    <option value="400">400 IP</option>
+                </select>
+            </div>
+
+            <button id="applyButton" class="apply-button">Apply</button>
+        </div>
+
+        <div id="status" class="status">Loading matrix...</div>
+    </section>
+
+    <section class="stats">
+        <div class="stat">
+            <div class="stat-label">Total kills</div>
+            <div class="stat-value" id="totalKills">-</div>
+        </div>
+        <div class="stat">
+            <div class="stat-label">Weapons</div>
+            <div class="stat-value" id="totalWeapons">-</div>
+        </div>
+        <div class="stat">
+            <div class="stat-label">Server</div>
+            <div class="stat-value" id="selectedServer">-</div>
+        </div>
+        <div class="stat">
+            <div class="stat-label">Fight type</div>
+            <div class="stat-value" id="selectedFightType">-</div>
+        </div>
+    </section>
+
+    <div class="content">
+        <section class="panel matrix-panel">
+            <h2>Weapon Matchups</h2>
+            <div class="matrix-scroll">
+                <table id="matrixTable">
+                    <tbody>
+                        <tr><td class="empty">Loading...</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <aside class="panel details">
+            <h2>Matchup Details</h2>
+            <div id="detailsContent" class="details-placeholder">
+                Select a matchup in the matrix to see its statistics
+                and commonly used equipment.
+            </div>
+        </aside>
+    </div>
+
+    <footer>Data automatically updated by GitHub Actions.</footer>
+</main>
+</body>
+</html>

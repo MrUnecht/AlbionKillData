@@ -1,5 +1,5 @@
 
-name: Update Albion Kill Data
+name: Update Albion Kill Data and Deploy Dashboard
 
 on:
   schedule:
@@ -9,15 +9,21 @@ on:
 
 permissions:
   contents: write
+  pages: write
+  id-token: write
 
 concurrency:
-  group: albion-kill-collector
+  group: albion-kill-data
   cancel-in-progress: false
 
 jobs:
-  update-data:
+  update-and-deploy:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
+
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
 
     steps:
       - name: Checkout repository
@@ -50,3 +56,25 @@ jobs:
           else
             echo "No data changes to commit."
           fi
+
+      - name: Prepare GitHub Pages site
+        run: |
+          mkdir -p site/Data/Matrix
+
+          cp dashboard/index.html site/index.html
+          cp dashboard/style.css site/style.css
+          cp dashboard/dashboard.js site/dashboard.js
+
+          cp Data/Matrix/*.json site/Data/Matrix/
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload GitHub Pages artifact
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+
+      - name: Deploy GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5
