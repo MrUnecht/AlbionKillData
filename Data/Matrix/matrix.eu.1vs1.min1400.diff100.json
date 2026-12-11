@@ -3,8 +3,8 @@
     "fightSize": "1vs1",
     "minIP": 1400,
     "maxIPDiff": 100,
-    "totalKills": 73,
-    "totalWeapons": 46,
+    "totalKills": 74,
+    "totalWeapons": 48,
     "weapons": {
         "Arclight Blasters": {
             "name": "Arclight Blasters",
@@ -4285,6 +4285,76 @@
                     "winrate": 0.0,
                     "killerAvgIP": 1466.33,
                     "victimAvgIP": 1553.57,
+                    "gearUses": {},
+                    "gearImages": {}
+                }
+            }
+        },
+        "Bow of Badon": {
+            "name": "Bow of Badon",
+            "image": "https://render.albiononline.com/v1/item/T8_2H_BOW_KEEPER.png?quality=1&size=128",
+            "matchups": {
+                "Bloodmoon Staff": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1461.04,
+                    "victimAvgIP": 1439.75,
+                    "gearUses": {
+                        "Head": {
+                            "Royal Helmet": 1
+                        },
+                        "Armor": {
+                            "Mercenary Jacket": 1
+                        },
+                        "Shoes": {
+                            "Sandals of Purity": 1
+                        },
+                        "Cape": {
+                            "Undead Cape": 1
+                        },
+                        "Potion": {
+                            "Minor Hellfire Potion": 1
+                        },
+                        "Food": {
+                            "Avalonian Goat Stew": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Royal Helmet": "https://render.albiononline.com/v1/item/T8_HEAD_PLATE_ROYAL.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Mercenary Jacket": "https://render.albiononline.com/v1/item/T8_ARMOR_LEATHER_SET1.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Sandals of Purity": "https://render.albiononline.com/v1/item/T8_SHOES_CLOTH_AVALON.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Undead Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_UNDEAD.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Minor Hellfire Potion": "https://render.albiononline.com/v1/item/T6_POTION_LAVA.png?quality=1&size=128"
+                        },
+                        "Food": {
+                            "Avalonian Goat Stew": "https://render.albiononline.com/v1/item/T8_MEAL_STEW_AVALON.png?quality=1&size=128"
+                        }
+                    }
+                }
+            }
+        },
+        "Bloodmoon Staff": {
+            "name": "Bloodmoon Staff",
+            "image": "https://render.albiononline.com/v1/item/T8_2H_SHAPESHIFTER_MORGANA.png?quality=1&size=128",
+            "matchups": {
+                "Bow of Badon": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1439.75,
+                    "victimAvgIP": 1461.04,
                     "gearUses": {},
                     "gearImages": {}
                 }

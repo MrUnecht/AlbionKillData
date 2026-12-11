@@ -3,8 +3,8 @@
     "fightSize": "2vs2",
     "minIP": 1400,
     "maxIPDiff": 400,
-    "totalKills": 32,
-    "totalWeapons": 32,
+    "totalKills": 34,
+    "totalWeapons": 34,
     "weapons": {
         "Hellspawn Staff": {
             "name": "Hellspawn Staff",
@@ -533,6 +533,16 @@
                             "Goat Stew": "https://render.albiononline.com/v1/item/T8_MEAL_STEW.png?quality=1&size=128"
                         }
                     }
+                },
+                "Grailseeker": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1500.64,
+                    "victimAvgIP": 1549.23,
+                    "gearUses": {},
+                    "gearImages": {}
                 }
             }
         },
@@ -587,6 +597,16 @@
                             "Chicken Omelette": "https://render.albiononline.com/v1/item/T7_MEAL_OMELETTE.png?quality=1&size=128"
                         }
                     }
+                },
+                "Battleaxe": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1621.49,
+                    "victimAvgIP": 1462.24,
+                    "gearUses": {},
+                    "gearImages": {}
                 }
             }
         },
@@ -1909,6 +1929,108 @@
                     "victimAvgIP": 1543.74,
                     "gearUses": {},
                     "gearImages": {}
+                }
+            }
+        },
+        "Battleaxe": {
+            "name": "Battleaxe",
+            "image": "https://render.albiononline.com/v1/item/T8_MAIN_AXE.png?quality=1&size=128",
+            "matchups": {
+                "Skystrider Bow": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1462.24,
+                    "victimAvgIP": 1621.49,
+                    "gearUses": {
+                        "Head": {
+                            "Mercenary Hood": 1
+                        },
+                        "Armor": {
+                            "Hellion Jacket": 1
+                        },
+                        "Shoes": {
+                            "Scholar Sandals": 1
+                        },
+                        "OffHand": {
+                            "Sarcophagus": 1
+                        },
+                        "Cape": {
+                            "Smuggler Cape": 1
+                        },
+                        "Potion": {
+                            "Minor Poison Potion": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Mercenary Hood": "https://render.albiononline.com/v1/item/T8_HEAD_LEATHER_SET1.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Hellion Jacket": "https://render.albiononline.com/v1/item/T8_ARMOR_LEATHER_HELL.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Scholar Sandals": "https://render.albiononline.com/v1/item/T8_SHOES_CLOTH_SET1.png?quality=1&size=128"
+                        },
+                        "OffHand": {
+                            "Sarcophagus": "https://render.albiononline.com/v1/item/T8_OFF_TOWERSHIELD_UNDEAD.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Smuggler Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_SMUGGLER.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Minor Poison Potion": "https://render.albiononline.com/v1/item/T8_POTION_COOLDOWN.png?quality=1&size=128"
+                        }
+                    }
+                }
+            }
+        },
+        "Grailseeker": {
+            "name": "Grailseeker",
+            "image": "https://render.albiononline.com/v1/item/T8_2H_QUARTERSTAFF_AVALON.png?quality=1&size=128",
+            "matchups": {
+                "Carving Sword": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1549.23,
+                    "victimAvgIP": 1500.64,
+                    "gearUses": {
+                        "Head": {
+                            "Helmet of Valor": 1
+                        },
+                        "Armor": {
+                            "Knight Armor": 1
+                        },
+                        "Shoes": {
+                            "Hunter Shoes": 1
+                        },
+                        "Cape": {
+                            "Undead Cape": 1
+                        },
+                        "Potion": {
+                            "Minor Hellfire Potion": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Helmet of Valor": "https://render.albiononline.com/v1/item/T8_HEAD_PLATE_AVALON.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Knight Armor": "https://render.albiononline.com/v1/item/T8_ARMOR_PLATE_SET2.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Hunter Shoes": "https://render.albiononline.com/v1/item/T8_SHOES_LEATHER_SET2.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Undead Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_UNDEAD.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Minor Hellfire Potion": "https://render.albiononline.com/v1/item/T8_POTION_LAVA.png?quality=1&size=128"
+                        }
+                    }
                 }
             }
         }
