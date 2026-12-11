@@ -3,8 +3,8 @@
     "fightSize": "others",
     "minIP": 1400,
     "maxIPDiff": 400,
-    "totalKills": 1,
-    "totalWeapons": 2,
+    "totalKills": 2,
+    "totalWeapons": 4,
     "weapons": {
         "Great Holy Staff": {
             "name": "Great Holy Staff",
@@ -71,6 +71,76 @@
                     "winrate": 0.0,
                     "killerAvgIP": 1453.49,
                     "victimAvgIP": 1603.8,
+                    "gearUses": {},
+                    "gearImages": {}
+                }
+            }
+        },
+        "Bloodmoon Staff": {
+            "name": "Bloodmoon Staff",
+            "image": "https://render.albiononline.com/v1/item/T8_2H_SHAPESHIFTER_MORGANA.png?quality=1&size=128",
+            "matchups": {
+                "Great Nature Staff": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1493.19,
+                    "victimAvgIP": 1592.03,
+                    "gearUses": {
+                        "Head": {
+                            "Stalker Hood": 1
+                        },
+                        "Armor": {
+                            "Hellion Jacket": 1
+                        },
+                        "Shoes": {
+                            "Sandals of Purity": 1
+                        },
+                        "Cape": {
+                            "Caerleon Cape": 1
+                        },
+                        "Potion": {
+                            "Minor Resistance Potion": 1
+                        },
+                        "Food": {
+                            "Goat Stew": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Stalker Hood": "https://render.albiononline.com/v1/item/T8_HEAD_LEATHER_MORGANA.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Hellion Jacket": "https://render.albiononline.com/v1/item/T8_ARMOR_LEATHER_HELL.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Sandals of Purity": "https://render.albiononline.com/v1/item/T8_SHOES_CLOTH_AVALON.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Caerleon Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_FW_CAERLEON.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Minor Resistance Potion": "https://render.albiononline.com/v1/item/T7_POTION_STONESKIN.png?quality=1&size=128"
+                        },
+                        "Food": {
+                            "Goat Stew": "https://render.albiononline.com/v1/item/T8_MEAL_STEW.png?quality=1&size=128"
+                        }
+                    }
+                }
+            }
+        },
+        "Great Nature Staff": {
+            "name": "Great Nature Staff",
+            "image": "https://render.albiononline.com/v1/item/T8_2H_NATURESTAFF.png?quality=1&size=128",
+            "matchups": {
+                "Bloodmoon Staff": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1592.03,
+                    "victimAvgIP": 1493.19,
                     "gearUses": {},
                     "gearImages": {}
                 }
