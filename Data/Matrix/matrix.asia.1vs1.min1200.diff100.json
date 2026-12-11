@@ -3,7 +3,7 @@
     "fightSize": "1vs1",
     "minIP": 1200,
     "maxIPDiff": 100,
-    "totalKills": 142,
+    "totalKills": 143,
     "totalWeapons": 70,
     "weapons": {
         "Flamewalker Staff": {
@@ -3359,6 +3359,16 @@
                     "winrate": 0.0,
                     "killerAvgIP": 1270.83,
                     "victimAvgIP": 1232.78,
+                    "gearUses": {},
+                    "gearImages": {}
+                },
+                "Forge Hammers": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1266.91,
+                    "victimAvgIP": 1348.04,
                     "gearUses": {},
                     "gearImages": {}
                 }
@@ -6863,6 +6873,54 @@
                     "victimAvgIP": 1454.56,
                     "gearUses": {},
                     "gearImages": {}
+                },
+                "Infernal Staff": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1348.04,
+                    "victimAvgIP": 1266.91,
+                    "gearUses": {
+                        "Head": {
+                            "Cowl of Purity": 1
+                        },
+                        "Armor": {
+                            "Hellion Jacket": 1
+                        },
+                        "Shoes": {
+                            "Assassin Shoes": 1
+                        },
+                        "Cape": {
+                            "Avalonian Cape": 1
+                        },
+                        "Potion": {
+                            "Minor Healing Potion": 1
+                        },
+                        "Food": {
+                            "Roasted Whitefog Snapper": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Cowl of Purity": "https://render.albiononline.com/v1/item/T8_HEAD_CLOTH_AVALON.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Hellion Jacket": "https://render.albiononline.com/v1/item/T8_ARMOR_LEATHER_HELL.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Assassin Shoes": "https://render.albiononline.com/v1/item/T8_SHOES_LEATHER_SET3.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Avalonian Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_AVALON.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Minor Healing Potion": "https://render.albiononline.com/v1/item/T6_POTION_HEAL.png?quality=1&size=128"
+                        },
+                        "Food": {
+                            "Roasted Whitefog Snapper": "https://render.albiononline.com/v1/item/T7_MEAL_ROAST_FISH.png?quality=1&size=128"
+                        }
+                    }
                 }
             }
         },
