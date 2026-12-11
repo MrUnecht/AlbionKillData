@@ -3,8 +3,8 @@
     "fightSize": "others",
     "minIP": 1600,
     "maxIPDiff": 300,
-    "totalKills": 2,
-    "totalWeapons": 4,
+    "totalKills": 3,
+    "totalWeapons": 6,
     "weapons": {
         "Warbow": {
             "name": "Warbow",
@@ -141,6 +141,76 @@
                     "winrate": 0.0,
                     "killerAvgIP": 1683.66,
                     "victimAvgIP": 1629.65,
+                    "gearUses": {},
+                    "gearImages": {}
+                }
+            }
+        },
+        "Permafrost Prism": {
+            "name": "Permafrost Prism",
+            "image": "https://render.albiononline.com/v1/item/T8_2H_ICECRYSTAL_UNDEAD.png?quality=1&size=128",
+            "matchups": {
+                "Hallowfall": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1618.69,
+                    "victimAvgIP": 1601.33,
+                    "gearUses": {
+                        "Head": {
+                            "Assassin Hood": 1
+                        },
+                        "Armor": {
+                            "Scholar Robe": 1
+                        },
+                        "Shoes": {
+                            "Stalker Shoes": 1
+                        },
+                        "Cape": {
+                            "Smuggler Cape": 1
+                        },
+                        "Potion": {
+                            "Minor Gigantify Potion": 1
+                        },
+                        "Food": {
+                            "Goat Stew": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Assassin Hood": "https://render.albiononline.com/v1/item/T8_HEAD_LEATHER_SET3.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Scholar Robe": "https://render.albiononline.com/v1/item/T8_ARMOR_CLOTH_SET1.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Stalker Shoes": "https://render.albiononline.com/v1/item/T8_SHOES_LEATHER_MORGANA.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Smuggler Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_SMUGGLER.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Minor Gigantify Potion": "https://render.albiononline.com/v1/item/T7_POTION_REVIVE.png?quality=1&size=128"
+                        },
+                        "Food": {
+                            "Goat Stew": "https://render.albiononline.com/v1/item/T8_MEAL_STEW.png?quality=1&size=128"
+                        }
+                    }
+                }
+            }
+        },
+        "Hallowfall": {
+            "name": "Hallowfall",
+            "image": "https://render.albiononline.com/v1/item/T8_MAIN_HOLYSTAFF_AVALON.png?quality=1&size=128",
+            "matchups": {
+                "Permafrost Prism": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1601.33,
+                    "victimAvgIP": 1618.69,
                     "gearUses": {},
                     "gearImages": {}
                 }
