@@ -3,8 +3,8 @@
     "fightSize": "others",
     "minIP": 1600,
     "maxIPDiff": 100,
-    "totalKills": 70,
-    "totalWeapons": 38,
+    "totalKills": 71,
+    "totalWeapons": 40,
     "weapons": {
         "Earthrune Staff": {
             "name": "Earthrune Staff",
@@ -3689,6 +3689,70 @@
                             "Goat Stew": "https://render.albiononline.com/v1/item/T8_MEAL_STEW.png?quality=1&size=128"
                         }
                     }
+                }
+            }
+        },
+        "Carving Sword": {
+            "name": "Carving Sword",
+            "image": "https://render.albiononline.com/v1/item/T8_2H_CLEAVER_HELL.png?quality=1&size=128",
+            "matchups": {
+                "Arclight Blasters": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1906.39,
+                    "victimAvgIP": 1820.35,
+                    "gearUses": {
+                        "Head": {
+                            "Helmet of Valor": 1
+                        },
+                        "Armor": {
+                            "Jacket of Tenacity": 1
+                        },
+                        "Shoes": {
+                            "Assassin Shoes": 1
+                        },
+                        "Cape": {
+                            "Smuggler Cape": 1
+                        },
+                        "Potion": {
+                            "Minor Healing Potion": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Helmet of Valor": "https://render.albiononline.com/v1/item/T8_HEAD_PLATE_AVALON.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Jacket of Tenacity": "https://render.albiononline.com/v1/item/T8_ARMOR_LEATHER_AVALON.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Assassin Shoes": "https://render.albiononline.com/v1/item/T8_SHOES_LEATHER_SET3.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Smuggler Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_SMUGGLER.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Minor Healing Potion": "https://render.albiononline.com/v1/item/T6_POTION_HEAL.png?quality=1&size=128"
+                        }
+                    }
+                }
+            }
+        },
+        "Arclight Blasters": {
+            "name": "Arclight Blasters",
+            "image": "https://render.albiononline.com/v1/item/T8_2H_DUALCROSSBOW_CRYSTAL.png?quality=1&size=128",
+            "matchups": {
+                "Carving Sword": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1820.35,
+                    "victimAvgIP": 1906.39,
+                    "gearUses": {},
+                    "gearImages": {}
                 }
             }
         }

@@ -3,7 +3,7 @@
     "fightSize": "1vs1",
     "minIP": 1200,
     "maxIPDiff": 100,
-    "totalKills": 309,
+    "totalKills": 312,
     "totalWeapons": 89,
     "weapons": {
         "Arclight Blasters": {
@@ -300,11 +300,11 @@
                 },
                 "Dual Swords": {
                     "wins": 0,
-                    "losses": 4,
-                    "fights": 4,
+                    "losses": 5,
+                    "fights": 5,
                     "winrate": 0.0,
-                    "killerAvgIP": 1399.64,
-                    "victimAvgIP": 1378.41,
+                    "killerAvgIP": 1399.93,
+                    "victimAvgIP": 1401.54,
                     "gearUses": {},
                     "gearImages": {}
                 },
@@ -1693,47 +1693,49 @@
                     }
                 },
                 "Deathgivers": {
-                    "wins": 4,
+                    "wins": 5,
                     "losses": 0,
-                    "fights": 4,
+                    "fights": 5,
                     "winrate": 100.0,
-                    "killerAvgIP": 1378.41,
-                    "victimAvgIP": 1399.64,
+                    "killerAvgIP": 1401.54,
+                    "victimAvgIP": 1399.93,
                     "gearUses": {
                         "Head": {
                             "Cultist Cowl": 1,
                             "Mage Cowl": 1,
-                            "Fiend Cowl": 2
+                            "Fiend Cowl": 2,
+                            "Hunter Hood": 1
                         },
                         "Armor": {
-                            "Mercenary Jacket": 3,
+                            "Mercenary Jacket": 4,
                             "Jacket of Tenacity": 1
                         },
                         "Shoes": {
                             "Soldier Boots": 1,
-                            "Assassin Shoes": 1,
+                            "Assassin Shoes": 2,
                             "Sandals of Purity": 2
                         },
                         "Cape": {
                             "Brecilien Cape": 1,
-                            "Avalonian Cape": 1,
+                            "Avalonian Cape": 2,
                             "Undead Cape": 2
                         },
                         "Potion": {
-                            "Minor Poison Potion": 1,
+                            "Minor Poison Potion": 2,
                             "Minor Gigantify Potion": 3
                         },
                         "Food": {
                             "Common Rudd": 1,
                             "Goat Stew": 1,
-                            "Avalonian Goat Stew": 1
+                            "Avalonian Goat Stew": 2
                         }
                     },
                     "gearImages": {
                         "Head": {
                             "Cultist Cowl": "https://render.albiononline.com/v1/item/T8_HEAD_CLOTH_MORGANA.png?quality=1&size=128",
                             "Mage Cowl": "https://render.albiononline.com/v1/item/T8_HEAD_CLOTH_SET3.png?quality=1&size=128",
-                            "Fiend Cowl": "https://render.albiononline.com/v1/item/T8_HEAD_CLOTH_HELL.png?quality=1&size=128"
+                            "Fiend Cowl": "https://render.albiononline.com/v1/item/T8_HEAD_CLOTH_HELL.png?quality=1&size=128",
+                            "Hunter Hood": "https://render.albiononline.com/v1/item/T8_HEAD_LEATHER_SET2.png?quality=1&size=128"
                         },
                         "Armor": {
                             "Mercenary Jacket": "https://render.albiononline.com/v1/item/T8_ARMOR_LEATHER_SET1.png?quality=1&size=128",
@@ -2287,6 +2289,16 @@
                     "winrate": 0.0,
                     "killerAvgIP": 1247.54,
                     "victimAvgIP": 1204.24,
+                    "gearUses": {},
+                    "gearImages": {}
+                },
+                "Fire Staff": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1309.97,
+                    "victimAvgIP": 1309.74,
                     "gearUses": {},
                     "gearImages": {}
                 }
@@ -5863,6 +5875,54 @@
                         },
                         "Food": {
                             "Goat Stew": "https://render.albiononline.com/v1/item/T8_MEAL_STEW.png?quality=1&size=128"
+                        }
+                    }
+                },
+                "Dual Swords": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1309.74,
+                    "victimAvgIP": 1309.97,
+                    "gearUses": {
+                        "Head": {
+                            "Mage Cowl": 1
+                        },
+                        "Armor": {
+                            "Assassin Jacket": 1
+                        },
+                        "Shoes": {
+                            "Knight Boots": 1
+                        },
+                        "OffHand": {
+                            "Tome of Spells": 1
+                        },
+                        "Cape": {
+                            "Martlock Cape": 1
+                        },
+                        "Potion": {
+                            "Minor Gigantify Potion": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Mage Cowl": "https://render.albiononline.com/v1/item/T8_HEAD_CLOTH_SET3.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Assassin Jacket": "https://render.albiononline.com/v1/item/T8_ARMOR_LEATHER_SET3.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Knight Boots": "https://render.albiononline.com/v1/item/T8_SHOES_PLATE_SET2.png?quality=1&size=128"
+                        },
+                        "OffHand": {
+                            "Tome of Spells": "https://render.albiononline.com/v1/item/T8_OFF_BOOK.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Martlock Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_FW_MARTLOCK.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Minor Gigantify Potion": "https://render.albiononline.com/v1/item/T7_POTION_REVIVE.png?quality=1&size=128"
                         }
                     }
                 }
@@ -13637,6 +13697,16 @@
                             "Minor Healing Potion": "https://render.albiononline.com/v1/item/T6_POTION_HEAL.png?quality=1&size=128"
                         }
                     }
+                },
+                "Flamewalker Staff": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1637.16,
+                    "victimAvgIP": 1562.83,
+                    "gearUses": {},
+                    "gearImages": {}
                 }
             }
         },
@@ -16237,6 +16307,54 @@
                     "victimAvgIP": 1603.71,
                     "gearUses": {},
                     "gearImages": {}
+                },
+                "Chillhowl": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1562.83,
+                    "victimAvgIP": 1637.16,
+                    "gearUses": {
+                        "Head": {
+                            "Dragonslayer Hood": 1
+                        },
+                        "Armor": {
+                            "Cultist Robe": 1
+                        },
+                        "Shoes": {
+                            "Shoes of Tenacity": 1
+                        },
+                        "OffHand": {
+                            "Sarcophagus": 1
+                        },
+                        "Cape": {
+                            "Smuggler Cape": 1
+                        },
+                        "Potion": {
+                            "Minor Healing Potion": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Dragonslayer Hood": "https://render.albiononline.com/v1/item/T8_HEAD_LEATHER_DRAGON.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Cultist Robe": "https://render.albiononline.com/v1/item/T8_ARMOR_CLOTH_MORGANA.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Shoes of Tenacity": "https://render.albiononline.com/v1/item/T8_SHOES_LEATHER_AVALON.png?quality=1&size=128"
+                        },
+                        "OffHand": {
+                            "Sarcophagus": "https://render.albiononline.com/v1/item/T8_OFF_TOWERSHIELD_UNDEAD.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Smuggler Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_SMUGGLER.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Minor Healing Potion": "https://render.albiononline.com/v1/item/T6_POTION_HEAL.png?quality=1&size=128"
+                        }
+                    }
                 }
             }
         },
