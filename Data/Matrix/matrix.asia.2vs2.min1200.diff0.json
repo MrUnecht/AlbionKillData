@@ -3,8 +3,8 @@
     "fightSize": "2vs2",
     "minIP": 1200,
     "maxIPDiff": 0,
-    "totalKills": 246,
-    "totalWeapons": 88,
+    "totalKills": 248,
+    "totalWeapons": 89,
     "weapons": {
         "Bear Paws": {
             "name": "Bear Paws",
@@ -3193,27 +3193,29 @@
                     "gearImages": {}
                 },
                 "Frost Staff": {
-                    "wins": 1,
+                    "wins": 2,
                     "losses": 1,
-                    "fights": 2,
-                    "winrate": 50.0,
-                    "killerAvgIP": 1253.35,
-                    "victimAvgIP": 1394.66,
+                    "fights": 3,
+                    "winrate": 66.67,
+                    "killerAvgIP": 1350.75,
+                    "victimAvgIP": 1352.84,
                     "gearUses": {
                         "Head": {
-                            "Stalker Hood": 1
+                            "Stalker Hood": 2
                         },
                         "Armor": {
-                            "Cleric Robe": 1
+                            "Cleric Robe": 2
                         },
                         "Shoes": {
-                            "Assassin Shoes": 1
+                            "Assassin Shoes": 2
                         },
                         "Cape": {
-                            "Thetford Cape": 1
+                            "Thetford Cape": 1,
+                            "Undead Cape": 1
                         },
                         "Potion": {
-                            "Minor Gigantify Potion": 1
+                            "Minor Gigantify Potion": 1,
+                            "Minor Resistance Potion": 1
                         }
                     },
                     "gearImages": {
@@ -3227,10 +3229,12 @@
                             "Assassin Shoes": "https://render.albiononline.com/v1/item/T8_SHOES_LEATHER_SET3.png?quality=1&size=128"
                         },
                         "Cape": {
-                            "Thetford Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_FW_THETFORD.png?quality=1&size=128"
+                            "Thetford Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_FW_THETFORD.png?quality=1&size=128",
+                            "Undead Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_UNDEAD.png?quality=1&size=128"
                         },
                         "Potion": {
-                            "Minor Gigantify Potion": "https://render.albiononline.com/v1/item/T7_POTION_REVIVE.png?quality=1&size=128"
+                            "Minor Gigantify Potion": "https://render.albiononline.com/v1/item/T7_POTION_REVIVE.png?quality=1&size=128",
+                            "Minor Resistance Potion": "https://render.albiononline.com/v1/item/T7_POTION_STONESKIN.png?quality=1&size=128"
                         }
                     }
                 },
@@ -3732,11 +3736,11 @@
                 },
                 "Claymore": {
                     "wins": 1,
-                    "losses": 1,
-                    "fights": 2,
-                    "winrate": 50.0,
-                    "killerAvgIP": 1394.66,
-                    "victimAvgIP": 1253.35,
+                    "losses": 2,
+                    "fights": 3,
+                    "winrate": 33.33,
+                    "killerAvgIP": 1352.84,
+                    "victimAvgIP": 1350.75,
                     "gearUses": {
                         "Head": {
                             "Cowl of Purity": 1
@@ -11485,6 +11489,48 @@
                     "victimAvgIP": 1336.18,
                     "gearUses": {},
                     "gearImages": {}
+                },
+                "Tombhammer": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1479.32,
+                    "victimAvgIP": 1235.69,
+                    "gearUses": {
+                        "Head": {
+                            "Fiend Cowl": 1
+                        },
+                        "Armor": {
+                            "Assassin Jacket": 1
+                        },
+                        "Shoes": {
+                            "Hellion Shoes": 1
+                        },
+                        "Cape": {
+                            "Undead Cape": 1
+                        },
+                        "Potion": {
+                            "Invisibility Potion": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Fiend Cowl": "https://render.albiononline.com/v1/item/T8_HEAD_CLOTH_HELL.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Assassin Jacket": "https://render.albiononline.com/v1/item/T8_ARMOR_LEATHER_SET3.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Hellion Shoes": "https://render.albiononline.com/v1/item/T8_SHOES_LEATHER_HELL.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Undead Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_UNDEAD.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Invisibility Potion": "https://render.albiononline.com/v1/item/T8_POTION_CLEANSE.png?quality=1&size=128"
+                        }
+                    }
                 }
             }
         },
@@ -13021,6 +13067,22 @@
                     "winrate": 0.0,
                     "killerAvgIP": 1386.85,
                     "victimAvgIP": 1405.42,
+                    "gearUses": {},
+                    "gearImages": {}
+                }
+            }
+        },
+        "Tombhammer": {
+            "name": "Tombhammer",
+            "image": "https://render.albiononline.com/v1/item/T8_2H_HAMMER_UNDEAD.png?quality=1&size=128",
+            "matchups": {
+                "Dagger Pair": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1235.69,
+                    "victimAvgIP": 1479.32,
                     "gearUses": {},
                     "gearImages": {}
                 }

@@ -3,7 +3,7 @@
     "fightSize": "2vs2",
     "minIP": 1200,
     "maxIPDiff": 100,
-    "totalKills": 105,
+    "totalKills": 106,
     "totalWeapons": 66,
     "weapons": {
         "Whispering Bow": {
@@ -975,6 +975,16 @@
                     "winrate": 0.0,
                     "killerAvgIP": 1282.68,
                     "victimAvgIP": 1340.81,
+                    "gearUses": {},
+                    "gearImages": {}
+                },
+                "Mistpiercer": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1204.23,
+                    "victimAvgIP": 1235.26,
                     "gearUses": {},
                     "gearImages": {}
                 }
@@ -5443,6 +5453,48 @@
                     "victimAvgIP": 1289.55,
                     "gearUses": {},
                     "gearImages": {}
+                },
+                "Battleaxe": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1235.26,
+                    "victimAvgIP": 1204.23,
+                    "gearUses": {
+                        "Head": {
+                            "Soldier Helmet": 1
+                        },
+                        "Armor": {
+                            "Cleric Robe": 1
+                        },
+                        "Shoes": {
+                            "Mercenary Shoes": 1
+                        },
+                        "Cape": {
+                            "Morgana Cape": 1
+                        },
+                        "Potion": {
+                            "Minor Poison Potion": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Soldier Helmet": "https://render.albiononline.com/v1/item/T8_HEAD_PLATE_SET1.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Cleric Robe": "https://render.albiononline.com/v1/item/T8_ARMOR_CLOTH_SET2.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Mercenary Shoes": "https://render.albiononline.com/v1/item/T8_SHOES_LEATHER_SET1.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Morgana Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_MORGANA.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Minor Poison Potion": "https://render.albiononline.com/v1/item/T8_POTION_COOLDOWN.png?quality=1&size=128"
+                        }
+                    }
                 }
             }
         },

@@ -3,8 +3,8 @@
     "fightSize": "others",
     "minIP": 1500,
     "maxIPDiff": 100,
-    "totalKills": 34,
-    "totalWeapons": 41,
+    "totalKills": 35,
+    "totalWeapons": 43,
     "weapons": {
         "Infernal Scythe": {
             "name": "Infernal Scythe",
@@ -2107,6 +2107,70 @@
                     "winrate": 0.0,
                     "killerAvgIP": 1577.9,
                     "victimAvgIP": 1519.22,
+                    "gearUses": {},
+                    "gearImages": {}
+                }
+            }
+        },
+        "Ursine Maulers": {
+            "name": "Ursine Maulers",
+            "image": "https://render.albiononline.com/v1/item/T8_2H_KNUCKLES_KEEPER.png?quality=1&size=128",
+            "matchups": {
+                "Staff of Balance": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1595.16,
+                    "victimAvgIP": 1562.96,
+                    "gearUses": {
+                        "Head": {
+                            "Assassin Hood": 1
+                        },
+                        "Armor": {
+                            "Soldier Armor": 1
+                        },
+                        "Shoes": {
+                            "Stalker Shoes": 1
+                        },
+                        "Cape": {
+                            "Smuggler Cape": 1
+                        },
+                        "Potion": {
+                            "Minor Gigantify Potion": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Assassin Hood": "https://render.albiononline.com/v1/item/T8_HEAD_LEATHER_SET3.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Soldier Armor": "https://render.albiononline.com/v1/item/T8_ARMOR_PLATE_SET1.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Stalker Shoes": "https://render.albiononline.com/v1/item/T8_SHOES_LEATHER_MORGANA.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Smuggler Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_SMUGGLER.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Minor Gigantify Potion": "https://render.albiononline.com/v1/item/T7_POTION_REVIVE.png?quality=1&size=128"
+                        }
+                    }
+                }
+            }
+        },
+        "Staff of Balance": {
+            "name": "Staff of Balance",
+            "image": "https://render.albiononline.com/v1/item/T8_2H_ROCKSTAFF_KEEPER.png?quality=1&size=128",
+            "matchups": {
+                "Ursine Maulers": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1562.96,
+                    "victimAvgIP": 1595.16,
                     "gearUses": {},
                     "gearImages": {}
                 }
