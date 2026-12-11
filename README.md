@@ -268,10 +268,10 @@ The workflow is scheduled to run every five minutes and can also be triggered ma
 - [ ] Expand statistical analysis and weapon rankings.
 - [ ] Improve fight detection and identification of third-party interference.
 - [ ] Develop a statistically weighted weapon tier list.
-- [ ] Add Tests
+- [x] Add Tests
 - [ ] Add a way to Change Data without reseting Collection
-- [ ] Add below Table Tierlist
-- [ ] Add Calucation on Winrate against each other weapon, add info to table
+- [x] Add below Table Tierlist 
+- [x] Add Calucation on Winrate against each other weapon, add info to table
 
 ## Main Objective
 

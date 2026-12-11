@@ -1,0 +1,8 @@
+How to run the dashboard locally
+You cannot reliably open index.html directly with file://, because browser security restrictions can block JSON fetching.
+
+Instead, start a simple static web server from your project root:
+py -m http.server 8000
+
+
+Then open: http://localhost:8000/dashboard/?utm_source=chatgpt.com
