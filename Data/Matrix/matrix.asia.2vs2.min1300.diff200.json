@@ -3,8 +3,8 @@
     "fightSize": "2vs2",
     "minIP": 1300,
     "maxIPDiff": 200,
-    "totalKills": 59,
-    "totalWeapons": 40,
+    "totalKills": 60,
+    "totalWeapons": 41,
     "weapons": {
         "Bear Paws": {
             "name": "Bear Paws",
@@ -2387,6 +2387,16 @@
                             "Minor Gigantify Potion": "https://render.albiononline.com/v1/item/T7_POTION_REVIVE.png?quality=1&size=128"
                         }
                     }
+                },
+                "Glacial Staff": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1333.03,
+                    "victimAvgIP": 1453.88,
+                    "gearUses": {},
+                    "gearImages": {}
                 }
             }
         },
@@ -3411,6 +3421,54 @@
                         },
                         "Food": {
                             "Greenriver Eel Stew": "https://render.albiononline.com/v1/item/T8_MEAL_STEW_FISH.png?quality=1&size=128"
+                        }
+                    }
+                }
+            }
+        },
+        "Glacial Staff": {
+            "name": "Glacial Staff",
+            "image": "https://render.albiononline.com/v1/item/T8_2H_GLACIALSTAFF.png?quality=1&size=128",
+            "matchups": {
+                "Warbow": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1453.88,
+                    "victimAvgIP": 1333.03,
+                    "gearUses": {
+                        "Head": {
+                            "Helmet of Valor": 1
+                        },
+                        "Armor": {
+                            "Scholar Robe": 1
+                        },
+                        "Shoes": {
+                            "Royal Sandals": 1
+                        },
+                        "Cape": {
+                            "Morgana Cape": 1
+                        },
+                        "Potion": {
+                            "Minor Gigantify Potion": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Helmet of Valor": "https://render.albiononline.com/v1/item/T8_HEAD_PLATE_AVALON.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Scholar Robe": "https://render.albiononline.com/v1/item/T8_ARMOR_CLOTH_SET1.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Royal Sandals": "https://render.albiononline.com/v1/item/T8_SHOES_CLOTH_ROYAL.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Morgana Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_MORGANA.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Minor Gigantify Potion": "https://render.albiononline.com/v1/item/T7_POTION_REVIVE.png?quality=1&size=128"
                         }
                     }
                 }
