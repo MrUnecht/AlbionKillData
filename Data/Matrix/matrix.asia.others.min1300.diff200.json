@@ -3,8 +3,8 @@
     "fightSize": "others",
     "minIP": 1300,
     "maxIPDiff": 200,
-    "totalKills": 97,
-    "totalWeapons": 72,
+    "totalKills": 98,
+    "totalWeapons": 74,
     "weapons": {
         "Dawnsong": {
             "name": "Dawnsong",
@@ -5955,6 +5955,76 @@
                     "winrate": 0.0,
                     "killerAvgIP": 1420.06,
                     "victimAvgIP": 1453.57,
+                    "gearUses": {},
+                    "gearImages": {}
+                }
+            }
+        },
+        "Energy Shaper": {
+            "name": "Energy Shaper",
+            "image": "https://render.albiononline.com/v1/item/T8_2H_CROSSBOW_CANNON_AVALON.png?quality=1&size=128",
+            "matchups": {
+                "Icicle Staff": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1378.5,
+                    "victimAvgIP": 1361.98,
+                    "gearUses": {
+                        "Head": {
+                            "Assassin Hood": 1
+                        },
+                        "Armor": {
+                            "Scholar Robe": 1
+                        },
+                        "Shoes": {
+                            "Stalker Shoes": 1
+                        },
+                        "Cape": {
+                            "Cape": 1
+                        },
+                        "Potion": {
+                            "Minor Gigantify Potion": 1
+                        },
+                        "Food": {
+                            "Goat Stew": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Assassin Hood": "https://render.albiononline.com/v1/item/T8_HEAD_LEATHER_SET3.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Scholar Robe": "https://render.albiononline.com/v1/item/T8_ARMOR_CLOTH_SET1.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Stalker Shoes": "https://render.albiononline.com/v1/item/T8_SHOES_LEATHER_MORGANA.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Cape": "https://render.albiononline.com/v1/item/T8_CAPE.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Minor Gigantify Potion": "https://render.albiononline.com/v1/item/T7_POTION_REVIVE.png?quality=1&size=128"
+                        },
+                        "Food": {
+                            "Goat Stew": "https://render.albiononline.com/v1/item/T8_MEAL_STEW.png?quality=1&size=128"
+                        }
+                    }
+                }
+            }
+        },
+        "Icicle Staff": {
+            "name": "Icicle Staff",
+            "image": "https://render.albiononline.com/v1/item/T8_2H_ICEGAUNTLETS_HELL.png?quality=1&size=128",
+            "matchups": {
+                "Energy Shaper": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1361.98,
+                    "victimAvgIP": 1378.5,
                     "gearUses": {},
                     "gearImages": {}
                 }
