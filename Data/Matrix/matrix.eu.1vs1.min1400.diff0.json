@@ -3,7 +3,7 @@
     "fightSize": "1vs1",
     "minIP": 1400,
     "maxIPDiff": 0,
-    "totalKills": 185,
+    "totalKills": 188,
     "totalWeapons": 61,
     "weapons": {
         "Arclight Blasters": {
@@ -882,11 +882,11 @@
                 },
                 "Dual Swords": {
                     "wins": 0,
-                    "losses": 4,
-                    "fights": 4,
+                    "losses": 5,
+                    "fights": 5,
                     "winrate": 0.0,
-                    "killerAvgIP": 1458.68,
-                    "victimAvgIP": 1519.83,
+                    "killerAvgIP": 1507.68,
+                    "victimAvgIP": 1538.91,
                     "gearUses": {},
                     "gearImages": {}
                 },
@@ -1235,37 +1235,39 @@
                     }
                 },
                 "Deathgivers": {
-                    "wins": 4,
+                    "wins": 5,
                     "losses": 0,
-                    "fights": 4,
+                    "fights": 5,
                     "winrate": 100.0,
-                    "killerAvgIP": 1519.83,
-                    "victimAvgIP": 1458.68,
+                    "killerAvgIP": 1538.91,
+                    "victimAvgIP": 1507.68,
                     "gearUses": {
                         "Head": {
                             "Fiend Cowl": 2,
-                            "Cultist Cowl": 1,
+                            "Cultist Cowl": 2,
                             "Hunter Hood": 1
                         },
                         "Armor": {
-                            "Mercenary Jacket": 4
+                            "Mercenary Jacket": 4,
+                            "Jacket of Tenacity": 1
                         },
                         "Shoes": {
                             "Sandals of Purity": 2,
-                            "Assassin Shoes": 2
+                            "Assassin Shoes": 3
                         },
                         "Cape": {
                             "Undead Cape": 2,
-                            "Smuggler Cape": 1,
+                            "Smuggler Cape": 2,
                             "Avalonian Cape": 1
                         },
                         "Potion": {
                             "Minor Gigantify Potion": 2,
-                            "Minor Healing Potion": 1,
+                            "Minor Healing Potion": 2,
                             "Minor Poison Potion": 1
                         },
                         "Food": {
-                            "Avalonian Goat Stew": 2
+                            "Avalonian Goat Stew": 2,
+                            "Roasted Whitefog Snapper": 1
                         }
                     },
                     "gearImages": {
@@ -1275,7 +1277,8 @@
                             "Hunter Hood": "https://render.albiononline.com/v1/item/T8_HEAD_LEATHER_SET2.png?quality=1&size=128"
                         },
                         "Armor": {
-                            "Mercenary Jacket": "https://render.albiononline.com/v1/item/T8_ARMOR_LEATHER_SET1.png?quality=1&size=128"
+                            "Mercenary Jacket": "https://render.albiononline.com/v1/item/T8_ARMOR_LEATHER_SET1.png?quality=1&size=128",
+                            "Jacket of Tenacity": "https://render.albiononline.com/v1/item/T8_ARMOR_LEATHER_AVALON.png?quality=1&size=128"
                         },
                         "Shoes": {
                             "Sandals of Purity": "https://render.albiononline.com/v1/item/T8_SHOES_CLOTH_AVALON.png?quality=1&size=128",
@@ -1292,7 +1295,8 @@
                             "Minor Poison Potion": "https://render.albiononline.com/v1/item/T8_POTION_COOLDOWN.png?quality=1&size=128"
                         },
                         "Food": {
-                            "Avalonian Goat Stew": "https://render.albiononline.com/v1/item/T8_MEAL_STEW_AVALON.png?quality=1&size=128"
+                            "Avalonian Goat Stew": "https://render.albiononline.com/v1/item/T8_MEAL_STEW_AVALON.png?quality=1&size=128",
+                            "Roasted Whitefog Snapper": "https://render.albiononline.com/v1/item/T7_MEAL_ROAST_FISH.png?quality=1&size=128"
                         }
                     }
                 },
@@ -7169,6 +7173,48 @@
                             "Minor Healing Potion": "https://render.albiononline.com/v1/item/T6_POTION_HEAL.png?quality=1&size=128"
                         }
                     }
+                },
+                "Double Bladed Staff": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1553.64,
+                    "victimAvgIP": 1546.44,
+                    "gearUses": {
+                        "Head": {
+                            "Mage Cowl": 1
+                        },
+                        "Armor": {
+                            "Hellion Jacket": 1
+                        },
+                        "Shoes": {
+                            "Shoes of Tenacity": 1
+                        },
+                        "OffHand": {
+                            "Torch": 1
+                        },
+                        "Cape": {
+                            "Smuggler Cape": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Mage Cowl": "https://render.albiononline.com/v1/item/T8_HEAD_CLOTH_SET3.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Hellion Jacket": "https://render.albiononline.com/v1/item/T8_ARMOR_LEATHER_HELL.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Shoes of Tenacity": "https://render.albiononline.com/v1/item/T8_SHOES_LEATHER_AVALON.png?quality=1&size=128"
+                        },
+                        "OffHand": {
+                            "Torch": "https://render.albiononline.com/v1/item/T8_OFF_TORCH.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Smuggler Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_SMUGGLER.png?quality=1&size=128"
+                        }
+                    }
                 }
             }
         },
@@ -8043,6 +8089,54 @@
                         },
                         "Food": {
                             "Chicken Omelette": "https://render.albiononline.com/v1/item/T7_MEAL_OMELETTE.png?quality=1&size=128"
+                        }
+                    }
+                },
+                "Bloodletter": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1516.05,
+                    "victimAvgIP": 1544.64,
+                    "gearUses": {
+                        "Head": {
+                            "Hunter Hood": 1
+                        },
+                        "Armor": {
+                            "Cultist Robe": 1
+                        },
+                        "Shoes": {
+                            "Mercenary Shoes": 1
+                        },
+                        "OffHand": {
+                            "Mistcaller": 1
+                        },
+                        "Cape": {
+                            "Smuggler Cape": 1
+                        },
+                        "Potion": {
+                            "Minor Gigantify Potion": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Hunter Hood": "https://render.albiononline.com/v1/item/T8_HEAD_LEATHER_SET2.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Cultist Robe": "https://render.albiononline.com/v1/item/T8_ARMOR_CLOTH_MORGANA.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Mercenary Shoes": "https://render.albiononline.com/v1/item/T8_SHOES_LEATHER_SET1.png?quality=1&size=128"
+                        },
+                        "OffHand": {
+                            "Mistcaller": "https://render.albiononline.com/v1/item/T8_OFF_HORN_KEEPER.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Smuggler Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_SMUGGLER.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Minor Gigantify Potion": "https://render.albiononline.com/v1/item/T7_POTION_REVIVE.png?quality=1&size=128"
                         }
                     }
                 }
@@ -9125,6 +9219,16 @@
                             "Chicken Omelette": "https://render.albiononline.com/v1/item/T7_MEAL_OMELETTE.png?quality=1&size=128"
                         }
                     }
+                },
+                "Spear": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1546.44,
+                    "victimAvgIP": 1553.64,
+                    "gearUses": {},
+                    "gearImages": {}
                 }
             }
         },
@@ -9587,6 +9691,16 @@
                             "Minor Healing Potion": "https://render.albiononline.com/v1/item/T6_POTION_HEAL.png?quality=1&size=128"
                         }
                     }
+                },
+                "Chillhowl": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1544.64,
+                    "victimAvgIP": 1516.05,
+                    "gearUses": {},
+                    "gearImages": {}
                 }
             }
         },
