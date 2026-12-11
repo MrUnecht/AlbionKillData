@@ -3,8 +3,8 @@
     "fightSize": "others",
     "minIP": 1500,
     "maxIPDiff": 400,
-    "totalKills": 83,
-    "totalWeapons": 66,
+    "totalKills": 84,
+    "totalWeapons": 67,
     "weapons": {
         "Quarterstaff": {
             "name": "Quarterstaff",
@@ -711,6 +711,16 @@
                             "Chicken Omelette": "https://render.albiononline.com/v1/item/T7_MEAL_OMELETTE.png?quality=1&size=128"
                         }
                     }
+                },
+                "Warbow": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1532.84,
+                    "victimAvgIP": 1557.43,
+                    "gearUses": {},
+                    "gearImages": {}
                 }
             }
         },
@@ -4847,6 +4857,60 @@
                     "victimAvgIP": 1686.5,
                     "gearUses": {},
                     "gearImages": {}
+                }
+            }
+        },
+        "Warbow": {
+            "name": "Warbow",
+            "image": "https://render.albiononline.com/v1/item/T8_2H_WARBOW.png?quality=1&size=128",
+            "matchups": {
+                "Bear Paws": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1557.43,
+                    "victimAvgIP": 1532.84,
+                    "gearUses": {
+                        "Head": {
+                            "Soldier Helmet": 1
+                        },
+                        "Armor": {
+                            "Dragonslayer Jacket": 1
+                        },
+                        "Shoes": {
+                            "Royal Shoes": 1
+                        },
+                        "Cape": {
+                            "Thetford Cape": 1
+                        },
+                        "Potion": {
+                            "Minor Acid Potion": 1
+                        },
+                        "Food": {
+                            "Goat Stew": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Soldier Helmet": "https://render.albiononline.com/v1/item/T8_HEAD_PLATE_SET1.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Dragonslayer Jacket": "https://render.albiononline.com/v1/item/T8_ARMOR_LEATHER_DRAGON.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Royal Shoes": "https://render.albiononline.com/v1/item/T8_SHOES_LEATHER_ROYAL.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Thetford Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_FW_THETFORD.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Minor Acid Potion": "https://render.albiononline.com/v1/item/T7_POTION_ACID.png?quality=1&size=128"
+                        },
+                        "Food": {
+                            "Goat Stew": "https://render.albiononline.com/v1/item/T8_MEAL_STEW.png?quality=1&size=128"
+                        }
+                    }
                 }
             }
         }
