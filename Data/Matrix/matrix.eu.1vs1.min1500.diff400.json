@@ -3,7 +3,7 @@
     "fightSize": "1vs1",
     "minIP": 1500,
     "maxIPDiff": 400,
-    "totalKills": 31,
+    "totalKills": 33,
     "totalWeapons": 31,
     "weapons": {
         "Arclight Blasters": {
@@ -225,6 +225,16 @@
                             "Minor Healing Potion": "https://render.albiononline.com/v1/item/T6_POTION_HEAL.png?quality=1&size=128"
                         }
                     }
+                },
+                "Cursed Staff": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1505.15,
+                    "victimAvgIP": 1581.5,
+                    "gearUses": {},
+                    "gearImages": {}
                 }
             }
         },
@@ -1070,11 +1080,11 @@
                 },
                 "Daybreaker": {
                     "wins": 0,
-                    "losses": 1,
-                    "fights": 1,
+                    "losses": 2,
+                    "fights": 2,
                     "winrate": 0.0,
-                    "killerAvgIP": 1565.69,
-                    "victimAvgIP": 1528.78,
+                    "killerAvgIP": 1584.41,
+                    "victimAvgIP": 1570.45,
                     "gearUses": {},
                     "gearImages": {}
                 }
@@ -1189,6 +1199,60 @@
                     "victimAvgIP": 1601.88,
                     "gearUses": {},
                     "gearImages": {}
+                },
+                "Deathgivers": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1581.5,
+                    "victimAvgIP": 1505.15,
+                    "gearUses": {
+                        "Head": {
+                            "Cultist Cowl": 1
+                        },
+                        "Armor": {
+                            "Soldier Armor": 1
+                        },
+                        "Shoes": {
+                            "Demon Boots": 1
+                        },
+                        "OffHand": {
+                            "Muisak": 1
+                        },
+                        "Cape": {
+                            "Martlock Cape": 1
+                        },
+                        "Potion": {
+                            "Minor Healing Potion": 1
+                        },
+                        "Food": {
+                            "Carrot Soup": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Cultist Cowl": "https://render.albiononline.com/v1/item/T8_HEAD_CLOTH_MORGANA.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Soldier Armor": "https://render.albiononline.com/v1/item/T8_ARMOR_PLATE_SET1.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Demon Boots": "https://render.albiononline.com/v1/item/T8_SHOES_PLATE_HELL.png?quality=1&size=128"
+                        },
+                        "OffHand": {
+                            "Muisak": "https://render.albiononline.com/v1/item/T8_OFF_DEMONSKULL_HELL.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Martlock Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_FW_MARTLOCK.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Minor Healing Potion": "https://render.albiononline.com/v1/item/T6_POTION_HEAL.png?quality=1&size=128"
+                        },
+                        "Food": {
+                            "Carrot Soup": "https://render.albiononline.com/v1/item/T5_MEAL_SOUP.png?quality=1&size=128"
+                        }
+                    }
                 }
             }
         },
@@ -1601,30 +1665,33 @@
                     "gearImages": {}
                 },
                 "Spear": {
-                    "wins": 1,
+                    "wins": 2,
                     "losses": 0,
-                    "fights": 1,
+                    "fights": 2,
                     "winrate": 100.0,
-                    "killerAvgIP": 1528.78,
-                    "victimAvgIP": 1565.69,
+                    "killerAvgIP": 1570.45,
+                    "victimAvgIP": 1584.41,
                     "gearUses": {
                         "Head": {
-                            "Hood of Tenacity": 1
+                            "Hood of Tenacity": 2
                         },
                         "Armor": {
-                            "Hellion Jacket": 1
+                            "Hellion Jacket": 2
                         },
                         "Shoes": {
-                            "Shoes of Tenacity": 1
+                            "Shoes of Tenacity": 2
                         },
                         "OffHand": {
-                            "Torch": 1
+                            "Torch": 2
                         },
                         "Cape": {
-                            "Smuggler Cape": 1
+                            "Smuggler Cape": 2
                         },
                         "Potion": {
-                            "Minor Healing Potion": 1
+                            "Minor Healing Potion": 2
+                        },
+                        "Food": {
+                            "Roasted Whitefog Snapper": 1
                         }
                     },
                     "gearImages": {
@@ -1645,6 +1712,9 @@
                         },
                         "Potion": {
                             "Minor Healing Potion": "https://render.albiononline.com/v1/item/T6_POTION_HEAL.png?quality=1&size=128"
+                        },
+                        "Food": {
+                            "Roasted Whitefog Snapper": "https://render.albiononline.com/v1/item/T7_MEAL_ROAST_FISH.png?quality=1&size=128"
                         }
                     }
                 }
