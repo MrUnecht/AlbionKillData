@@ -3,7 +3,7 @@
     "fightSize": "2vs2",
     "minIP": 1300,
     "maxIPDiff": 400,
-    "totalKills": 99,
+    "totalKills": 101,
     "totalWeapons": 59,
     "weapons": {
         "Bloodmoon Staff": {
@@ -608,11 +608,11 @@
                 },
                 "Carving Sword": {
                     "wins": 0,
-                    "losses": 3,
-                    "fights": 3,
+                    "losses": 4,
+                    "fights": 4,
                     "winrate": 0.0,
-                    "killerAvgIP": 1373.76,
-                    "victimAvgIP": 1487.56,
+                    "killerAvgIP": 1396.9,
+                    "victimAvgIP": 1506.35,
                     "gearUses": {},
                     "gearImages": {}
                 },
@@ -1937,30 +1937,32 @@
                     }
                 },
                 "Holy Staff": {
-                    "wins": 3,
+                    "wins": 4,
                     "losses": 0,
-                    "fights": 3,
+                    "fights": 4,
                     "winrate": 100.0,
-                    "killerAvgIP": 1487.56,
-                    "victimAvgIP": 1373.76,
+                    "killerAvgIP": 1506.35,
+                    "victimAvgIP": 1396.9,
                     "gearUses": {
                         "Head": {
-                            "Fiend Cowl": 3
+                            "Fiend Cowl": 3,
+                            "Cowl of Purity": 1
                         },
                         "Armor": {
                             "Mage Robe": 1,
-                            "Robe of Purity": 2
+                            "Robe of Purity": 3
                         },
                         "Shoes": {
-                            "Assassin Shoes": 3
+                            "Assassin Shoes": 3,
+                            "Royal Sandals": 1
                         },
                         "Cape": {
                             "Caerleon Cape": 1,
-                            "Thetford Cape": 1,
+                            "Thetford Cape": 2,
                             "Smuggler Cape": 1
                         },
                         "Potion": {
-                            "Minor Energy Potion": 1,
+                            "Minor Energy Potion": 2,
                             "Minor Cleansing Potion": 1,
                             "Minor Hellfire Potion": 1
                         },
@@ -1970,14 +1972,16 @@
                     },
                     "gearImages": {
                         "Head": {
-                            "Fiend Cowl": "https://render.albiononline.com/v1/item/T8_HEAD_CLOTH_HELL.png?quality=1&size=128"
+                            "Fiend Cowl": "https://render.albiononline.com/v1/item/T8_HEAD_CLOTH_HELL.png?quality=1&size=128",
+                            "Cowl of Purity": "https://render.albiononline.com/v1/item/T8_HEAD_CLOTH_AVALON.png?quality=1&size=128"
                         },
                         "Armor": {
                             "Mage Robe": "https://render.albiononline.com/v1/item/T8_ARMOR_CLOTH_SET3.png?quality=1&size=128",
                             "Robe of Purity": "https://render.albiononline.com/v1/item/T8_ARMOR_CLOTH_AVALON.png?quality=1&size=128"
                         },
                         "Shoes": {
-                            "Assassin Shoes": "https://render.albiononline.com/v1/item/T8_SHOES_LEATHER_SET3.png?quality=1&size=128"
+                            "Assassin Shoes": "https://render.albiononline.com/v1/item/T8_SHOES_LEATHER_SET3.png?quality=1&size=128",
+                            "Royal Sandals": "https://render.albiononline.com/v1/item/T8_SHOES_CLOTH_ROYAL.png?quality=1&size=128"
                         },
                         "Cape": {
                             "Caerleon Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_FW_CAERLEON.png?quality=1&size=128",
@@ -2499,6 +2503,48 @@
                     "victimAvgIP": 1549.23,
                     "gearUses": {},
                     "gearImages": {}
+                },
+                "Carving Sword": {
+                    "wins": 0,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1562.71,
+                    "victimAvgIP": 1518.68,
+                    "gearUses": {
+                        "Head": {
+                            "Cowl of Purity": 1
+                        },
+                        "Armor": {
+                            "Robe of Purity": 1
+                        },
+                        "Shoes": {
+                            "Royal Sandals": 1
+                        },
+                        "Cape": {
+                            "Thetford Cape": 1
+                        },
+                        "Potion": {
+                            "Minor Energy Potion": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Cowl of Purity": "https://render.albiononline.com/v1/item/T8_HEAD_CLOTH_AVALON.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Robe of Purity": "https://render.albiononline.com/v1/item/T8_ARMOR_CLOTH_AVALON.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Royal Sandals": "https://render.albiononline.com/v1/item/T8_SHOES_CLOTH_ROYAL.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Thetford Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_FW_THETFORD.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Minor Energy Potion": "https://render.albiononline.com/v1/item/T6_POTION_ENERGY.png?quality=1&size=128"
+                        }
+                    }
                 }
             }
         },
