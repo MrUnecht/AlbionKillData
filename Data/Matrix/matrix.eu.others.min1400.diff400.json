@@ -3,8 +3,8 @@
     "fightSize": "others",
     "minIP": 1400,
     "maxIPDiff": 400,
-    "totalKills": 44,
-    "totalWeapons": 42,
+    "totalKills": 46,
+    "totalWeapons": 44,
     "weapons": {
         "Arctic Staff": {
             "name": "Arctic Staff",
@@ -333,6 +333,16 @@
                             "Goat Stew": "https://render.albiononline.com/v1/item/T8_MEAL_STEW.png?quality=1&size=128"
                         }
                     }
+                },
+                "Claymore": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1530.24,
+                    "victimAvgIP": 1513.57,
+                    "gearUses": {},
+                    "gearImages": {}
                 }
             }
         },
@@ -2349,6 +2359,16 @@
                             "Goat Stew": "https://render.albiononline.com/v1/item/T8_MEAL_STEW.png?quality=1&size=128"
                         }
                     }
+                },
+                "Great Frost Staff": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1637.14,
+                    "victimAvgIP": 1482.61,
+                    "gearUses": {},
+                    "gearImages": {}
                 }
             }
         },
@@ -2703,6 +2723,108 @@
                     "victimAvgIP": 1415.99,
                     "gearUses": {},
                     "gearImages": {}
+                }
+            }
+        },
+        "Claymore": {
+            "name": "Claymore",
+            "image": "https://render.albiononline.com/v1/item/T8_2H_CLAYMORE.png?quality=1&size=128",
+            "matchups": {
+                "Hellspawn Staff": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1513.57,
+                    "victimAvgIP": 1530.24,
+                    "gearUses": {
+                        "Head": {
+                            "Stalker Hood": 1
+                        },
+                        "Armor": {
+                            "Mage Robe": 1
+                        },
+                        "Shoes": {
+                            "Assassin Shoes": 1
+                        },
+                        "Cape": {
+                            "Lymhurst Cape": 1
+                        },
+                        "Food": {
+                            "Goat Stew": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Stalker Hood": "https://render.albiononline.com/v1/item/T8_HEAD_LEATHER_MORGANA.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Mage Robe": "https://render.albiononline.com/v1/item/T8_ARMOR_CLOTH_SET3.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Assassin Shoes": "https://render.albiononline.com/v1/item/T8_SHOES_LEATHER_SET3.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Lymhurst Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_FW_LYMHURST.png?quality=1&size=128"
+                        },
+                        "Food": {
+                            "Goat Stew": "https://render.albiononline.com/v1/item/T8_MEAL_STEW.png?quality=1&size=128"
+                        }
+                    }
+                }
+            }
+        },
+        "Great Frost Staff": {
+            "name": "Great Frost Staff",
+            "image": "https://render.albiononline.com/v1/item/T8_2H_FROSTSTAFF.png?quality=1&size=128",
+            "matchups": {
+                "Forge Hammers": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1482.61,
+                    "victimAvgIP": 1637.14,
+                    "gearUses": {
+                        "Head": {
+                            "Soldier Helmet": 1
+                        },
+                        "Armor": {
+                            "Cleric Robe": 1
+                        },
+                        "Shoes": {
+                            "Scholar Sandals": 1
+                        },
+                        "Cape": {
+                            "Undead Cape": 1
+                        },
+                        "Potion": {
+                            "Minor Gigantify Potion": 1
+                        },
+                        "Food": {
+                            "Greenriver Eel Stew": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Soldier Helmet": "https://render.albiononline.com/v1/item/T8_HEAD_PLATE_SET1.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Cleric Robe": "https://render.albiononline.com/v1/item/T8_ARMOR_CLOTH_SET2.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Scholar Sandals": "https://render.albiononline.com/v1/item/T8_SHOES_CLOTH_SET1.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Undead Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_UNDEAD.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Minor Gigantify Potion": "https://render.albiononline.com/v1/item/T7_POTION_REVIVE.png?quality=1&size=128"
+                        },
+                        "Food": {
+                            "Greenriver Eel Stew": "https://render.albiononline.com/v1/item/T8_MEAL_STEW_FISH.png?quality=1&size=128"
+                        }
+                    }
                 }
             }
         }

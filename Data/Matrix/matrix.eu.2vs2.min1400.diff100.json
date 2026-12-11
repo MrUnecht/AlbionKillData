@@ -3,8 +3,8 @@
     "fightSize": "2vs2",
     "minIP": 1400,
     "maxIPDiff": 100,
-    "totalKills": 5,
-    "totalWeapons": 7,
+    "totalKills": 6,
+    "totalWeapons": 9,
     "weapons": {
         "Hellspawn Staff": {
             "name": "Hellspawn Staff",
@@ -275,6 +275,70 @@
                     "winrate": 0.0,
                     "killerAvgIP": 1465.34,
                     "victimAvgIP": 1485.71,
+                    "gearUses": {},
+                    "gearImages": {}
+                }
+            }
+        },
+        "Deathgivers": {
+            "name": "Deathgivers",
+            "image": "https://render.albiononline.com/v1/item/T8_2H_DUALSICKLE_UNDEAD.png?quality=1&size=128",
+            "matchups": {
+                "Blazing Staff": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1407.8,
+                    "victimAvgIP": 1423.02,
+                    "gearUses": {
+                        "Head": {
+                            "Stalker Hood": 1
+                        },
+                        "Armor": {
+                            "Mage Robe": 1
+                        },
+                        "Shoes": {
+                            "Assassin Shoes": 1
+                        },
+                        "Cape": {
+                            "Avalonian Cape": 1
+                        },
+                        "Potion": {
+                            "Minor Cleansing Potion": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Stalker Hood": "https://render.albiononline.com/v1/item/T8_HEAD_LEATHER_MORGANA.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Mage Robe": "https://render.albiononline.com/v1/item/T8_ARMOR_CLOTH_SET3.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Assassin Shoes": "https://render.albiononline.com/v1/item/T8_SHOES_LEATHER_SET3.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Avalonian Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_AVALON.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Minor Cleansing Potion": "https://render.albiononline.com/v1/item/T7_POTION_CLEANSE2.png?quality=1&size=128"
+                        }
+                    }
+                }
+            }
+        },
+        "Blazing Staff": {
+            "name": "Blazing Staff",
+            "image": "https://render.albiononline.com/v1/item/T8_2H_INFERNOSTAFF_MORGANA.png?quality=1&size=128",
+            "matchups": {
+                "Deathgivers": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1423.02,
+                    "victimAvgIP": 1407.8,
                     "gearUses": {},
                     "gearImages": {}
                 }

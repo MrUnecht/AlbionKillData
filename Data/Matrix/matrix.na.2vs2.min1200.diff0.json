@@ -3,8 +3,8 @@
     "fightSize": "2vs2",
     "minIP": 1200,
     "maxIPDiff": 0,
-    "totalKills": 32,
-    "totalWeapons": 34,
+    "totalKills": 33,
+    "totalWeapons": 35,
     "weapons": {
         "Fire Staff": {
             "name": "Fire Staff",
@@ -927,6 +927,48 @@
                     "victimAvgIP": 1474.04,
                     "gearUses": {},
                     "gearImages": {}
+                },
+                "Frost Staff": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1297.91,
+                    "victimAvgIP": 1327.99,
+                    "gearUses": {
+                        "Head": {
+                            "Guardian Helmet": 1
+                        },
+                        "Armor": {
+                            "Mercenary Jacket": 1
+                        },
+                        "Shoes": {
+                            "Soldier Boots": 1
+                        },
+                        "OffHand": {
+                            "Muisak": 1
+                        },
+                        "Cape": {
+                            "Lymhurst Cape": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Guardian Helmet": "https://render.albiononline.com/v1/item/T8_HEAD_PLATE_SET3.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Mercenary Jacket": "https://render.albiononline.com/v1/item/T8_ARMOR_LEATHER_SET1.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Soldier Boots": "https://render.albiononline.com/v1/item/T8_SHOES_PLATE_SET1.png?quality=1&size=128"
+                        },
+                        "OffHand": {
+                            "Muisak": "https://render.albiononline.com/v1/item/T8_OFF_DEMONSKULL_HELL.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Lymhurst Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_FW_LYMHURST.png?quality=1&size=128"
+                        }
+                    }
                 }
             }
         },
@@ -2057,6 +2099,22 @@
                     "winrate": 0.0,
                     "killerAvgIP": 1265.64,
                     "victimAvgIP": 1247.22,
+                    "gearUses": {},
+                    "gearImages": {}
+                }
+            }
+        },
+        "Frost Staff": {
+            "name": "Frost Staff",
+            "image": "https://render.albiononline.com/v1/item/T8_MAIN_FROSTSTAFF.png?quality=1&size=128",
+            "matchups": {
+                "Battleaxe": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1327.99,
+                    "victimAvgIP": 1297.91,
                     "gearUses": {},
                     "gearImages": {}
                 }
