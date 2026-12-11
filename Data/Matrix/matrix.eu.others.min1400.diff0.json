@@ -3,8 +3,8 @@
     "fightSize": "others",
     "minIP": 1400,
     "maxIPDiff": 0,
-    "totalKills": 3,
-    "totalWeapons": 6,
+    "totalKills": 4,
+    "totalWeapons": 8,
     "weapons": {
         "Arctic Staff": {
             "name": "Arctic Staff",
@@ -205,6 +205,70 @@
                     "winrate": 0.0,
                     "killerAvgIP": 1451.54,
                     "victimAvgIP": 1608.8,
+                    "gearUses": {},
+                    "gearImages": {}
+                }
+            }
+        },
+        "Deathgivers": {
+            "name": "Deathgivers",
+            "image": "https://render.albiononline.com/v1/item/T8_2H_DUALSICKLE_UNDEAD.png?quality=1&size=128",
+            "matchups": {
+                "Dagger": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1664.21,
+                    "victimAvgIP": 1441.8,
+                    "gearUses": {
+                        "Head": {
+                            "Mercenary Hood": 1
+                        },
+                        "Armor": {
+                            "Hellion Jacket": 1
+                        },
+                        "Shoes": {
+                            "Sandals of Purity": 1
+                        },
+                        "Cape": {
+                            "Smuggler Cape": 1
+                        },
+                        "Potion": {
+                            "Minor Healing Potion": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Mercenary Hood": "https://render.albiononline.com/v1/item/T8_HEAD_LEATHER_SET1.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Hellion Jacket": "https://render.albiononline.com/v1/item/T8_ARMOR_LEATHER_HELL.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Sandals of Purity": "https://render.albiononline.com/v1/item/T8_SHOES_CLOTH_AVALON.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Smuggler Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_SMUGGLER.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Minor Healing Potion": "https://render.albiononline.com/v1/item/T6_POTION_HEAL.png?quality=1&size=128"
+                        }
+                    }
+                }
+            }
+        },
+        "Dagger": {
+            "name": "Dagger",
+            "image": "https://render.albiononline.com/v1/item/T8_MAIN_DAGGER.png?quality=1&size=128",
+            "matchups": {
+                "Deathgivers": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1441.8,
+                    "victimAvgIP": 1664.21,
                     "gearUses": {},
                     "gearImages": {}
                 }
