@@ -3,8 +3,8 @@
     "fightSize": "2vs2",
     "minIP": 1200,
     "maxIPDiff": 300,
-    "totalKills": 27,
-    "totalWeapons": 30,
+    "totalKills": 29,
+    "totalWeapons": 32,
     "weapons": {
         "Fire Staff": {
             "name": "Fire Staff",
@@ -1483,6 +1483,16 @@
                             "Chicken Pie": "https://render.albiononline.com/v1/item/T7_MEAL_PIE.png?quality=1&size=128"
                         }
                     }
+                },
+                "Holy Staff": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1544.04,
+                    "victimAvgIP": 1287.55,
+                    "gearUses": {},
+                    "gearImages": {}
                 }
             }
         },
@@ -1515,6 +1525,60 @@
                     "victimAvgIP": 1344.24,
                     "gearUses": {},
                     "gearImages": {}
+                },
+                "Dagger": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1287.55,
+                    "victimAvgIP": 1544.04,
+                    "gearUses": {
+                        "Head": {
+                            "Scholar Cowl": 1
+                        },
+                        "Armor": {
+                            "Cleric Robe": 1
+                        },
+                        "Shoes": {
+                            "Mage Sandals": 1
+                        },
+                        "OffHand": {
+                            "Mistcaller": 1
+                        },
+                        "Cape": {
+                            "Lymhurst Cape": 1
+                        },
+                        "Potion": {
+                            "Minor Gigantify Potion": 1
+                        },
+                        "Food": {
+                            "Chicken Omelette": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Scholar Cowl": "https://render.albiononline.com/v1/item/T8_HEAD_CLOTH_SET1.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Cleric Robe": "https://render.albiononline.com/v1/item/T8_ARMOR_CLOTH_SET2.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Mage Sandals": "https://render.albiononline.com/v1/item/T8_SHOES_CLOTH_SET3.png?quality=1&size=128"
+                        },
+                        "OffHand": {
+                            "Mistcaller": "https://render.albiononline.com/v1/item/T8_OFF_HORN_KEEPER.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Lymhurst Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_FW_LYMHURST.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Minor Gigantify Potion": "https://render.albiononline.com/v1/item/T7_POTION_REVIVE.png?quality=1&size=128"
+                        },
+                        "Food": {
+                            "Chicken Omelette": "https://render.albiononline.com/v1/item/T7_MEAL_OMELETTE.png?quality=1&size=128"
+                        }
+                    }
                 }
             }
         },
@@ -1743,6 +1807,70 @@
                     "winrate": 0.0,
                     "killerAvgIP": 1212.6,
                     "victimAvgIP": 1203.69,
+                    "gearUses": {},
+                    "gearImages": {}
+                }
+            }
+        },
+        "Hellspawn Staff": {
+            "name": "Hellspawn Staff",
+            "image": "https://render.albiononline.com/v1/item/T8_2H_SHAPESHIFTER_HELL.png?quality=1&size=128",
+            "matchups": {
+                "Bloodletter": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1247.22,
+                    "victimAvgIP": 1265.64,
+                    "gearUses": {
+                        "Head": {
+                            "Mercenary Hood": 1
+                        },
+                        "Armor": {
+                            "Mercenary Jacket": 1
+                        },
+                        "Shoes": {
+                            "Soldier Boots": 1
+                        },
+                        "Cape": {
+                            "Caerleon Cape": 1
+                        },
+                        "Food": {
+                            "Carrot Soup": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Mercenary Hood": "https://render.albiononline.com/v1/item/T8_HEAD_LEATHER_SET1.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Mercenary Jacket": "https://render.albiononline.com/v1/item/T8_ARMOR_LEATHER_SET1.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Soldier Boots": "https://render.albiononline.com/v1/item/T8_SHOES_PLATE_SET1.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Caerleon Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_FW_CAERLEON.png?quality=1&size=128"
+                        },
+                        "Food": {
+                            "Carrot Soup": "https://render.albiononline.com/v1/item/T5_MEAL_SOUP.png?quality=1&size=128"
+                        }
+                    }
+                }
+            }
+        },
+        "Bloodletter": {
+            "name": "Bloodletter",
+            "image": "https://render.albiononline.com/v1/item/T8_MAIN_RAPIER_MORGANA.png?quality=1&size=128",
+            "matchups": {
+                "Hellspawn Staff": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1265.64,
+                    "victimAvgIP": 1247.22,
                     "gearUses": {},
                     "gearImages": {}
                 }
