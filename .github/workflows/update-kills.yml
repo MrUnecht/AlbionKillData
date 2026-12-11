@@ -4,7 +4,6 @@ name: Update Albion Kill Data and Deploy Dashboard
 on:
   schedule:
     - cron: "*/5 * * * *"
-
   workflow_dispatch:
 
 permissions:
