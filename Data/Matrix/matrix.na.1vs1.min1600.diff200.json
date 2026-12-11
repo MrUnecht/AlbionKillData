@@ -3,7 +3,50 @@
     "fightSize": "1vs1",
     "minIP": 1600,
     "maxIPDiff": 200,
-    "totalKills": 0,
-    "totalWeapons": 0,
-    "weapons": {}
+    "totalKills": 1,
+    "totalWeapons": 1,
+    "weapons": {
+        "Phantom Twinblade": {
+            "name": "Phantom Twinblade",
+            "image": "https://render.albiononline.com/v1/item/T8_2H_DOUBLEBLADEDSTAFF_CRYSTAL.png?quality=1&size=128",
+            "matchups": {
+                "Phantom Twinblade": {
+                    "wins": 0,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1616.46,
+                    "victimAvgIP": 1651.71,
+                    "gearUses": {
+                        "Head": {
+                            "Mage Cowl": 1
+                        },
+                        "Armor": {
+                            "Mistwalker Jacket": 1
+                        },
+                        "Shoes": {
+                            "Royal Sandals": 1
+                        },
+                        "Cape": {
+                            "Undead Cape": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Mage Cowl": "https://render.albiononline.com/v1/item/T8_HEAD_CLOTH_SET3.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Mistwalker Jacket": "https://render.albiononline.com/v1/item/T8_ARMOR_LEATHER_FEY.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Royal Sandals": "https://render.albiononline.com/v1/item/T8_SHOES_CLOTH_ROYAL.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Undead Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_UNDEAD.png?quality=1&size=128"
+                        }
+                    }
+                }
+            }
+        }
+    }
 }

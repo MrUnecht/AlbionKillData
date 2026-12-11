@@ -3,8 +3,8 @@
     "fightSize": "others",
     "minIP": 1300,
     "maxIPDiff": 100,
-    "totalKills": 5,
-    "totalWeapons": 10,
+    "totalKills": 6,
+    "totalWeapons": 11,
     "weapons": {
         "Permafrost Prism": {
             "name": "Permafrost Prism",
@@ -73,6 +73,60 @@
                     "victimAvgIP": 1405.8,
                     "gearUses": {},
                     "gearImages": {}
+                },
+                "Greataxe": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1313.16,
+                    "victimAvgIP": 1323.68,
+                    "gearUses": {
+                        "Head": {
+                            "Specter Hood": 1
+                        },
+                        "Armor": {
+                            "Mercenary Jacket": 1
+                        },
+                        "Shoes": {
+                            "Soldier Boots": 1
+                        },
+                        "OffHand": {
+                            "Mistcaller": 1
+                        },
+                        "Cape": {
+                            "Lymhurst Cape": 1
+                        },
+                        "Potion": {
+                            "Invisibility Potion": 1
+                        },
+                        "Food": {
+                            "Goat Stew": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Specter Hood": "https://render.albiononline.com/v1/item/T8_HEAD_LEATHER_UNDEAD.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Mercenary Jacket": "https://render.albiononline.com/v1/item/T8_ARMOR_LEATHER_SET1.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Soldier Boots": "https://render.albiononline.com/v1/item/T8_SHOES_PLATE_SET1.png?quality=1&size=128"
+                        },
+                        "OffHand": {
+                            "Mistcaller": "https://render.albiononline.com/v1/item/T8_OFF_HORN_KEEPER.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Lymhurst Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_FW_LYMHURST.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Invisibility Potion": "https://render.albiononline.com/v1/item/T8_POTION_CLEANSE.png?quality=1&size=128"
+                        },
+                        "Food": {
+                            "Goat Stew": "https://render.albiononline.com/v1/item/T8_MEAL_STEW.png?quality=1&size=128"
+                        }
+                    }
                 }
             }
         },
@@ -339,6 +393,22 @@
                     "winrate": 0.0,
                     "killerAvgIP": 1405.99,
                     "victimAvgIP": 1484.3,
+                    "gearUses": {},
+                    "gearImages": {}
+                }
+            }
+        },
+        "Greataxe": {
+            "name": "Greataxe",
+            "image": "https://render.albiononline.com/v1/item/T8_2H_AXE.png?quality=1&size=128",
+            "matchups": {
+                "Clarent Blade": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1323.68,
+                    "victimAvgIP": 1313.16,
                     "gearUses": {},
                     "gearImages": {}
                 }

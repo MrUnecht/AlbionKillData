@@ -3,8 +3,8 @@
     "fightSize": "2vs2",
     "minIP": 1200,
     "maxIPDiff": 0,
-    "totalKills": 18,
-    "totalWeapons": 24,
+    "totalKills": 20,
+    "totalWeapons": 26,
     "weapons": {
         "Bear Paws": {
             "name": "Bear Paws",
@@ -813,6 +813,16 @@
                             "Minor Acid Potion": "https://render.albiononline.com/v1/item/T5_POTION_ACID.png?quality=1&size=128"
                         }
                     }
+                },
+                "Ursine Maulers": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1374.9,
+                    "victimAvgIP": 1446.44,
+                    "gearUses": {},
+                    "gearImages": {}
                 }
             }
         },
@@ -843,6 +853,16 @@
                     "winrate": 0.0,
                     "killerAvgIP": 1322.6,
                     "victimAvgIP": 1435.68,
+                    "gearUses": {},
+                    "gearImages": {}
+                },
+                "Boltcasters": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1471.36,
+                    "victimAvgIP": 1351.42,
                     "gearUses": {},
                     "gearImages": {}
                 }
@@ -1179,6 +1199,108 @@
                     "victimAvgIP": 1298.94,
                     "gearUses": {},
                     "gearImages": {}
+                }
+            }
+        },
+        "Ursine Maulers": {
+            "name": "Ursine Maulers",
+            "image": "https://render.albiononline.com/v1/item/T8_2H_KNUCKLES_KEEPER.png?quality=1&size=128",
+            "matchups": {
+                "Frost Staff": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1446.44,
+                    "victimAvgIP": 1374.9,
+                    "gearUses": {
+                        "Head": {
+                            "Assassin Hood": 1
+                        },
+                        "Armor": {
+                            "Soldier Armor": 1
+                        },
+                        "Shoes": {
+                            "Knight Boots": 1
+                        },
+                        "Cape": {
+                            "Martlock Cape": 1
+                        },
+                        "Potion": {
+                            "Minor Gigantify Potion": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Assassin Hood": "https://render.albiononline.com/v1/item/T8_HEAD_LEATHER_SET3.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Soldier Armor": "https://render.albiononline.com/v1/item/T8_ARMOR_PLATE_SET1.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Knight Boots": "https://render.albiononline.com/v1/item/T8_SHOES_PLATE_SET2.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Martlock Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_FW_MARTLOCK.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Minor Gigantify Potion": "https://render.albiononline.com/v1/item/T7_POTION_REVIVE.png?quality=1&size=128"
+                        }
+                    }
+                }
+            }
+        },
+        "Boltcasters": {
+            "name": "Boltcasters",
+            "image": "https://render.albiononline.com/v1/item/T8_2H_DUALCROSSBOW_HELL.png?quality=1&size=128",
+            "matchups": {
+                "Spear": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1351.42,
+                    "victimAvgIP": 1471.36,
+                    "gearUses": {
+                        "Head": {
+                            "Hunter Hood": 1
+                        },
+                        "Armor": {
+                            "Cleric Robe": 1
+                        },
+                        "Shoes": {
+                            "Soldier Boots": 1
+                        },
+                        "Cape": {
+                            "Smuggler Cape": 1
+                        },
+                        "Potion": {
+                            "Minor Gigantify Potion": 1
+                        },
+                        "Food": {
+                            "Avalonian Goat Stew": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Hunter Hood": "https://render.albiononline.com/v1/item/T8_HEAD_LEATHER_SET2.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Cleric Robe": "https://render.albiononline.com/v1/item/T8_ARMOR_CLOTH_SET2.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Soldier Boots": "https://render.albiononline.com/v1/item/T8_SHOES_PLATE_SET1.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Smuggler Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_SMUGGLER.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Minor Gigantify Potion": "https://render.albiononline.com/v1/item/T7_POTION_REVIVE.png?quality=1&size=128"
+                        },
+                        "Food": {
+                            "Avalonian Goat Stew": "https://render.albiononline.com/v1/item/T8_MEAL_STEW_AVALON.png?quality=1&size=128"
+                        }
+                    }
                 }
             }
         }
