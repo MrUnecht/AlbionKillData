@@ -3,8 +3,8 @@
     "fightSize": "others",
     "minIP": 1500,
     "maxIPDiff": 400,
-    "totalKills": 4,
-    "totalWeapons": 7,
+    "totalKills": 6,
+    "totalWeapons": 10,
     "weapons": {
         "Deathgivers": {
             "name": "Deathgivers",
@@ -273,6 +273,130 @@
                     "victimAvgIP": 1520.17,
                     "gearUses": {},
                     "gearImages": {}
+                }
+            }
+        },
+        "Fists of Avalon": {
+            "name": "Fists of Avalon",
+            "image": "https://render.albiononline.com/v1/item/T8_2H_KNUCKLES_AVALON.png?quality=1&size=128",
+            "matchups": {
+                "Dagger": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1519.25,
+                    "victimAvgIP": 1550.71,
+                    "gearUses": {
+                        "Head": {
+                            "Cowl of Purity": 1
+                        },
+                        "Armor": {
+                            "Assassin Jacket": 1
+                        },
+                        "Shoes": {
+                            "Shoes of Tenacity": 1
+                        },
+                        "Cape": {
+                            "Undead Cape": 1
+                        },
+                        "Potion": {
+                            "Minor Gigantify Potion": 1
+                        },
+                        "Food": {
+                            "Goat Stew": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Cowl of Purity": "https://render.albiononline.com/v1/item/T8_HEAD_CLOTH_AVALON.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Assassin Jacket": "https://render.albiononline.com/v1/item/T8_ARMOR_LEATHER_SET3.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Shoes of Tenacity": "https://render.albiononline.com/v1/item/T8_SHOES_LEATHER_AVALON.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Undead Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_UNDEAD.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Minor Gigantify Potion": "https://render.albiononline.com/v1/item/T7_POTION_REVIVE.png?quality=1&size=128"
+                        },
+                        "Food": {
+                            "Goat Stew": "https://render.albiononline.com/v1/item/T8_MEAL_STEW.png?quality=1&size=128"
+                        }
+                    }
+                }
+            }
+        },
+        "Dagger": {
+            "name": "Dagger",
+            "image": "https://render.albiononline.com/v1/item/T8_MAIN_DAGGER.png?quality=1&size=128",
+            "matchups": {
+                "Fists of Avalon": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1550.71,
+                    "victimAvgIP": 1519.25,
+                    "gearUses": {},
+                    "gearImages": {}
+                }
+            }
+        },
+        "Crystal Reaper": {
+            "name": "Crystal Reaper",
+            "image": "https://render.albiononline.com/v1/item/T8_2H_SCYTHE_CRYSTAL.png?quality=1&size=128",
+            "matchups": {
+                "Crystal Reaper": {
+                    "wins": 0,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1571.94,
+                    "victimAvgIP": 1687.66,
+                    "gearUses": {
+                        "Head": {
+                            "Druid Cowl": 1
+                        },
+                        "Armor": {
+                            "Royal Armor": 1
+                        },
+                        "Shoes": {
+                            "Dragonslayer Shoes": 1
+                        },
+                        "Cape": {
+                            "Lymhurst Cape": 1
+                        },
+                        "Potion": {
+                            "Minor Gigantify Potion": 1
+                        },
+                        "Food": {
+                            "Goat Stew": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Druid Cowl": "https://render.albiononline.com/v1/item/T8_HEAD_CLOTH_KEEPER.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Royal Armor": "https://render.albiononline.com/v1/item/T8_ARMOR_PLATE_ROYAL.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Dragonslayer Shoes": "https://render.albiononline.com/v1/item/T8_SHOES_LEATHER_DRAGON.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Lymhurst Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_FW_LYMHURST.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Minor Gigantify Potion": "https://render.albiononline.com/v1/item/T7_POTION_REVIVE.png?quality=1&size=128"
+                        },
+                        "Food": {
+                            "Goat Stew": "https://render.albiononline.com/v1/item/T8_MEAL_STEW.png?quality=1&size=128"
+                        }
+                    }
                 }
             }
         }

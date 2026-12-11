@@ -3,8 +3,8 @@
     "fightSize": "others",
     "minIP": 1500,
     "maxIPDiff": 0,
-    "totalKills": 9,
-    "totalWeapons": 12,
+    "totalKills": 11,
+    "totalWeapons": 16,
     "weapons": {
         "Quarterstaff": {
             "name": "Quarterstaff",
@@ -515,6 +515,134 @@
                     "winrate": 0.0,
                     "killerAvgIP": 1568.18,
                     "victimAvgIP": 1582.01,
+                    "gearUses": {},
+                    "gearImages": {}
+                }
+            }
+        },
+        "Infernal Scythe": {
+            "name": "Infernal Scythe",
+            "image": "https://render.albiononline.com/v1/item/T8_2H_SCYTHE_HELL.png?quality=1&size=128",
+            "matchups": {
+                "Hallowfall": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1694.49,
+                    "victimAvgIP": 1554.66,
+                    "gearUses": {
+                        "Head": {
+                            "Guardian Helmet": 1
+                        },
+                        "Armor": {
+                            "Jacket of Tenacity": 1
+                        },
+                        "Shoes": {
+                            "Stalker Shoes": 1
+                        },
+                        "Cape": {
+                            "Smuggler Cape": 1
+                        },
+                        "Potion": {
+                            "Minor Gigantify Potion": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Guardian Helmet": "https://render.albiononline.com/v1/item/T8_HEAD_PLATE_SET3.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Jacket of Tenacity": "https://render.albiononline.com/v1/item/T8_ARMOR_LEATHER_AVALON.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Stalker Shoes": "https://render.albiononline.com/v1/item/T8_SHOES_LEATHER_MORGANA.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Smuggler Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_SMUGGLER.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Minor Gigantify Potion": "https://render.albiononline.com/v1/item/T7_POTION_REVIVE.png?quality=1&size=128"
+                        }
+                    }
+                }
+            }
+        },
+        "Hallowfall": {
+            "name": "Hallowfall",
+            "image": "https://render.albiononline.com/v1/item/T8_MAIN_HOLYSTAFF_AVALON.png?quality=1&size=128",
+            "matchups": {
+                "Infernal Scythe": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1554.66,
+                    "victimAvgIP": 1694.49,
+                    "gearUses": {},
+                    "gearImages": {}
+                }
+            }
+        },
+        "Claws": {
+            "name": "Claws",
+            "image": "https://render.albiononline.com/v1/item/T8_2H_CLAWPAIR.png?quality=1&size=128",
+            "matchups": {
+                "Kingmaker": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1503.97,
+                    "victimAvgIP": 1504.58,
+                    "gearUses": {
+                        "Head": {
+                            "Fiend Cowl": 1
+                        },
+                        "Armor": {
+                            "Fiend Robe": 1
+                        },
+                        "Shoes": {
+                            "Hunter Shoes": 1
+                        },
+                        "Cape": {
+                            "Bridgewatch Cape": 1
+                        },
+                        "Food": {
+                            "Goat Stew": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Fiend Cowl": "https://render.albiononline.com/v1/item/T8_HEAD_CLOTH_HELL.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Fiend Robe": "https://render.albiononline.com/v1/item/T8_ARMOR_CLOTH_HELL.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Hunter Shoes": "https://render.albiononline.com/v1/item/T8_SHOES_LEATHER_SET2.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Bridgewatch Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_FW_BRIDGEWATCH.png?quality=1&size=128"
+                        },
+                        "Food": {
+                            "Goat Stew": "https://render.albiononline.com/v1/item/T8_MEAL_STEW.png?quality=1&size=128"
+                        }
+                    }
+                }
+            }
+        },
+        "Kingmaker": {
+            "name": "Kingmaker",
+            "image": "https://render.albiononline.com/v1/item/T8_2H_CLAYMORE_AVALON.png?quality=1&size=128",
+            "matchups": {
+                "Claws": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1504.58,
+                    "victimAvgIP": 1503.97,
                     "gearUses": {},
                     "gearImages": {}
                 }
