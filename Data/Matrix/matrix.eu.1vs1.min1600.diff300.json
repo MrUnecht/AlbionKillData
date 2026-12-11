@@ -3,7 +3,7 @@
     "fightSize": "1vs1",
     "minIP": 1600,
     "maxIPDiff": 300,
-    "totalKills": 16,
+    "totalKills": 17,
     "totalWeapons": 17,
     "weapons": {
         "Arclight Blasters": {
@@ -618,10 +618,10 @@
             "name": "Deathgivers",
             "image": "https://render.albiononline.com/v1/item/T8_2H_DUALSICKLE_UNDEAD.png?quality=1&size=128",
             "overall": {
-                "wins": 1,
+                "wins": 2,
                 "losses": 2,
-                "fights": 3,
-                "winrate": 33.33
+                "fights": 4,
+                "winrate": 50.0
             },
             "matchups": {
                 "Prowling Staff": {
@@ -685,6 +685,54 @@
                     "victimAvgIP": 1615.22,
                     "gearUses": {},
                     "gearImages": {}
+                },
+                "Shadowcaller": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1769.49,
+                    "victimAvgIP": 1635.86,
+                    "gearUses": {
+                        "Head": {
+                            "Helmet of Valor": 1
+                        },
+                        "Armor": {
+                            "Hellion Jacket": 1
+                        },
+                        "Shoes": {
+                            "Dragonslayer Shoes": 1
+                        },
+                        "Cape": {
+                            "Smuggler Cape": 1
+                        },
+                        "Potion": {
+                            "Minor Healing Potion": 1
+                        },
+                        "Food": {
+                            "Roasted Whitefog Snapper": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Helmet of Valor": "https://render.albiononline.com/v1/item/T8_HEAD_PLATE_AVALON.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Hellion Jacket": "https://render.albiononline.com/v1/item/T8_ARMOR_LEATHER_HELL.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Dragonslayer Shoes": "https://render.albiononline.com/v1/item/T8_SHOES_LEATHER_DRAGON.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Smuggler Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_SMUGGLER.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Minor Healing Potion": "https://render.albiononline.com/v1/item/T6_POTION_HEAL.png?quality=1&size=128"
+                        },
+                        "Food": {
+                            "Roasted Whitefog Snapper": "https://render.albiononline.com/v1/item/T7_MEAL_ROAST_FISH.png?quality=1&size=128"
+                        }
+                    }
                 }
             }
         },
@@ -947,9 +995,9 @@
             "image": "https://render.albiononline.com/v1/item/T8_MAIN_CURSEDSTAFF_AVALON.png?quality=1&size=128",
             "overall": {
                 "wins": 1,
-                "losses": 0,
-                "fights": 1,
-                "winrate": 100.0
+                "losses": 1,
+                "fights": 2,
+                "winrate": 50.0
             },
             "matchups": {
                 "Prowling Staff": {
@@ -1005,6 +1053,16 @@
                             "Roasted Whitefog Snapper": "https://render.albiononline.com/v1/item/T5_MEAL_ROAST_FISH.png?quality=1&size=128"
                         }
                     }
+                },
+                "Deathgivers": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1635.86,
+                    "victimAvgIP": 1769.49,
+                    "gearUses": {},
+                    "gearImages": {}
                 }
             }
         },

@@ -3,7 +3,7 @@
     "fightSize": "others",
     "minIP": 1400,
     "maxIPDiff": 100,
-    "totalKills": 162,
+    "totalKills": 163,
     "totalWeapons": 96,
     "weapons": {
         "Bloodmoon Staff": {
@@ -7388,10 +7388,10 @@
             "name": "Dawnsong",
             "image": "https://render.albiononline.com/v1/item/T8_2H_FIRE_RINGPAIR_AVALON.png?quality=1&size=128",
             "overall": {
-                "wins": 3,
+                "wins": 4,
                 "losses": 1,
-                "fights": 4,
-                "winrate": 75.0
+                "fights": 5,
+                "winrate": 80.0
             },
             "matchups": {
                 "Polehammer": {
@@ -7517,6 +7517,54 @@
                         },
                         "Potion": {
                             "Minor Gigantify Potion": "https://render.albiononline.com/v1/item/T7_POTION_REVIVE.png?quality=1&size=128"
+                        }
+                    }
+                },
+                "Heron Spear": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1488.36,
+                    "victimAvgIP": 1404.29,
+                    "gearUses": {
+                        "Head": {
+                            "Assassin Hood": 1
+                        },
+                        "Armor": {
+                            "Robe of Purity": 1
+                        },
+                        "Shoes": {
+                            "Graveguard Boots": 1
+                        },
+                        "Cape": {
+                            "Smuggler Cape": 1
+                        },
+                        "Potion": {
+                            "Minor Gigantify Potion": 1
+                        },
+                        "Food": {
+                            "Goat Stew": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Assassin Hood": "https://render.albiononline.com/v1/item/T8_HEAD_LEATHER_SET3.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Robe of Purity": "https://render.albiononline.com/v1/item/T8_ARMOR_CLOTH_AVALON.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Graveguard Boots": "https://render.albiononline.com/v1/item/T8_SHOES_PLATE_UNDEAD.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Smuggler Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_SMUGGLER.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Minor Gigantify Potion": "https://render.albiononline.com/v1/item/T7_POTION_REVIVE.png?quality=1&size=128"
+                        },
+                        "Food": {
+                            "Goat Stew": "https://render.albiononline.com/v1/item/T8_MEAL_STEW.png?quality=1&size=128"
                         }
                     }
                 }
@@ -9683,9 +9731,9 @@
             "image": "https://render.albiononline.com/v1/item/T8_MAIN_SPEAR_KEEPER.png?quality=1&size=128",
             "overall": {
                 "wins": 1,
-                "losses": 1,
-                "fights": 2,
-                "winrate": 50.0
+                "losses": 2,
+                "fights": 3,
+                "winrate": 33.33
             },
             "matchups": {
                 "Mistpiercer": {
@@ -9745,6 +9793,16 @@
                             "Minor Poison Potion": "https://render.albiononline.com/v1/item/T8_POTION_COOLDOWN.png?quality=1&size=128"
                         }
                     }
+                },
+                "Dawnsong": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1404.29,
+                    "victimAvgIP": 1488.36,
+                    "gearUses": {},
+                    "gearImages": {}
                 }
             }
         },

@@ -3,7 +3,7 @@
     "fightSize": "2vs2",
     "minIP": 1300,
     "maxIPDiff": 100,
-    "totalKills": 64,
+    "totalKills": 65,
     "totalWeapons": 55,
     "weapons": {
         "Deathgivers": {
@@ -265,9 +265,9 @@
             "image": "https://render.albiononline.com/v1/item/T8_MAIN_AXE.png?quality=1&size=128",
             "overall": {
                 "wins": 2,
-                "losses": 3,
-                "fights": 5,
-                "winrate": 40.0
+                "losses": 4,
+                "fights": 6,
+                "winrate": 33.33
             },
             "matchups": {
                 "Deathgivers": {
@@ -397,6 +397,16 @@
                             "Goat Stew": "https://render.albiononline.com/v1/item/T8_MEAL_STEW.png?quality=1&size=128"
                         }
                     }
+                },
+                "Heron Spear": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1430.12,
+                    "victimAvgIP": 1392.93,
+                    "gearUses": {},
+                    "gearImages": {}
                 }
             }
         },
@@ -4202,10 +4212,10 @@
             "name": "Heron Spear",
             "image": "https://render.albiononline.com/v1/item/T8_MAIN_SPEAR_KEEPER.png?quality=1&size=128",
             "overall": {
-                "wins": 0,
+                "wins": 1,
                 "losses": 1,
-                "fights": 1,
-                "winrate": 0.0
+                "fights": 2,
+                "winrate": 50.0
             },
             "matchups": {
                 "Mace": {
@@ -4217,6 +4227,54 @@
                     "victimAvgIP": 1436.73,
                     "gearUses": {},
                     "gearImages": {}
+                },
+                "Battleaxe": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1392.93,
+                    "victimAvgIP": 1430.12,
+                    "gearUses": {
+                        "Head": {
+                            "Mercenary Hood": 1
+                        },
+                        "Armor": {
+                            "Mage Robe": 1
+                        },
+                        "Shoes": {
+                            "Soldier Boots": 1
+                        },
+                        "OffHand": {
+                            "Torch": 1
+                        },
+                        "Cape": {
+                            "Martlock Cape": 1
+                        },
+                        "Potion": {
+                            "Minor Gigantify Potion": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Mercenary Hood": "https://render.albiononline.com/v1/item/T8_HEAD_LEATHER_SET1.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Mage Robe": "https://render.albiononline.com/v1/item/T8_ARMOR_CLOTH_SET3.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Soldier Boots": "https://render.albiononline.com/v1/item/T8_SHOES_PLATE_SET1.png?quality=1&size=128"
+                        },
+                        "OffHand": {
+                            "Torch": "https://render.albiononline.com/v1/item/T8_OFF_TORCH.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Martlock Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_FW_MARTLOCK.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Minor Gigantify Potion": "https://render.albiononline.com/v1/item/T7_POTION_REVIVE.png?quality=1&size=128"
+                        }
+                    }
                 }
             }
         }

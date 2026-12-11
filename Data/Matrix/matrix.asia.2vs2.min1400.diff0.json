@@ -3,7 +3,7 @@
     "fightSize": "2vs2",
     "minIP": 1400,
     "maxIPDiff": 0,
-    "totalKills": 54,
+    "totalKills": 55,
     "totalWeapons": 39,
     "weapons": {
         "Bear Paws": {
@@ -657,8 +657,8 @@
             "image": "https://render.albiononline.com/v1/item/T8_2H_LONGBOW.png?quality=1&size=128",
             "overall": {
                 "wins": 0,
-                "losses": 3,
-                "fights": 3,
+                "losses": 4,
+                "fights": 4,
                 "winrate": 0.0
             },
             "matchups": {
@@ -689,6 +689,16 @@
                     "winrate": 0.0,
                     "killerAvgIP": 1557.22,
                     "victimAvgIP": 1429.43,
+                    "gearUses": {},
+                    "gearImages": {}
+                },
+                "Carving Sword": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1402.58,
+                    "victimAvgIP": 1532.67,
                     "gearUses": {},
                     "gearImages": {}
                 }
@@ -2078,10 +2088,10 @@
             "name": "Carving Sword",
             "image": "https://render.albiononline.com/v1/item/T8_2H_CLEAVER_HELL.png?quality=1&size=128",
             "overall": {
-                "wins": 5,
+                "wins": 6,
                 "losses": 1,
-                "fights": 6,
-                "winrate": 83.33
+                "fights": 7,
+                "winrate": 85.71
             },
             "matchups": {
                 "Frost Staff": {
@@ -2281,6 +2291,48 @@
                     "victimAvgIP": 1463.49,
                     "gearUses": {},
                     "gearImages": {}
+                },
+                "Longbow": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1532.67,
+                    "victimAvgIP": 1402.58,
+                    "gearUses": {
+                        "Head": {
+                            "Fiend Cowl": 1
+                        },
+                        "Armor": {
+                            "Robe of Purity": 1
+                        },
+                        "Shoes": {
+                            "Assassin Shoes": 1
+                        },
+                        "Cape": {
+                            "Thetford Cape": 1
+                        },
+                        "Food": {
+                            "Goat Stew": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Fiend Cowl": "https://render.albiononline.com/v1/item/T8_HEAD_CLOTH_HELL.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Robe of Purity": "https://render.albiononline.com/v1/item/T8_ARMOR_CLOTH_AVALON.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Assassin Shoes": "https://render.albiononline.com/v1/item/T8_SHOES_LEATHER_SET3.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Thetford Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_FW_THETFORD.png?quality=1&size=128"
+                        },
+                        "Food": {
+                            "Goat Stew": "https://render.albiononline.com/v1/item/T8_MEAL_STEW.png?quality=1&size=128"
+                        }
+                    }
                 }
             }
         },

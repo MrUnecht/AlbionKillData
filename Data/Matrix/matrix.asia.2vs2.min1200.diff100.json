@@ -3,7 +3,7 @@
     "fightSize": "2vs2",
     "minIP": 1200,
     "maxIPDiff": 100,
-    "totalKills": 205,
+    "totalKills": 206,
     "totalWeapons": 80,
     "weapons": {
         "Bear Paws": {
@@ -1444,10 +1444,10 @@
             "name": "Holy Staff",
             "image": "https://render.albiononline.com/v1/item/T8_MAIN_HOLYSTAFF.png?quality=1&size=128",
             "overall": {
-                "wins": 1,
+                "wins": 2,
                 "losses": 17,
-                "fights": 18,
-                "winrate": 5.56
+                "fights": 19,
+                "winrate": 10.53
             },
             "matchups": {
                 "Dual Swords": {
@@ -1603,6 +1603,54 @@
                     "victimAvgIP": 1348.13,
                     "gearUses": {},
                     "gearImages": {}
+                },
+                "Brawler Gloves": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1477.48,
+                    "victimAvgIP": 1399.21,
+                    "gearUses": {
+                        "Head": {
+                            "Royal Cowl": 1
+                        },
+                        "Armor": {
+                            "Robe of Purity": 1
+                        },
+                        "Shoes": {
+                            "Mistwalker Shoes": 1
+                        },
+                        "OffHand": {
+                            "Mistcaller": 1
+                        },
+                        "Cape": {
+                            "Lymhurst Cape": 1
+                        },
+                        "Potion": {
+                            "Minor Resistance Potion": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Royal Cowl": "https://render.albiononline.com/v1/item/T8_HEAD_CLOTH_ROYAL.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Robe of Purity": "https://render.albiononline.com/v1/item/T8_ARMOR_CLOTH_AVALON.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Mistwalker Shoes": "https://render.albiononline.com/v1/item/T8_SHOES_LEATHER_FEY.png?quality=1&size=128"
+                        },
+                        "OffHand": {
+                            "Mistcaller": "https://render.albiononline.com/v1/item/T8_OFF_HORN_KEEPER.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Lymhurst Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_FW_LYMHURST.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Minor Resistance Potion": "https://render.albiononline.com/v1/item/T7_POTION_STONESKIN.png?quality=1&size=128"
+                        }
+                    }
                 }
             }
         },
@@ -9919,9 +9967,9 @@
             "image": "https://render.albiononline.com/v1/item/T8_2H_KNUCKLES_SET1.png?quality=1&size=128",
             "overall": {
                 "wins": 2,
-                "losses": 0,
-                "fights": 2,
-                "winrate": 100.0
+                "losses": 1,
+                "fights": 3,
+                "winrate": 66.67
             },
             "matchups": {
                 "Great Nature Staff": {
@@ -10019,6 +10067,16 @@
                             "Goat Stew": "https://render.albiononline.com/v1/item/T8_MEAL_STEW.png?quality=1&size=128"
                         }
                     }
+                },
+                "Holy Staff": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1399.21,
+                    "victimAvgIP": 1477.48,
+                    "gearUses": {},
+                    "gearImages": {}
                 }
             }
         },

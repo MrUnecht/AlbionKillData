@@ -3,8 +3,8 @@
     "fightSize": "1vs1",
     "minIP": 1200,
     "maxIPDiff": 100,
-    "totalKills": 293,
-    "totalWeapons": 83,
+    "totalKills": 295,
+    "totalWeapons": 84,
     "weapons": {
         "Flamewalker Staff": {
             "name": "Flamewalker Staff",
@@ -6588,10 +6588,10 @@
             "name": "Hellfire Hands",
             "image": "https://render.albiononline.com/v1/item/T8_2H_KNUCKLES_HELL.png?quality=1&size=128",
             "overall": {
-                "wins": 4,
+                "wins": 5,
                 "losses": 1,
-                "fights": 5,
-                "winrate": 80.0
+                "fights": 6,
+                "winrate": 83.33
             },
             "matchups": {
                 "Great Frost Staff": {
@@ -6747,6 +6747,48 @@
                         },
                         "Food": {
                             "Goat Stew": "https://render.albiononline.com/v1/item/T8_MEAL_STEW.png?quality=1&size=128"
+                        }
+                    }
+                },
+                "Battleaxe": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1303.73,
+                    "victimAvgIP": 1270.15,
+                    "gearUses": {
+                        "Head": {
+                            "Harvester Cap": 1
+                        },
+                        "Armor": {
+                            "Assassin Jacket": 1
+                        },
+                        "Shoes": {
+                            "Assassin Shoes": 1
+                        },
+                        "Cape": {
+                            "Keeper Cape": 1
+                        },
+                        "Potion": {
+                            "Minor Healing Potion": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Harvester Cap": "https://render.albiononline.com/v1/item/T8_HEAD_GATHERER_FIBER.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Assassin Jacket": "https://render.albiononline.com/v1/item/T8_ARMOR_LEATHER_SET3.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Assassin Shoes": "https://render.albiononline.com/v1/item/T8_SHOES_LEATHER_SET3.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Keeper Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_KEEPER.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Minor Healing Potion": "https://render.albiononline.com/v1/item/T6_POTION_HEAL.png?quality=1&size=128"
                         }
                     }
                 }
@@ -9066,10 +9108,10 @@
             "name": "Dagger",
             "image": "https://render.albiononline.com/v1/item/T8_MAIN_DAGGER.png?quality=1&size=128",
             "overall": {
-                "wins": 8,
+                "wins": 9,
                 "losses": 12,
-                "fights": 20,
-                "winrate": 40.0
+                "fights": 21,
+                "winrate": 42.86
             },
             "matchups": {
                 "Deathgivers": {
@@ -9507,6 +9549,54 @@
                     "victimAvgIP": 1297.63,
                     "gearUses": {},
                     "gearImages": {}
+                },
+                "Fallen Staff": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1305.32,
+                    "victimAvgIP": 1335.19,
+                    "gearUses": {
+                        "Head": {
+                            "Assassin Hood": 1
+                        },
+                        "Armor": {
+                            "Hunter Jacket": 1
+                        },
+                        "Shoes": {
+                            "Mercenary Shoes": 1
+                        },
+                        "OffHand": {
+                            "Torch": 1
+                        },
+                        "Cape": {
+                            "Keeper Cape": 1
+                        },
+                        "Potion": {
+                            "Invisibility Potion": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Assassin Hood": "https://render.albiononline.com/v1/item/T8_HEAD_LEATHER_SET3.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Hunter Jacket": "https://render.albiononline.com/v1/item/T8_ARMOR_LEATHER_SET2.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Mercenary Shoes": "https://render.albiononline.com/v1/item/T8_SHOES_LEATHER_SET1.png?quality=1&size=128"
+                        },
+                        "OffHand": {
+                            "Torch": "https://render.albiononline.com/v1/item/T8_OFF_TORCH.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Keeper Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_KEEPER.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Invisibility Potion": "https://render.albiononline.com/v1/item/T8_POTION_CLEANSE.png?quality=1&size=128"
+                        }
+                    }
                 }
             }
         },
@@ -11081,9 +11171,9 @@
             "image": "https://render.albiononline.com/v1/item/T8_MAIN_AXE.png?quality=1&size=128",
             "overall": {
                 "wins": 18,
-                "losses": 11,
-                "fights": 29,
-                "winrate": 62.07
+                "losses": 12,
+                "fights": 30,
+                "winrate": 60.0
             },
             "matchups": {
                 "Mace": {
@@ -12007,6 +12097,16 @@
                     "winrate": 0.0,
                     "killerAvgIP": 1346.78,
                     "victimAvgIP": 1427.38,
+                    "gearUses": {},
+                    "gearImages": {}
+                },
+                "Hellfire Hands": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1270.15,
+                    "victimAvgIP": 1303.73,
                     "gearUses": {},
                     "gearImages": {}
                 }
@@ -16091,6 +16191,28 @@
                             "Thetford Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_FW_THETFORD.png?quality=1&size=128"
                         }
                     }
+                }
+            }
+        },
+        "Fallen Staff": {
+            "name": "Fallen Staff",
+            "image": "https://render.albiononline.com/v1/item/T8_2H_HOLYSTAFF_HELL.png?quality=1&size=128",
+            "overall": {
+                "wins": 0,
+                "losses": 1,
+                "fights": 1,
+                "winrate": 0.0
+            },
+            "matchups": {
+                "Dagger": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1335.19,
+                    "victimAvgIP": 1305.32,
+                    "gearUses": {},
+                    "gearImages": {}
                 }
             }
         }
