@@ -3,8 +3,8 @@
     "fightSize": "others",
     "minIP": 1500,
     "maxIPDiff": 200,
-    "totalKills": 52,
-    "totalWeapons": 48,
+    "totalKills": 54,
+    "totalWeapons": 49,
     "weapons": {
         "Infernal Scythe": {
             "name": "Infernal Scythe",
@@ -2025,27 +2025,27 @@
                     "gearImages": {}
                 },
                 "Galatine Pair": {
-                    "wins": 1,
+                    "wins": 2,
                     "losses": 0,
-                    "fights": 1,
+                    "fights": 2,
                     "winrate": 100.0,
                     "killerAvgIP": 1512.72,
-                    "victimAvgIP": 1650.31,
+                    "victimAvgIP": 1622.87,
                     "gearUses": {
                         "Head": {
-                            "Mistwalker Hood": 1
+                            "Mistwalker Hood": 2
                         },
                         "Armor": {
-                            "Mage Robe": 1
+                            "Mage Robe": 2
                         },
                         "Shoes": {
-                            "Stalker Shoes": 1
+                            "Stalker Shoes": 2
                         },
                         "Cape": {
-                            "Smuggler Cape": 1
+                            "Smuggler Cape": 2
                         },
                         "Potion": {
-                            "Minor Gigantify Potion": 1
+                            "Minor Gigantify Potion": 2
                         }
                     },
                     "gearImages": {
@@ -2524,11 +2524,21 @@
                 },
                 "Spiked Gauntlets": {
                     "wins": 0,
+                    "losses": 2,
+                    "fights": 2,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1622.87,
+                    "victimAvgIP": 1512.72,
+                    "gearUses": {},
+                    "gearImages": {}
+                },
+                "Grovekeeper": {
+                    "wins": 0,
                     "losses": 1,
                     "fights": 1,
                     "winrate": 0.0,
-                    "killerAvgIP": 1650.31,
-                    "victimAvgIP": 1512.72,
+                    "killerAvgIP": 1603.87,
+                    "victimAvgIP": 1565.78,
                     "gearUses": {},
                     "gearImages": {}
                 }
@@ -3107,6 +3117,54 @@
                     "victimAvgIP": 1595.16,
                     "gearUses": {},
                     "gearImages": {}
+                }
+            }
+        },
+        "Grovekeeper": {
+            "name": "Grovekeeper",
+            "image": "https://render.albiononline.com/v1/item/T8_2H_RAM_KEEPER.png?quality=1&size=128",
+            "matchups": {
+                "Galatine Pair": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1565.78,
+                    "victimAvgIP": 1603.87,
+                    "gearUses": {
+                        "Head": {
+                            "Cleric Cowl": 1
+                        },
+                        "Armor": {
+                            "Duskweaver Armor": 1
+                        },
+                        "Shoes": {
+                            "Royal Shoes": 1
+                        },
+                        "Cape": {
+                            "Smuggler Cape": 1
+                        },
+                        "Potion": {
+                            "Minor Gigantify Potion": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Cleric Cowl": "https://render.albiononline.com/v1/item/T8_HEAD_CLOTH_SET2.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Duskweaver Armor": "https://render.albiononline.com/v1/item/T8_ARMOR_PLATE_FEY.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Royal Shoes": "https://render.albiononline.com/v1/item/T8_SHOES_LEATHER_ROYAL.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Smuggler Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_SMUGGLER.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Minor Gigantify Potion": "https://render.albiononline.com/v1/item/T7_POTION_REVIVE.png?quality=1&size=128"
+                        }
+                    }
                 }
             }
         }
