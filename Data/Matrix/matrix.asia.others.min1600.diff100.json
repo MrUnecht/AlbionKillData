@@ -3,8 +3,8 @@
     "fightSize": "others",
     "minIP": 1600,
     "maxIPDiff": 100,
-    "totalKills": 72,
-    "totalWeapons": 41,
+    "totalKills": 73,
+    "totalWeapons": 43,
     "weapons": {
         "Earthrune Staff": {
             "name": "Earthrune Staff",
@@ -3815,6 +3815,82 @@
                     "winrate": 0.0,
                     "killerAvgIP": 1642.33,
                     "victimAvgIP": 1712.35,
+                    "gearUses": {},
+                    "gearImages": {}
+                }
+            }
+        },
+        "Heron Spear": {
+            "name": "Heron Spear",
+            "image": "https://render.albiononline.com/v1/item/T8_MAIN_SPEAR_KEEPER.png?quality=1&size=128",
+            "matchups": {
+                "Forge Hammers": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1625.41,
+                    "victimAvgIP": 1607.93,
+                    "gearUses": {
+                        "Head": {
+                            "Cleric Cowl": 1
+                        },
+                        "Armor": {
+                            "Hellion Jacket": 1
+                        },
+                        "Shoes": {
+                            "Stalker Shoes": 1
+                        },
+                        "OffHand": {
+                            "Facebreaker": 1
+                        },
+                        "Cape": {
+                            "Martlock Cape": 1
+                        },
+                        "Potion": {
+                            "Minor Resistance Potion": 1
+                        },
+                        "Food": {
+                            "Goat Stew": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Cleric Cowl": "https://render.albiononline.com/v1/item/T8_HEAD_CLOTH_SET2.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Hellion Jacket": "https://render.albiononline.com/v1/item/T8_ARMOR_LEATHER_HELL.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Stalker Shoes": "https://render.albiononline.com/v1/item/T8_SHOES_LEATHER_MORGANA.png?quality=1&size=128"
+                        },
+                        "OffHand": {
+                            "Facebreaker": "https://render.albiononline.com/v1/item/T8_OFF_SPIKEDSHIELD_MORGANA.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Martlock Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_FW_MARTLOCK.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Minor Resistance Potion": "https://render.albiononline.com/v1/item/T7_POTION_STONESKIN.png?quality=1&size=128"
+                        },
+                        "Food": {
+                            "Goat Stew": "https://render.albiononline.com/v1/item/T8_MEAL_STEW.png?quality=1&size=128"
+                        }
+                    }
+                }
+            }
+        },
+        "Forge Hammers": {
+            "name": "Forge Hammers",
+            "image": "https://render.albiononline.com/v1/item/T8_2H_DUALHAMMER_HELL.png?quality=1&size=128",
+            "matchups": {
+                "Heron Spear": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1607.93,
+                    "victimAvgIP": 1625.41,
                     "gearUses": {},
                     "gearImages": {}
                 }
