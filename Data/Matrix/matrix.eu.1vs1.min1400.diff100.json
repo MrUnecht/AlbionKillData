@@ -3,8 +3,8 @@
     "fightSize": "1vs1",
     "minIP": 1400,
     "maxIPDiff": 100,
-    "totalKills": 63,
-    "totalWeapons": 44,
+    "totalKills": 65,
+    "totalWeapons": 45,
     "weapons": {
         "Arclight Blasters": {
             "name": "Arclight Blasters",
@@ -2877,6 +2877,48 @@
                             "Minor Healing Potion": "https://render.albiononline.com/v1/item/T6_POTION_HEAL.png?quality=1&size=128"
                         }
                     }
+                },
+                "Prowling Staff": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1474.37,
+                    "victimAvgIP": 1437.48,
+                    "gearUses": {
+                        "Head": {
+                            "Stalker Hood": 1
+                        },
+                        "Armor": {
+                            "Mage Robe": 1
+                        },
+                        "Shoes": {
+                            "Assassin Shoes": 1
+                        },
+                        "Cape": {
+                            "Avalonian Cape": 1
+                        },
+                        "Potion": {
+                            "Minor Gigantify Potion": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Stalker Hood": "https://render.albiononline.com/v1/item/T8_HEAD_LEATHER_MORGANA.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Mage Robe": "https://render.albiononline.com/v1/item/T8_ARMOR_CLOTH_SET3.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Assassin Shoes": "https://render.albiononline.com/v1/item/T8_SHOES_LEATHER_SET3.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Avalonian Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_AVALON.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Minor Gigantify Potion": "https://render.albiononline.com/v1/item/T7_POTION_REVIVE.png?quality=1&size=128"
+                        }
+                    }
                 }
             }
         },
@@ -3465,6 +3507,16 @@
                     "victimAvgIP": 1690.41,
                     "gearUses": {},
                     "gearImages": {}
+                },
+                "Claymore": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1437.48,
+                    "victimAvgIP": 1474.37,
+                    "gearUses": {},
+                    "gearImages": {}
                 }
             }
         },
@@ -3771,6 +3823,64 @@
                     "victimAvgIP": 1432.72,
                     "gearUses": {},
                     "gearImages": {}
+                },
+                "Brawler Gloves": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1472.71,
+                    "victimAvgIP": 1528.08,
+                    "gearUses": {},
+                    "gearImages": {}
+                }
+            }
+        },
+        "Brawler Gloves": {
+            "name": "Brawler Gloves",
+            "image": "https://render.albiononline.com/v1/item/T8_2H_KNUCKLES_SET1.png?quality=1&size=128",
+            "matchups": {
+                "Fists of Avalon": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1528.08,
+                    "victimAvgIP": 1472.71,
+                    "gearUses": {
+                        "Head": {
+                            "Assassin Hood": 1
+                        },
+                        "Armor": {
+                            "Cleric Robe": 1
+                        },
+                        "Shoes": {
+                            "Assassin Shoes": 1
+                        },
+                        "Cape": {
+                            "Keeper Cape": 1
+                        },
+                        "Potion": {
+                            "Minor Poison Potion": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Assassin Hood": "https://render.albiononline.com/v1/item/T8_HEAD_LEATHER_SET3.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Cleric Robe": "https://render.albiononline.com/v1/item/T8_ARMOR_CLOTH_SET2.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Assassin Shoes": "https://render.albiononline.com/v1/item/T8_SHOES_LEATHER_SET3.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Keeper Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_KEEPER.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Minor Poison Potion": "https://render.albiononline.com/v1/item/T8_POTION_COOLDOWN.png?quality=1&size=128"
+                        }
+                    }
                 }
             }
         }
