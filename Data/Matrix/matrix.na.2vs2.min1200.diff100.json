@@ -3,8 +3,8 @@
     "fightSize": "2vs2",
     "minIP": 1200,
     "maxIPDiff": 100,
-    "totalKills": 68,
-    "totalWeapons": 54,
+    "totalKills": 69,
+    "totalWeapons": 55,
     "weapons": {
         "Whispering Bow": {
             "name": "Whispering Bow",
@@ -1059,6 +1059,54 @@
                     "victimAvgIP": 1331.05,
                     "gearUses": {},
                     "gearImages": {}
+                },
+                "Mistpiercer": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1289.55,
+                    "victimAvgIP": 1236.72,
+                    "gearUses": {
+                        "Head": {
+                            "Guardian Helmet": 1
+                        },
+                        "Armor": {
+                            "Feyscale Robe": 1
+                        },
+                        "Shoes": {
+                            "Sandals of Purity": 1
+                        },
+                        "Cape": {
+                            "Thetford Cape": 1
+                        },
+                        "Potion": {
+                            "Minor Resistance Potion": 1
+                        },
+                        "Food": {
+                            "Goat Stew": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Guardian Helmet": "https://render.albiononline.com/v1/item/T8_HEAD_PLATE_SET3.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Feyscale Robe": "https://render.albiononline.com/v1/item/T8_ARMOR_CLOTH_FEY.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Sandals of Purity": "https://render.albiononline.com/v1/item/T8_SHOES_CLOTH_AVALON.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Thetford Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_FW_THETFORD.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Minor Resistance Potion": "https://render.albiononline.com/v1/item/T7_POTION_STONESKIN.png?quality=1&size=128"
+                        },
+                        "Food": {
+                            "Goat Stew": "https://render.albiononline.com/v1/item/T8_MEAL_STEW.png?quality=1&size=128"
+                        }
+                    }
                 }
             }
         },
@@ -3987,6 +4035,22 @@
                     "winrate": 0.0,
                     "killerAvgIP": 1418.22,
                     "victimAvgIP": 1426.97,
+                    "gearUses": {},
+                    "gearImages": {}
+                }
+            }
+        },
+        "Mistpiercer": {
+            "name": "Mistpiercer",
+            "image": "https://render.albiononline.com/v1/item/T8_2H_BOW_AVALON.png?quality=1&size=128",
+            "matchups": {
+                "Phantom Twinblade": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1236.72,
+                    "victimAvgIP": 1289.55,
                     "gearUses": {},
                     "gearImages": {}
                 }
