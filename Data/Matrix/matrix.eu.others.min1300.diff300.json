@@ -3,7 +3,7 @@
     "fightSize": "others",
     "minIP": 1300,
     "maxIPDiff": 300,
-    "totalKills": 130,
+    "totalKills": 132,
     "totalWeapons": 82,
     "weapons": {
         "Mistpiercer": {
@@ -1821,6 +1821,16 @@
                             "Goat Stew": "https://render.albiononline.com/v1/item/T8_MEAL_STEW.png?quality=1&size=128"
                         }
                     }
+                },
+                "Bear Paws": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1485.71,
+                    "victimAvgIP": 1386.97,
+                    "gearUses": {},
+                    "gearImages": {}
                 }
             }
         },
@@ -1946,11 +1956,11 @@
                 },
                 "Bear Paws": {
                     "wins": 1,
-                    "losses": 1,
-                    "fights": 2,
-                    "winrate": 50.0,
-                    "killerAvgIP": 1493.3,
-                    "victimAvgIP": 1460.62,
+                    "losses": 2,
+                    "fights": 3,
+                    "winrate": 33.33,
+                    "killerAvgIP": 1464.21,
+                    "victimAvgIP": 1534.21,
                     "gearUses": {
                         "Head": {
                             "Soldier Helmet": 1
@@ -5095,30 +5105,33 @@
                     }
                 },
                 "Longbow": {
-                    "wins": 1,
+                    "wins": 2,
                     "losses": 1,
-                    "fights": 2,
-                    "winrate": 50.0,
-                    "killerAvgIP": 1460.62,
-                    "victimAvgIP": 1493.3,
+                    "fights": 3,
+                    "winrate": 66.67,
+                    "killerAvgIP": 1534.21,
+                    "victimAvgIP": 1464.21,
                     "gearUses": {
                         "Head": {
-                            "Fiend Cowl": 1
+                            "Fiend Cowl": 2
                         },
                         "Armor": {
-                            "Fiend Robe": 1
+                            "Fiend Robe": 1,
+                            "Assassin Jacket": 1
                         },
                         "Shoes": {
-                            "Assassin Shoes": 1
+                            "Assassin Shoes": 1,
+                            "Royal Sandals": 1
                         },
                         "Cape": {
-                            "Smuggler Cape": 1
+                            "Smuggler Cape": 1,
+                            "Undead Cape": 1
                         },
                         "Potion": {
-                            "Minor Poison Potion": 1
+                            "Minor Poison Potion": 2
                         },
                         "Food": {
-                            "Goat Stew": 1
+                            "Goat Stew": 2
                         }
                     },
                     "gearImages": {
@@ -5126,13 +5139,16 @@
                             "Fiend Cowl": "https://render.albiononline.com/v1/item/T8_HEAD_CLOTH_HELL.png?quality=1&size=128"
                         },
                         "Armor": {
-                            "Fiend Robe": "https://render.albiononline.com/v1/item/T8_ARMOR_CLOTH_HELL.png?quality=1&size=128"
+                            "Fiend Robe": "https://render.albiononline.com/v1/item/T8_ARMOR_CLOTH_HELL.png?quality=1&size=128",
+                            "Assassin Jacket": "https://render.albiononline.com/v1/item/T8_ARMOR_LEATHER_SET3.png?quality=1&size=128"
                         },
                         "Shoes": {
-                            "Assassin Shoes": "https://render.albiononline.com/v1/item/T8_SHOES_LEATHER_SET3.png?quality=1&size=128"
+                            "Assassin Shoes": "https://render.albiononline.com/v1/item/T8_SHOES_LEATHER_SET3.png?quality=1&size=128",
+                            "Royal Sandals": "https://render.albiononline.com/v1/item/T8_SHOES_CLOTH_ROYAL.png?quality=1&size=128"
                         },
                         "Cape": {
-                            "Smuggler Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_SMUGGLER.png?quality=1&size=128"
+                            "Smuggler Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_SMUGGLER.png?quality=1&size=128",
+                            "Undead Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_UNDEAD.png?quality=1&size=128"
                         },
                         "Potion": {
                             "Minor Poison Potion": "https://render.albiononline.com/v1/item/T8_POTION_COOLDOWN.png?quality=1&size=128"
@@ -5209,6 +5225,48 @@
                     "victimAvgIP": 1422.0,
                     "gearUses": {},
                     "gearImages": {}
+                },
+                "Claymore": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1386.97,
+                    "victimAvgIP": 1485.71,
+                    "gearUses": {
+                        "Head": {
+                            "Fiend Cowl": 1
+                        },
+                        "Armor": {
+                            "Assassin Jacket": 1
+                        },
+                        "Shoes": {
+                            "Soldier Boots": 1
+                        },
+                        "Cape": {
+                            "Undead Cape": 1
+                        },
+                        "Food": {
+                            "Goat Stew": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Fiend Cowl": "https://render.albiononline.com/v1/item/T8_HEAD_CLOTH_HELL.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Assassin Jacket": "https://render.albiononline.com/v1/item/T8_ARMOR_LEATHER_SET3.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Soldier Boots": "https://render.albiononline.com/v1/item/T8_SHOES_PLATE_SET1.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Undead Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_UNDEAD.png?quality=1&size=128"
+                        },
+                        "Food": {
+                            "Goat Stew": "https://render.albiononline.com/v1/item/T8_MEAL_STEW.png?quality=1&size=128"
+                        }
+                    }
                 }
             }
         },

@@ -3,8 +3,8 @@
     "fightSize": "others",
     "minIP": 1400,
     "maxIPDiff": 200,
-    "totalKills": 21,
-    "totalWeapons": 29,
+    "totalKills": 22,
+    "totalWeapons": 30,
     "weapons": {
         "Great Holy Staff": {
             "name": "Great Holy Staff",
@@ -609,6 +609,16 @@
                     "winrate": 0.0,
                     "killerAvgIP": 1443.08,
                     "victimAvgIP": 1507.28,
+                    "gearUses": {},
+                    "gearImages": {}
+                },
+                "Mistpiercer": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1469.9,
+                    "victimAvgIP": 1431.57,
                     "gearUses": {},
                     "gearImages": {}
                 }
@@ -1339,6 +1349,60 @@
                     "victimAvgIP": 1588.37,
                     "gearUses": {},
                     "gearImages": {}
+                }
+            }
+        },
+        "Mistpiercer": {
+            "name": "Mistpiercer",
+            "image": "https://render.albiononline.com/v1/item/T8_2H_BOW_AVALON.png?quality=1&size=128",
+            "matchups": {
+                "Carving Sword": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1431.57,
+                    "victimAvgIP": 1469.9,
+                    "gearUses": {
+                        "Head": {
+                            "Assassin Hood": 1
+                        },
+                        "Armor": {
+                            "Scholar Robe": 1
+                        },
+                        "Shoes": {
+                            "Stalker Shoes": 1
+                        },
+                        "Cape": {
+                            "Smuggler Cape": 1
+                        },
+                        "Potion": {
+                            "Minor Gigantify Potion": 1
+                        },
+                        "Food": {
+                            "Goat Stew": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Assassin Hood": "https://render.albiononline.com/v1/item/T8_HEAD_LEATHER_SET3.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Scholar Robe": "https://render.albiononline.com/v1/item/T8_ARMOR_CLOTH_SET1.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Stalker Shoes": "https://render.albiononline.com/v1/item/T8_SHOES_LEATHER_MORGANA.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Smuggler Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_SMUGGLER.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Minor Gigantify Potion": "https://render.albiononline.com/v1/item/T7_POTION_REVIVE.png?quality=1&size=128"
+                        },
+                        "Food": {
+                            "Goat Stew": "https://render.albiononline.com/v1/item/T8_MEAL_STEW.png?quality=1&size=128"
+                        }
+                    }
                 }
             }
         }

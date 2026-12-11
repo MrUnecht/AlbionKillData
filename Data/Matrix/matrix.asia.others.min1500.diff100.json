@@ -3,8 +3,8 @@
     "fightSize": "others",
     "minIP": 1500,
     "maxIPDiff": 100,
-    "totalKills": 39,
-    "totalWeapons": 40,
+    "totalKills": 40,
+    "totalWeapons": 42,
     "weapons": {
         "Infernal Scythe": {
             "name": "Infernal Scythe",
@@ -2387,6 +2387,70 @@
                     "winrate": 0.0,
                     "killerAvgIP": 1539.15,
                     "victimAvgIP": 1638.2,
+                    "gearUses": {},
+                    "gearImages": {}
+                }
+            }
+        },
+        "Tombhammer": {
+            "name": "Tombhammer",
+            "image": "https://render.albiononline.com/v1/item/T8_2H_HAMMER_UNDEAD.png?quality=1&size=128",
+            "matchups": {
+                "Forcepulse Bracers": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1578.09,
+                    "victimAvgIP": 1610.57,
+                    "gearUses": {
+                        "Head": {
+                            "Mage Cowl": 1
+                        },
+                        "Armor": {
+                            "Soldier Armor": 1
+                        },
+                        "Shoes": {
+                            "Scholar Sandals": 1
+                        },
+                        "Cape": {
+                            "Smuggler Cape": 1
+                        },
+                        "Potion": {
+                            "Minor Healing Potion": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Mage Cowl": "https://render.albiononline.com/v1/item/T8_HEAD_CLOTH_SET3.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Soldier Armor": "https://render.albiononline.com/v1/item/T8_ARMOR_PLATE_SET1.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Scholar Sandals": "https://render.albiononline.com/v1/item/T8_SHOES_CLOTH_SET1.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Smuggler Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_SMUGGLER.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Minor Healing Potion": "https://render.albiononline.com/v1/item/T6_POTION_HEAL.png?quality=1&size=128"
+                        }
+                    }
+                }
+            }
+        },
+        "Forcepulse Bracers": {
+            "name": "Forcepulse Bracers",
+            "image": "https://render.albiononline.com/v1/item/T8_2H_KNUCKLES_CRYSTAL.png?quality=1&size=128",
+            "matchups": {
+                "Tombhammer": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1610.57,
+                    "victimAvgIP": 1578.09,
                     "gearUses": {},
                     "gearImages": {}
                 }
