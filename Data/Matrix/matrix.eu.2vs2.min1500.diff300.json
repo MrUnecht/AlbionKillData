@@ -3,7 +3,7 @@
     "fightSize": "2vs2",
     "minIP": 1500,
     "maxIPDiff": 300,
-    "totalKills": 14,
+    "totalKills": 15,
     "totalWeapons": 15,
     "weapons": {
         "Trinity Spear": {
@@ -395,6 +395,16 @@
                             "Avalonian Chicken Omelette": "https://render.albiononline.com/v1/item/T7_MEAL_OMELETTE_AVALON.png?quality=1&size=128"
                         }
                     }
+                },
+                "Holy Staff": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1598.98,
+                    "victimAvgIP": 1503.0,
+                    "gearUses": {},
+                    "gearImages": {}
                 }
             }
         },
@@ -633,6 +643,54 @@
                     "victimAvgIP": 1811.23,
                     "gearUses": {},
                     "gearImages": {}
+                },
+                "Mace": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1503.0,
+                    "victimAvgIP": 1598.98,
+                    "gearUses": {
+                        "Head": {
+                            "Royal Cowl": 1
+                        },
+                        "Armor": {
+                            "Robe of Purity": 1
+                        },
+                        "Shoes": {
+                            "Mistwalker Shoes": 1
+                        },
+                        "OffHand": {
+                            "Mistcaller": 1
+                        },
+                        "Cape": {
+                            "Lymhurst Cape": 1
+                        },
+                        "Potion": {
+                            "Minor Cleansing Potion": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Royal Cowl": "https://render.albiononline.com/v1/item/T8_HEAD_CLOTH_ROYAL.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Robe of Purity": "https://render.albiononline.com/v1/item/T8_ARMOR_CLOTH_AVALON.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Mistwalker Shoes": "https://render.albiononline.com/v1/item/T8_SHOES_LEATHER_FEY.png?quality=1&size=128"
+                        },
+                        "OffHand": {
+                            "Mistcaller": "https://render.albiononline.com/v1/item/T8_OFF_HORN_KEEPER.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Lymhurst Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_FW_LYMHURST.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Minor Cleansing Potion": "https://render.albiononline.com/v1/item/T7_POTION_CLEANSE2.png?quality=1&size=128"
+                        }
+                    }
                 }
             }
         },
