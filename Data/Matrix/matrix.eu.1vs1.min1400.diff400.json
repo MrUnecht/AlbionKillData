@@ -3,7 +3,7 @@
     "fightSize": "1vs1",
     "minIP": 1400,
     "maxIPDiff": 400,
-    "totalKills": 21,
+    "totalKills": 22,
     "totalWeapons": 27,
     "weapons": {
         "Arclight Blasters": {
@@ -1256,11 +1256,11 @@
             "matchups": {
                 "Shadowcaller": {
                     "wins": 1,
-                    "losses": 0,
-                    "fights": 1,
-                    "winrate": 100.0,
-                    "killerAvgIP": 1651.92,
-                    "victimAvgIP": 1575.12,
+                    "losses": 1,
+                    "fights": 2,
+                    "winrate": 50.0,
+                    "killerAvgIP": 1530.55,
+                    "victimAvgIP": 1584.5,
                     "gearUses": {
                         "Head": {
                             "Cowl of Purity": 1
@@ -1309,14 +1309,52 @@
             "image": "https://render.albiononline.com/v1/item/T8_MAIN_CURSEDSTAFF_AVALON.png?quality=1&size=128",
             "matchups": {
                 "Evensong": {
-                    "wins": 0,
+                    "wins": 1,
                     "losses": 1,
-                    "fights": 1,
-                    "winrate": 0.0,
-                    "killerAvgIP": 1575.12,
-                    "victimAvgIP": 1651.92,
-                    "gearUses": {},
-                    "gearImages": {}
+                    "fights": 2,
+                    "winrate": 50.0,
+                    "killerAvgIP": 1584.5,
+                    "victimAvgIP": 1530.55,
+                    "gearUses": {
+                        "Head": {
+                            "Royal Helmet": 1
+                        },
+                        "Armor": {
+                            "Armor of Valor": 1
+                        },
+                        "Shoes": {
+                            "Royal Boots": 1
+                        },
+                        "OffHand": {
+                            "Blueflame Torch": 1
+                        },
+                        "Cape": {
+                            "Smuggler Cape": 1
+                        },
+                        "Potion": {
+                            "Minor Healing Potion": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Royal Helmet": "https://render.albiononline.com/v1/item/T8_HEAD_PLATE_ROYAL.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Armor of Valor": "https://render.albiononline.com/v1/item/T8_ARMOR_PLATE_AVALON.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Royal Boots": "https://render.albiononline.com/v1/item/T8_SHOES_PLATE_ROYAL.png?quality=1&size=128"
+                        },
+                        "OffHand": {
+                            "Blueflame Torch": "https://render.albiononline.com/v1/item/T8_OFF_TORCH_CRYSTAL.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Smuggler Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_SMUGGLER.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Minor Healing Potion": "https://render.albiononline.com/v1/item/T6_POTION_HEAL.png?quality=1&size=128"
+                        }
+                    }
                 }
             }
         }
