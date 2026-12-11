@@ -295,9 +295,12 @@ function showMatchup(weaponName, opponentName) {
 // GEAR
 // --------------------------------------------------
 
+
 function renderGear(matchup) {
     const gearUses = matchup.gearUses || {};
     const gearImages = matchup.gearImages || {};
+
+    const TOP_ITEMS = 3;
 
     let html = "";
 
@@ -308,12 +311,16 @@ function renderGear(matchup) {
             continue;
         }
 
+        // Sort by usage count and keep only the top 3.
         const sortedItems = Object.entries(items)
-            .sort((a, b) => b[1] - a[1]);
+            .sort((a, b) => Number(b[1]) - Number(a[1]))
+            .slice(0, TOP_ITEMS);
 
         html += `
             <div class="gear-slot">
-                <div class="gear-slot-title">${escapeHtml(slot)}</div>
+                <div class="gear-slot-title">
+                    ${escapeHtml(slot)}
+                </div>
         `;
 
         for (const [itemName, count] of sortedItems) {
@@ -327,7 +334,9 @@ function renderGear(matchup) {
                         loading="lazy"
                     >
                     <div class="gear-info">
-                        <div class="gear-name">${escapeHtml(itemName)}</div>
+                        <div class="gear-name">
+                            ${escapeHtml(itemName)}
+                        </div>
                         <div class="gear-count">
                             Used ${formatNumber(count)} times
                         </div>
@@ -345,6 +354,7 @@ function renderGear(matchup) {
         </div>
     `;
 }
+
 
 // --------------------------------------------------
 // INITIALIZATION

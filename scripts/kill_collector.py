@@ -15,7 +15,7 @@ DATA_DIR = BASE_DIR / "Data" / "KillData"
 KILLDATA_FILE = DATA_DIR / "kills.json"
 
 API_LIMIT = 51
-RETENTION_DAYS = 30
+RETENTION_DAYS = 60
 
 SERVERS = {
     "eu": "https://gameinfo-ams.albiononline.com/api/gameinfo",
