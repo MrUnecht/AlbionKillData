@@ -3,8 +3,8 @@
     "fightSize": "1vs1",
     "minIP": 1300,
     "maxIPDiff": 200,
-    "totalKills": 40,
-    "totalWeapons": 44,
+    "totalKills": 42,
+    "totalWeapons": 45,
     "weapons": {
         "Hellfire Hands": {
             "name": "Hellfire Hands",
@@ -217,6 +217,16 @@
                             "Avalonian Goat Stew": "https://render.albiononline.com/v1/item/T6_MEAL_STEW_AVALON.png?quality=1&size=128"
                         }
                     }
+                },
+                "Deathgivers": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1357.18,
+                    "victimAvgIP": 1367.54,
+                    "gearUses": {},
+                    "gearImages": {}
                 }
             }
         },
@@ -1121,6 +1131,48 @@
                     "victimAvgIP": 1669.7,
                     "gearUses": {},
                     "gearImages": {}
+                },
+                "Cursed Staff": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1367.54,
+                    "victimAvgIP": 1357.18,
+                    "gearUses": {
+                        "Head": {
+                            "Mage Cowl": 1
+                        },
+                        "Armor": {
+                            "Feyscale Robe": 1
+                        },
+                        "Shoes": {
+                            "Shoes of Tenacity": 1
+                        },
+                        "Cape": {
+                            "Lymhurst Cape": 1
+                        },
+                        "Potion": {
+                            "Minor Gigantify Potion": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Mage Cowl": "https://render.albiononline.com/v1/item/T8_HEAD_CLOTH_SET3.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Feyscale Robe": "https://render.albiononline.com/v1/item/T8_ARMOR_CLOTH_FEY.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Shoes of Tenacity": "https://render.albiononline.com/v1/item/T8_SHOES_LEATHER_AVALON.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Lymhurst Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_FW_LYMHURST.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Minor Gigantify Potion": "https://render.albiononline.com/v1/item/T7_POTION_REVIVE.png?quality=1&size=128"
+                        }
+                    }
                 }
             }
         },
@@ -1791,6 +1843,16 @@
                     "winrate": 0.0,
                     "killerAvgIP": 1442.66,
                     "victimAvgIP": 1597.2,
+                    "gearUses": {},
+                    "gearImages": {}
+                },
+                "Carving Sword": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1470.67,
+                    "victimAvgIP": 1381.08,
                     "gearUses": {},
                     "gearImages": {}
                 }
@@ -2553,6 +2615,60 @@
                     "victimAvgIP": 1568.88,
                     "gearUses": {},
                     "gearImages": {}
+                }
+            }
+        },
+        "Carving Sword": {
+            "name": "Carving Sword",
+            "image": "https://render.albiononline.com/v1/item/T8_2H_CLEAVER_HELL.png?quality=1&size=128",
+            "matchups": {
+                "Bow of Badon": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1381.08,
+                    "victimAvgIP": 1470.67,
+                    "gearUses": {
+                        "Head": {
+                            "Guardian Helmet": 1
+                        },
+                        "Armor": {
+                            "Mercenary Jacket": 1
+                        },
+                        "Shoes": {
+                            "Soldier Boots": 1
+                        },
+                        "Cape": {
+                            "Cape": 1
+                        },
+                        "Potion": {
+                            "Minor Gigantify Potion": 1
+                        },
+                        "Food": {
+                            "Goat Stew": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Guardian Helmet": "https://render.albiononline.com/v1/item/T8_HEAD_PLATE_SET3.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Mercenary Jacket": "https://render.albiononline.com/v1/item/T8_ARMOR_LEATHER_SET1.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Soldier Boots": "https://render.albiononline.com/v1/item/T8_SHOES_PLATE_SET1.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Cape": "https://render.albiononline.com/v1/item/T8_CAPE.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Minor Gigantify Potion": "https://render.albiononline.com/v1/item/T7_POTION_REVIVE.png?quality=1&size=128"
+                        },
+                        "Food": {
+                            "Goat Stew": "https://render.albiononline.com/v1/item/T8_MEAL_STEW.png?quality=1&size=128"
+                        }
+                    }
                 }
             }
         }

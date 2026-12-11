@@ -3,8 +3,8 @@
     "fightSize": "2vs2",
     "minIP": 1200,
     "maxIPDiff": 400,
-    "totalKills": 18,
-    "totalWeapons": 21,
+    "totalKills": 20,
+    "totalWeapons": 23,
     "weapons": {
         "Fire Staff": {
             "name": "Fire Staff",
@@ -79,6 +79,54 @@
                     "victimAvgIP": 1336.53,
                     "gearUses": {},
                     "gearImages": {}
+                },
+                "Holy Staff": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1344.24,
+                    "victimAvgIP": 1214.86,
+                    "gearUses": {
+                        "Head": {
+                            "Assassin Hood": 1
+                        },
+                        "Armor": {
+                            "Jacket of Tenacity": 1
+                        },
+                        "Shoes": {
+                            "Cultist Sandals": 1
+                        },
+                        "Cape": {
+                            "Morgana Cape": 1
+                        },
+                        "Potion": {
+                            "Minor Hellfire Potion": 1
+                        },
+                        "Food": {
+                            "Goat Stew": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Assassin Hood": "https://render.albiononline.com/v1/item/T8_HEAD_LEATHER_SET3.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Jacket of Tenacity": "https://render.albiononline.com/v1/item/T8_ARMOR_LEATHER_AVALON.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Cultist Sandals": "https://render.albiononline.com/v1/item/T8_SHOES_CLOTH_MORGANA.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Morgana Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_MORGANA.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Minor Hellfire Potion": "https://render.albiononline.com/v1/item/T6_POTION_LAVA.png?quality=1&size=128"
+                        },
+                        "Food": {
+                            "Goat Stew": "https://render.albiononline.com/v1/item/T8_MEAL_STEW.png?quality=1&size=128"
+                        }
+                    }
                 }
             }
         },
@@ -1161,6 +1209,92 @@
                     "winrate": 0.0,
                     "killerAvgIP": 1550.6,
                     "victimAvgIP": 1507.98,
+                    "gearUses": {},
+                    "gearImages": {}
+                },
+                "Light Crossbow": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1379.76,
+                    "victimAvgIP": 1482.36,
+                    "gearUses": {
+                        "Head": {
+                            "Quarrier Cap": 1
+                        },
+                        "Armor": {
+                            "Hunter Jacket": 1
+                        },
+                        "Shoes": {
+                            "Quarrier Workboots": 1
+                        },
+                        "OffHand": {
+                            "Torch": 1
+                        },
+                        "Cape": {
+                            "Fort Sterling Cape": 1
+                        },
+                        "Potion": {
+                            "Minor Gathering Potion": 1
+                        },
+                        "Food": {
+                            "Chicken Pie": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Quarrier Cap": "https://render.albiononline.com/v1/item/T8_HEAD_GATHERER_ROCK.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Hunter Jacket": "https://render.albiononline.com/v1/item/T8_ARMOR_LEATHER_SET2.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Quarrier Workboots": "https://render.albiononline.com/v1/item/T8_SHOES_GATHERER_ROCK.png?quality=1&size=128"
+                        },
+                        "OffHand": {
+                            "Torch": "https://render.albiononline.com/v1/item/T8_OFF_TORCH.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Fort Sterling Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_FW_FORTSTERLING.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Minor Gathering Potion": "https://render.albiononline.com/v1/item/T6_POTION_GATHER.png?quality=1&size=128"
+                        },
+                        "Food": {
+                            "Chicken Pie": "https://render.albiononline.com/v1/item/T7_MEAL_PIE.png?quality=1&size=128"
+                        }
+                    }
+                }
+            }
+        },
+        "Light Crossbow": {
+            "name": "Light Crossbow",
+            "image": "https://render.albiononline.com/v1/item/T8_MAIN_1HCROSSBOW.png?quality=1&size=128",
+            "matchups": {
+                "Dagger": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1482.36,
+                    "victimAvgIP": 1379.76,
+                    "gearUses": {},
+                    "gearImages": {}
+                }
+            }
+        },
+        "Holy Staff": {
+            "name": "Holy Staff",
+            "image": "https://render.albiononline.com/v1/item/T8_MAIN_HOLYSTAFF.png?quality=1&size=128",
+            "matchups": {
+                "Hellfire Hands": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1214.86,
+                    "victimAvgIP": 1344.24,
                     "gearUses": {},
                     "gearImages": {}
                 }

@@ -3,8 +3,8 @@
     "fightSize": "2vs2",
     "minIP": 1300,
     "maxIPDiff": 300,
-    "totalKills": 8,
-    "totalWeapons": 13,
+    "totalKills": 9,
+    "totalWeapons": 14,
     "weapons": {
         "Fire Staff": {
             "name": "Fire Staff",
@@ -549,6 +549,76 @@
                     "winrate": 0.0,
                     "killerAvgIP": 1550.6,
                     "victimAvgIP": 1507.98,
+                    "gearUses": {},
+                    "gearImages": {}
+                },
+                "Light Crossbow": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1379.76,
+                    "victimAvgIP": 1482.36,
+                    "gearUses": {
+                        "Head": {
+                            "Quarrier Cap": 1
+                        },
+                        "Armor": {
+                            "Hunter Jacket": 1
+                        },
+                        "Shoes": {
+                            "Quarrier Workboots": 1
+                        },
+                        "OffHand": {
+                            "Torch": 1
+                        },
+                        "Cape": {
+                            "Fort Sterling Cape": 1
+                        },
+                        "Potion": {
+                            "Minor Gathering Potion": 1
+                        },
+                        "Food": {
+                            "Chicken Pie": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Quarrier Cap": "https://render.albiononline.com/v1/item/T8_HEAD_GATHERER_ROCK.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Hunter Jacket": "https://render.albiononline.com/v1/item/T8_ARMOR_LEATHER_SET2.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Quarrier Workboots": "https://render.albiononline.com/v1/item/T8_SHOES_GATHERER_ROCK.png?quality=1&size=128"
+                        },
+                        "OffHand": {
+                            "Torch": "https://render.albiononline.com/v1/item/T8_OFF_TORCH.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Fort Sterling Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_FW_FORTSTERLING.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Minor Gathering Potion": "https://render.albiononline.com/v1/item/T6_POTION_GATHER.png?quality=1&size=128"
+                        },
+                        "Food": {
+                            "Chicken Pie": "https://render.albiononline.com/v1/item/T7_MEAL_PIE.png?quality=1&size=128"
+                        }
+                    }
+                }
+            }
+        },
+        "Light Crossbow": {
+            "name": "Light Crossbow",
+            "image": "https://render.albiononline.com/v1/item/T8_MAIN_1HCROSSBOW.png?quality=1&size=128",
+            "matchups": {
+                "Dagger": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1482.36,
+                    "victimAvgIP": 1379.76,
                     "gearUses": {},
                     "gearImages": {}
                 }
