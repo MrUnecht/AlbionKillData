@@ -3,8 +3,8 @@
     "fightSize": "2vs2",
     "minIP": 1300,
     "maxIPDiff": 400,
-    "totalKills": 48,
-    "totalWeapons": 45,
+    "totalKills": 49,
+    "totalWeapons": 46,
     "weapons": {
         "Fire Staff": {
             "name": "Fire Staff",
@@ -2437,6 +2437,48 @@
                             "Minor Tornado in a Bottle": "https://render.albiononline.com/v1/item/T6_POTION_TORNADO.png?quality=1&size=128"
                         }
                     }
+                },
+                "Glacial Staff": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1445.23,
+                    "victimAvgIP": 1387.69,
+                    "gearUses": {
+                        "Head": {
+                            "Cultist Cowl": 1
+                        },
+                        "Armor": {
+                            "Stalker Jacket": 1
+                        },
+                        "Shoes": {
+                            "Hunter Shoes": 1
+                        },
+                        "OffHand": {
+                            "Torch": 1
+                        },
+                        "Cape": {
+                            "Undead Cape": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Cultist Cowl": "https://render.albiononline.com/v1/item/T8_HEAD_CLOTH_MORGANA.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Stalker Jacket": "https://render.albiononline.com/v1/item/T8_ARMOR_LEATHER_MORGANA.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Hunter Shoes": "https://render.albiononline.com/v1/item/T8_SHOES_LEATHER_SET2.png?quality=1&size=128"
+                        },
+                        "OffHand": {
+                            "Torch": "https://render.albiononline.com/v1/item/T8_OFF_TORCH.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Undead Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_UNDEAD.png?quality=1&size=128"
+                        }
+                    }
                 }
             }
         },
@@ -3003,6 +3045,22 @@
                             "Goat Stew": "https://render.albiononline.com/v1/item/T8_MEAL_STEW.png?quality=1&size=128"
                         }
                     }
+                }
+            }
+        },
+        "Glacial Staff": {
+            "name": "Glacial Staff",
+            "image": "https://render.albiononline.com/v1/item/T8_2H_GLACIALSTAFF.png?quality=1&size=128",
+            "matchups": {
+                "Bloodletter": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1387.69,
+                    "victimAvgIP": 1445.23,
+                    "gearUses": {},
+                    "gearImages": {}
                 }
             }
         }
