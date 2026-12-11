@@ -3,8 +3,8 @@
     "fightSize": "others",
     "minIP": 1600,
     "maxIPDiff": 200,
-    "totalKills": 4,
-    "totalWeapons": 7,
+    "totalKills": 5,
+    "totalWeapons": 9,
     "weapons": {
         "Warbow": {
             "name": "Warbow",
@@ -275,6 +275,76 @@
                     "winrate": 0.0,
                     "killerAvgIP": 1607.1,
                     "victimAvgIP": 1602.73,
+                    "gearUses": {},
+                    "gearImages": {}
+                }
+            }
+        },
+        "Wailing Bow": {
+            "name": "Wailing Bow",
+            "image": "https://render.albiononline.com/v1/item/T8_2H_BOW_HELL.png?quality=1&size=128",
+            "matchups": {
+                "Rotcaller Staff": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1607.28,
+                    "victimAvgIP": 1622.11,
+                    "gearUses": {
+                        "Head": {
+                            "Soldier Helmet": 1
+                        },
+                        "Armor": {
+                            "Assassin Jacket": 1
+                        },
+                        "Shoes": {
+                            "Shoes of Tenacity": 1
+                        },
+                        "Cape": {
+                            "Smuggler Cape": 1
+                        },
+                        "Potion": {
+                            "Minor Gigantify Potion": 1
+                        },
+                        "Food": {
+                            "Goat Stew": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Soldier Helmet": "https://render.albiononline.com/v1/item/T8_HEAD_PLATE_SET1.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Assassin Jacket": "https://render.albiononline.com/v1/item/T8_ARMOR_LEATHER_SET3.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Shoes of Tenacity": "https://render.albiononline.com/v1/item/T8_SHOES_LEATHER_AVALON.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Smuggler Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_SMUGGLER.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Minor Gigantify Potion": "https://render.albiononline.com/v1/item/T7_POTION_REVIVE.png?quality=1&size=128"
+                        },
+                        "Food": {
+                            "Goat Stew": "https://render.albiononline.com/v1/item/T8_MEAL_STEW.png?quality=1&size=128"
+                        }
+                    }
+                }
+            }
+        },
+        "Rotcaller Staff": {
+            "name": "Rotcaller Staff",
+            "image": "https://render.albiononline.com/v1/item/T8_MAIN_CURSEDSTAFF_CRYSTAL.png?quality=1&size=128",
+            "matchups": {
+                "Wailing Bow": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1622.11,
+                    "victimAvgIP": 1607.28,
                     "gearUses": {},
                     "gearImages": {}
                 }

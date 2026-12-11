@@ -3,8 +3,8 @@
     "fightSize": "2vs2",
     "minIP": 1300,
     "maxIPDiff": 0,
-    "totalKills": 136,
-    "totalWeapons": 62,
+    "totalKills": 137,
+    "totalWeapons": 63,
     "weapons": {
         "Bear Paws": {
             "name": "Bear Paws",
@@ -401,6 +401,54 @@
                     "victimAvgIP": 1442.98,
                     "gearUses": {},
                     "gearImages": {}
+                },
+                "Infernal Staff": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1835.47,
+                    "victimAvgIP": 1329.8,
+                    "gearUses": {
+                        "Head": {
+                            "Assassin Hood": 1
+                        },
+                        "Armor": {
+                            "Druid Robe": 1
+                        },
+                        "Shoes": {
+                            "Boots of Valor": 1
+                        },
+                        "Cape": {
+                            "Lymhurst Cape": 1
+                        },
+                        "Potion": {
+                            "Minor Energy Potion": 1
+                        },
+                        "Food": {
+                            "Roasted Whitefog Snapper": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Assassin Hood": "https://render.albiononline.com/v1/item/T8_HEAD_LEATHER_SET3.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Druid Robe": "https://render.albiononline.com/v1/item/T8_ARMOR_CLOTH_KEEPER.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Boots of Valor": "https://render.albiononline.com/v1/item/T8_SHOES_PLATE_AVALON.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Lymhurst Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_FW_LYMHURST.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Minor Energy Potion": "https://render.albiononline.com/v1/item/T6_POTION_ENERGY.png?quality=1&size=128"
+                        },
+                        "Food": {
+                            "Roasted Whitefog Snapper": "https://render.albiononline.com/v1/item/T7_MEAL_ROAST_FISH.png?quality=1&size=128"
+                        }
+                    }
                 }
             }
         },
@@ -7435,6 +7483,22 @@
                             "Goat Sandwich": "https://render.albiononline.com/v1/item/T8_MEAL_SANDWICH.png?quality=1&size=128"
                         }
                     }
+                }
+            }
+        },
+        "Infernal Staff": {
+            "name": "Infernal Staff",
+            "image": "https://render.albiononline.com/v1/item/T8_2H_INFERNOSTAFF.png?quality=1&size=128",
+            "matchups": {
+                "Bear Paws": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1329.8,
+                    "victimAvgIP": 1835.47,
+                    "gearUses": {},
+                    "gearImages": {}
                 }
             }
         }
