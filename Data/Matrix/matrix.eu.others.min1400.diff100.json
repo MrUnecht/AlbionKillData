@@ -3,8 +3,8 @@
     "fightSize": "others",
     "minIP": 1400,
     "maxIPDiff": 100,
-    "totalKills": 40,
-    "totalWeapons": 42,
+    "totalKills": 41,
+    "totalWeapons": 43,
     "weapons": {
         "Arclight Blasters": {
             "name": "Arclight Blasters",
@@ -1713,6 +1713,54 @@
                     "victimAvgIP": 1583.84,
                     "gearUses": {},
                     "gearImages": {}
+                },
+                "Fists of Avalon": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1486.46,
+                    "victimAvgIP": 1439.82,
+                    "gearUses": {
+                        "Head": {
+                            "Hood of Tenacity": 1
+                        },
+                        "Armor": {
+                            "Hellion Jacket": 1
+                        },
+                        "Shoes": {
+                            "Shoes of Tenacity": 1
+                        },
+                        "Cape": {
+                            "Smuggler Cape": 1
+                        },
+                        "Potion": {
+                            "Minor Healing Potion": 1
+                        },
+                        "Food": {
+                            "Greenriver Eel Stew": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Hood of Tenacity": "https://render.albiononline.com/v1/item/T8_HEAD_LEATHER_AVALON.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Hellion Jacket": "https://render.albiononline.com/v1/item/T8_ARMOR_LEATHER_HELL.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Shoes of Tenacity": "https://render.albiononline.com/v1/item/T8_SHOES_LEATHER_AVALON.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Smuggler Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_SMUGGLER.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Minor Healing Potion": "https://render.albiononline.com/v1/item/T6_POTION_HEAL.png?quality=1&size=128"
+                        },
+                        "Food": {
+                            "Greenriver Eel Stew": "https://render.albiononline.com/v1/item/T6_MEAL_STEW_FISH.png?quality=1&size=128"
+                        }
+                    }
                 }
             }
         },
@@ -2465,6 +2513,22 @@
                     "winrate": 0.0,
                     "killerAvgIP": 1490.46,
                     "victimAvgIP": 1501.88,
+                    "gearUses": {},
+                    "gearImages": {}
+                }
+            }
+        },
+        "Fists of Avalon": {
+            "name": "Fists of Avalon",
+            "image": "https://render.albiononline.com/v1/item/T8_2H_KNUCKLES_AVALON.png?quality=1&size=128",
+            "matchups": {
+                "Deathgivers": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1439.82,
+                    "victimAvgIP": 1486.46,
                     "gearUses": {},
                     "gearImages": {}
                 }
