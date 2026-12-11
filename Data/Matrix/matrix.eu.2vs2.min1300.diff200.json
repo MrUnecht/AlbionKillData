@@ -3,7 +3,7 @@
     "fightSize": "2vs2",
     "minIP": 1300,
     "maxIPDiff": 200,
-    "totalKills": 52,
+    "totalKills": 53,
     "totalWeapons": 40,
     "weapons": {
         "Bloodmoon Staff": {
@@ -1914,11 +1914,11 @@
                 },
                 "Blazing Staff": {
                     "wins": 1,
-                    "losses": 0,
-                    "fights": 1,
-                    "winrate": 100.0,
-                    "killerAvgIP": 1407.8,
-                    "victimAvgIP": 1423.02,
+                    "losses": 1,
+                    "fights": 2,
+                    "winrate": 50.0,
+                    "killerAvgIP": 1480.78,
+                    "victimAvgIP": 1405.64,
                     "gearUses": {
                         "Head": {
                             "Stalker Hood": 1
@@ -2725,14 +2725,52 @@
             "image": "https://render.albiononline.com/v1/item/T8_2H_INFERNOSTAFF_MORGANA.png?quality=1&size=128",
             "matchups": {
                 "Deathgivers": {
-                    "wins": 0,
+                    "wins": 1,
                     "losses": 1,
-                    "fights": 1,
-                    "winrate": 0.0,
-                    "killerAvgIP": 1423.02,
-                    "victimAvgIP": 1407.8,
-                    "gearUses": {},
-                    "gearImages": {}
+                    "fights": 2,
+                    "winrate": 50.0,
+                    "killerAvgIP": 1405.64,
+                    "victimAvgIP": 1480.78,
+                    "gearUses": {
+                        "Head": {
+                            "Royal Hood": 1
+                        },
+                        "Armor": {
+                            "Scholar Robe": 1
+                        },
+                        "Shoes": {
+                            "Royal Sandals": 1
+                        },
+                        "Cape": {
+                            "Caerleon Cape": 1
+                        },
+                        "Potion": {
+                            "Minor Gigantify Potion": 1
+                        },
+                        "Food": {
+                            "Goat Stew": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Royal Hood": "https://render.albiononline.com/v1/item/T8_HEAD_LEATHER_ROYAL.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Scholar Robe": "https://render.albiononline.com/v1/item/T8_ARMOR_CLOTH_SET1.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Royal Sandals": "https://render.albiononline.com/v1/item/T8_SHOES_CLOTH_ROYAL.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Caerleon Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_FW_CAERLEON.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Minor Gigantify Potion": "https://render.albiononline.com/v1/item/T7_POTION_REVIVE.png?quality=1&size=128"
+                        },
+                        "Food": {
+                            "Goat Stew": "https://render.albiononline.com/v1/item/T8_MEAL_STEW.png?quality=1&size=128"
+                        }
+                    }
                 },
                 "Carving Sword": {
                     "wins": 1,

@@ -3,8 +3,8 @@
     "fightSize": "1vs1",
     "minIP": 1400,
     "maxIPDiff": 400,
-    "totalKills": 67,
-    "totalWeapons": 44,
+    "totalKills": 68,
+    "totalWeapons": 45,
     "weapons": {
         "Lifecurse Staff": {
             "name": "Lifecurse Staff",
@@ -1897,6 +1897,16 @@
                     "winrate": 0.0,
                     "killerAvgIP": 1441.8,
                     "victimAvgIP": 1572.07,
+                    "gearUses": {},
+                    "gearImages": {}
+                },
+                "Tombhammer": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1510.73,
+                    "victimAvgIP": 1828.34,
                     "gearUses": {},
                     "gearImages": {}
                 }
@@ -3939,6 +3949,60 @@
                     "victimAvgIP": 1436.87,
                     "gearUses": {},
                     "gearImages": {}
+                }
+            }
+        },
+        "Tombhammer": {
+            "name": "Tombhammer",
+            "image": "https://render.albiononline.com/v1/item/T8_2H_HAMMER_UNDEAD.png?quality=1&size=128",
+            "matchups": {
+                "Dual Swords": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1828.34,
+                    "victimAvgIP": 1510.73,
+                    "gearUses": {
+                        "Head": {
+                            "Mercenary Hood": 1
+                        },
+                        "Armor": {
+                            "Armor of Valor": 1
+                        },
+                        "Shoes": {
+                            "Sandals of Purity": 1
+                        },
+                        "Cape": {
+                            "Smuggler Cape": 1
+                        },
+                        "Potion": {
+                            "Minor Healing Potion": 1
+                        },
+                        "Food": {
+                            "Roasted Whitefog Snapper": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Mercenary Hood": "https://render.albiononline.com/v1/item/T8_HEAD_LEATHER_SET1.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Armor of Valor": "https://render.albiononline.com/v1/item/T8_ARMOR_PLATE_AVALON.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Sandals of Purity": "https://render.albiononline.com/v1/item/T8_SHOES_CLOTH_AVALON.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Smuggler Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_SMUGGLER.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Minor Healing Potion": "https://render.albiononline.com/v1/item/T6_POTION_HEAL.png?quality=1&size=128"
+                        },
+                        "Food": {
+                            "Roasted Whitefog Snapper": "https://render.albiononline.com/v1/item/T7_MEAL_ROAST_FISH.png?quality=1&size=128"
+                        }
+                    }
                 }
             }
         }

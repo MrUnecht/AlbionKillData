@@ -3,8 +3,8 @@
     "fightSize": "2vs2",
     "minIP": 1300,
     "maxIPDiff": 300,
-    "totalKills": 23,
-    "totalWeapons": 28,
+    "totalKills": 24,
+    "totalWeapons": 30,
     "weapons": {
         "Fire Staff": {
             "name": "Fire Staff",
@@ -1503,6 +1503,76 @@
                     "winrate": 0.0,
                     "killerAvgIP": 1306.93,
                     "victimAvgIP": 1500.55,
+                    "gearUses": {},
+                    "gearImages": {}
+                }
+            }
+        },
+        "Bloodletter": {
+            "name": "Bloodletter",
+            "image": "https://render.albiononline.com/v1/item/T8_MAIN_RAPIER_MORGANA.png?quality=1&size=128",
+            "matchups": {
+                "Nature Staff": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1313.43,
+                    "victimAvgIP": 1419.89,
+                    "gearUses": {
+                        "Head": {
+                            "Stalker Hood": 1
+                        },
+                        "Armor": {
+                            "Cleric Robe": 1
+                        },
+                        "Shoes": {
+                            "Assassin Shoes": 1
+                        },
+                        "OffHand": {
+                            "Muisak": 1
+                        },
+                        "Cape": {
+                            "Smuggler Cape": 1
+                        },
+                        "Potion": {
+                            "Minor Poison Potion": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Stalker Hood": "https://render.albiononline.com/v1/item/T8_HEAD_LEATHER_MORGANA.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Cleric Robe": "https://render.albiononline.com/v1/item/T8_ARMOR_CLOTH_SET2.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Assassin Shoes": "https://render.albiononline.com/v1/item/T8_SHOES_LEATHER_SET3.png?quality=1&size=128"
+                        },
+                        "OffHand": {
+                            "Muisak": "https://render.albiononline.com/v1/item/T8_OFF_DEMONSKULL_HELL.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Smuggler Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_SMUGGLER.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Minor Poison Potion": "https://render.albiononline.com/v1/item/T8_POTION_COOLDOWN.png?quality=1&size=128"
+                        }
+                    }
+                }
+            }
+        },
+        "Nature Staff": {
+            "name": "Nature Staff",
+            "image": "https://render.albiononline.com/v1/item/T8_MAIN_NATURESTAFF.png?quality=1&size=128",
+            "matchups": {
+                "Bloodletter": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1419.89,
+                    "victimAvgIP": 1313.43,
                     "gearUses": {},
                     "gearImages": {}
                 }
