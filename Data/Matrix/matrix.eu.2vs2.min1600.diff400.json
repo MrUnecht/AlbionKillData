@@ -3,7 +3,72 @@
     "fightSize": "2vs2",
     "minIP": 1600,
     "maxIPDiff": 400,
-    "totalKills": 0,
-    "totalWeapons": 0,
-    "weapons": {}
+    "totalKills": 1,
+    "totalWeapons": 2,
+    "weapons": {
+        "Carving Sword": {
+            "name": "Carving Sword",
+            "image": "https://render.albiononline.com/v1/item/T8_2H_CLEAVER_HELL.png?quality=1&size=128",
+            "matchups": {
+                "Holy Staff": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1811.23,
+                    "victimAvgIP": 1600.25,
+                    "gearUses": {
+                        "Head": {
+                            "Fiend Cowl": 1
+                        },
+                        "Armor": {
+                            "Mistwalker Jacket": 1
+                        },
+                        "Shoes": {
+                            "Scholar Sandals": 1
+                        },
+                        "Cape": {
+                            "Avalonian Cape": 1
+                        },
+                        "Potion": {
+                            "Minor Gigantify Potion": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Fiend Cowl": "https://render.albiononline.com/v1/item/T8_HEAD_CLOTH_HELL.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Mistwalker Jacket": "https://render.albiononline.com/v1/item/T8_ARMOR_LEATHER_FEY.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Scholar Sandals": "https://render.albiononline.com/v1/item/T8_SHOES_CLOTH_SET1.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Avalonian Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_AVALON.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Minor Gigantify Potion": "https://render.albiononline.com/v1/item/T7_POTION_REVIVE.png?quality=1&size=128"
+                        }
+                    }
+                }
+            }
+        },
+        "Holy Staff": {
+            "name": "Holy Staff",
+            "image": "https://render.albiononline.com/v1/item/T8_MAIN_HOLYSTAFF.png?quality=1&size=128",
+            "matchups": {
+                "Carving Sword": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1600.25,
+                    "victimAvgIP": 1811.23,
+                    "gearUses": {},
+                    "gearImages": {}
+                }
+            }
+        }
+    }
 }
