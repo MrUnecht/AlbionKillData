@@ -3,8 +3,8 @@
     "fightSize": "2vs2",
     "minIP": 1400,
     "maxIPDiff": 100,
-    "totalKills": 21,
-    "totalWeapons": 24,
+    "totalKills": 22,
+    "totalWeapons": 25,
     "weapons": {
         "Bear Paws": {
             "name": "Bear Paws",
@@ -1287,6 +1287,48 @@
                             "Goat Stew": "https://render.albiononline.com/v1/item/T8_MEAL_STEW.png?quality=1&size=128"
                         }
                     }
+                },
+                "Holy Staff": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1496.87,
+                    "victimAvgIP": 1429.43,
+                    "gearUses": {
+                        "Head": {
+                            "Stalker Hood": 1
+                        },
+                        "Armor": {
+                            "Robe of Purity": 1
+                        },
+                        "Shoes": {
+                            "Assassin Shoes": 1
+                        },
+                        "Cape": {
+                            "Thetford Cape": 1
+                        },
+                        "Potion": {
+                            "Minor Gigantify Potion": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Stalker Hood": "https://render.albiononline.com/v1/item/T8_HEAD_LEATHER_MORGANA.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Robe of Purity": "https://render.albiononline.com/v1/item/T8_ARMOR_CLOTH_AVALON.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Assassin Shoes": "https://render.albiononline.com/v1/item/T8_SHOES_LEATHER_SET3.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Thetford Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_FW_THETFORD.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Minor Gigantify Potion": "https://render.albiononline.com/v1/item/T7_POTION_REVIVE.png?quality=1&size=128"
+                        }
+                    }
                 }
             }
         },
@@ -1333,6 +1375,22 @@
                     "winrate": 0.0,
                     "killerAvgIP": 1477.2,
                     "victimAvgIP": 1440.83,
+                    "gearUses": {},
+                    "gearImages": {}
+                }
+            }
+        },
+        "Holy Staff": {
+            "name": "Holy Staff",
+            "image": "https://render.albiononline.com/v1/item/T8_MAIN_HOLYSTAFF.png?quality=1&size=128",
+            "matchups": {
+                "Carving Sword": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1429.43,
+                    "victimAvgIP": 1496.87,
                     "gearUses": {},
                     "gearImages": {}
                 }

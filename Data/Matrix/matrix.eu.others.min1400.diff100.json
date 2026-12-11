@@ -3,8 +3,8 @@
     "fightSize": "others",
     "minIP": 1400,
     "maxIPDiff": 100,
-    "totalKills": 135,
-    "totalWeapons": 88,
+    "totalKills": 137,
+    "totalWeapons": 89,
     "weapons": {
         "Arclight Blasters": {
             "name": "Arclight Blasters",
@@ -427,6 +427,16 @@
                     "winrate": 0.0,
                     "killerAvgIP": 1439.59,
                     "victimAvgIP": 1496.53,
+                    "gearUses": {},
+                    "gearImages": {}
+                },
+                "Realmbreaker": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1475.16,
+                    "victimAvgIP": 1472.66,
                     "gearUses": {},
                     "gearImages": {}
                 }
@@ -1927,6 +1937,54 @@
                     "victimAvgIP": 1569.16,
                     "gearUses": {},
                     "gearImages": {}
+                },
+                "Dagger Pair": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1472.66,
+                    "victimAvgIP": 1475.16,
+                    "gearUses": {
+                        "Head": {
+                            "Knight Helmet": 1
+                        },
+                        "Armor": {
+                            "Judicator Armor": 1
+                        },
+                        "Shoes": {
+                            "Stalker Shoes": 1
+                        },
+                        "Cape": {
+                            "Smuggler Cape": 1
+                        },
+                        "Potion": {
+                            "Minor Gigantify Potion": 1
+                        },
+                        "Food": {
+                            "Stonestream Lurcher Sandwich": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Knight Helmet": "https://render.albiononline.com/v1/item/T8_HEAD_PLATE_SET2.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Judicator Armor": "https://render.albiononline.com/v1/item/T8_ARMOR_PLATE_KEEPER.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Stalker Shoes": "https://render.albiononline.com/v1/item/T8_SHOES_LEATHER_MORGANA.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Smuggler Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_SMUGGLER.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Minor Gigantify Potion": "https://render.albiononline.com/v1/item/T7_POTION_REVIVE.png?quality=1&size=128"
+                        },
+                        "Food": {
+                            "Stonestream Lurcher Sandwich": "https://render.albiononline.com/v1/item/T8_MEAL_SANDWICH_FISH.png?quality=1&size=128"
+                        }
+                    }
                 }
             }
         },
@@ -7503,6 +7561,16 @@
                     "victimAvgIP": 1421.95,
                     "gearUses": {},
                     "gearImages": {}
+                },
+                "Infernal Staff": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1416.54,
+                    "victimAvgIP": 1499.49,
+                    "gearUses": {},
+                    "gearImages": {}
                 }
             }
         },
@@ -7793,6 +7861,60 @@
                     "victimAvgIP": 1620.91,
                     "gearUses": {},
                     "gearImages": {}
+                }
+            }
+        },
+        "Infernal Staff": {
+            "name": "Infernal Staff",
+            "image": "https://render.albiononline.com/v1/item/T8_2H_INFERNOSTAFF.png?quality=1&size=128",
+            "matchups": {
+                "Malevolent Locus": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1499.49,
+                    "victimAvgIP": 1416.54,
+                    "gearUses": {
+                        "Head": {
+                            "Helmet of Valor": 1
+                        },
+                        "Armor": {
+                            "Assassin Jacket": 1
+                        },
+                        "Shoes": {
+                            "Royal Sandals": 1
+                        },
+                        "Cape": {
+                            "Morgana Cape": 1
+                        },
+                        "Potion": {
+                            "Minor Poison Potion": 1
+                        },
+                        "Food": {
+                            "Goat Stew": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Helmet of Valor": "https://render.albiononline.com/v1/item/T8_HEAD_PLATE_AVALON.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Assassin Jacket": "https://render.albiononline.com/v1/item/T8_ARMOR_LEATHER_SET3.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Royal Sandals": "https://render.albiononline.com/v1/item/T8_SHOES_CLOTH_ROYAL.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Morgana Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_MORGANA.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Minor Poison Potion": "https://render.albiononline.com/v1/item/T8_POTION_COOLDOWN.png?quality=1&size=128"
+                        },
+                        "Food": {
+                            "Goat Stew": "https://render.albiononline.com/v1/item/T8_MEAL_STEW.png?quality=1&size=128"
+                        }
+                    }
                 }
             }
         }
