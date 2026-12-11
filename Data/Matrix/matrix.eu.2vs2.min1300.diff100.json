@@ -3,8 +3,8 @@
     "fightSize": "2vs2",
     "minIP": 1300,
     "maxIPDiff": 100,
-    "totalKills": 21,
-    "totalWeapons": 27,
+    "totalKills": 23,
+    "totalWeapons": 29,
     "weapons": {
         "Bloodmoon Staff": {
             "name": "Bloodmoon Staff",
@@ -83,6 +83,54 @@
                     "victimAvgIP": 1366.5,
                     "gearUses": {},
                     "gearImages": {}
+                },
+                "Druidic Staff": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1350.91,
+                    "victimAvgIP": 1313.04,
+                    "gearUses": {
+                        "Head": {
+                            "Assassin Hood": 1
+                        },
+                        "Armor": {
+                            "Mercenary Jacket": 1
+                        },
+                        "Shoes": {
+                            "Royal Sandals": 1
+                        },
+                        "Cape": {
+                            "Demon Cape": 1
+                        },
+                        "Potion": {
+                            "Minor Gigantify Potion": 1
+                        },
+                        "Food": {
+                            "Goat Stew": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Assassin Hood": "https://render.albiononline.com/v1/item/T8_HEAD_LEATHER_SET3.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Mercenary Jacket": "https://render.albiononline.com/v1/item/T8_ARMOR_LEATHER_SET1.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Royal Sandals": "https://render.albiononline.com/v1/item/T8_SHOES_CLOTH_ROYAL.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Demon Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_DEMON.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Minor Gigantify Potion": "https://render.albiononline.com/v1/item/T5_POTION_REVIVE.png?quality=1&size=128"
+                        },
+                        "Food": {
+                            "Goat Stew": "https://render.albiononline.com/v1/item/T8_MEAL_STEW.png?quality=1&size=128"
+                        }
+                    }
                 }
             }
         },
@@ -347,6 +395,16 @@
                     "winrate": 0.0,
                     "killerAvgIP": 1310.68,
                     "victimAvgIP": 1311.12,
+                    "gearUses": {},
+                    "gearImages": {}
+                },
+                "Dagger Pair": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1301.8,
+                    "victimAvgIP": 1375.51,
                     "gearUses": {},
                     "gearImages": {}
                 }
@@ -1231,6 +1289,76 @@
                     "victimAvgIP": 1417.49,
                     "gearUses": {},
                     "gearImages": {}
+                }
+            }
+        },
+        "Druidic Staff": {
+            "name": "Druidic Staff",
+            "image": "https://render.albiononline.com/v1/item/T8_MAIN_NATURESTAFF_KEEPER.png?quality=1&size=128",
+            "matchups": {
+                "Bow of Badon": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1313.04,
+                    "victimAvgIP": 1350.91,
+                    "gearUses": {},
+                    "gearImages": {}
+                }
+            }
+        },
+        "Dagger Pair": {
+            "name": "Dagger Pair",
+            "image": "https://render.albiononline.com/v1/item/T8_2H_DAGGERPAIR.png?quality=1&size=128",
+            "matchups": {
+                "Shadowcaller": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1375.51,
+                    "victimAvgIP": 1301.8,
+                    "gearUses": {
+                        "Head": {
+                            "Fiend Cowl": 1
+                        },
+                        "Armor": {
+                            "Assassin Jacket": 1
+                        },
+                        "Shoes": {
+                            "Hellion Shoes": 1
+                        },
+                        "Cape": {
+                            "Avalonian Cape": 1
+                        },
+                        "Potion": {
+                            "Minor Poison Potion": 1
+                        },
+                        "Food": {
+                            "Goat Stew": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Fiend Cowl": "https://render.albiononline.com/v1/item/T8_HEAD_CLOTH_HELL.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Assassin Jacket": "https://render.albiononline.com/v1/item/T8_ARMOR_LEATHER_SET3.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Hellion Shoes": "https://render.albiononline.com/v1/item/T8_SHOES_LEATHER_HELL.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Avalonian Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_AVALON.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Minor Poison Potion": "https://render.albiononline.com/v1/item/T8_POTION_COOLDOWN.png?quality=1&size=128"
+                        },
+                        "Food": {
+                            "Goat Stew": "https://render.albiononline.com/v1/item/T8_MEAL_STEW.png?quality=1&size=128"
+                        }
+                    }
                 }
             }
         }
