@@ -3,8 +3,8 @@
     "fightSize": "2vs2",
     "minIP": 1300,
     "maxIPDiff": 0,
-    "totalKills": 14,
-    "totalWeapons": 22,
+    "totalKills": 16,
+    "totalWeapons": 23,
     "weapons": {
         "Bloodmoon Staff": {
             "name": "Bloodmoon Staff",
@@ -219,6 +219,16 @@
                     "winrate": 0.0,
                     "killerAvgIP": 1404.96,
                     "victimAvgIP": 1407.57,
+                    "gearUses": {},
+                    "gearImages": {}
+                },
+                "Deathgivers": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1382.55,
+                    "victimAvgIP": 1491.13,
                     "gearUses": {},
                     "gearImages": {}
                 }
@@ -831,6 +841,16 @@
                             "Minor Poison Potion": "https://render.albiononline.com/v1/item/T8_POTION_COOLDOWN.png?quality=1&size=128"
                         }
                     }
+                },
+                "Deathgivers": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1303.55,
+                    "victimAvgIP": 1491.13,
+                    "gearUses": {},
+                    "gearImages": {}
                 }
             }
         },
@@ -917,6 +937,96 @@
                     "victimAvgIP": 1540.45,
                     "gearUses": {},
                     "gearImages": {}
+                }
+            }
+        },
+        "Deathgivers": {
+            "name": "Deathgivers",
+            "image": "https://render.albiononline.com/v1/item/T8_2H_DUALSICKLE_UNDEAD.png?quality=1&size=128",
+            "matchups": {
+                "Dual Swords": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1491.13,
+                    "victimAvgIP": 1303.55,
+                    "gearUses": {
+                        "Head": {
+                            "Stalker Hood": 1
+                        },
+                        "Armor": {
+                            "Mage Robe": 1
+                        },
+                        "Shoes": {
+                            "Assassin Shoes": 1
+                        },
+                        "Cape": {
+                            "Avalonian Cape": 1
+                        },
+                        "Potion": {
+                            "Minor Resistance Potion": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Stalker Hood": "https://render.albiononline.com/v1/item/T8_HEAD_LEATHER_MORGANA.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Mage Robe": "https://render.albiononline.com/v1/item/T8_ARMOR_CLOTH_SET3.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Assassin Shoes": "https://render.albiononline.com/v1/item/T8_SHOES_LEATHER_SET3.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Avalonian Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_AVALON.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Minor Resistance Potion": "https://render.albiononline.com/v1/item/T7_POTION_STONESKIN.png?quality=1&size=128"
+                        }
+                    }
+                },
+                "Holy Staff": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1491.13,
+                    "victimAvgIP": 1382.55,
+                    "gearUses": {
+                        "Head": {
+                            "Stalker Hood": 1
+                        },
+                        "Armor": {
+                            "Mage Robe": 1
+                        },
+                        "Shoes": {
+                            "Assassin Shoes": 1
+                        },
+                        "Cape": {
+                            "Avalonian Cape": 1
+                        },
+                        "Potion": {
+                            "Minor Resistance Potion": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Stalker Hood": "https://render.albiononline.com/v1/item/T8_HEAD_LEATHER_MORGANA.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Mage Robe": "https://render.albiononline.com/v1/item/T8_ARMOR_CLOTH_SET3.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Assassin Shoes": "https://render.albiononline.com/v1/item/T8_SHOES_LEATHER_SET3.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Avalonian Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_AVALON.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Minor Resistance Potion": "https://render.albiononline.com/v1/item/T7_POTION_STONESKIN.png?quality=1&size=128"
+                        }
+                    }
                 }
             }
         }

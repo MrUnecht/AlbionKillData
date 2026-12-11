@@ -3,8 +3,8 @@
     "fightSize": "others",
     "minIP": 1300,
     "maxIPDiff": 100,
-    "totalKills": 9,
-    "totalWeapons": 15,
+    "totalKills": 10,
+    "totalWeapons": 16,
     "weapons": {
         "Mistpiercer": {
             "name": "Mistpiercer",
@@ -529,6 +529,16 @@
                             "Minor Gigantify Potion": "https://render.albiononline.com/v1/item/T7_POTION_REVIVE.png?quality=1&size=128"
                         }
                     }
+                },
+                "Phantom Twinblade": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1408.96,
+                    "victimAvgIP": 1411.74,
+                    "gearUses": {},
+                    "gearImages": {}
                 }
             }
         },
@@ -599,6 +609,54 @@
                     "victimAvgIP": 1419.96,
                     "gearUses": {},
                     "gearImages": {}
+                }
+            }
+        },
+        "Phantom Twinblade": {
+            "name": "Phantom Twinblade",
+            "image": "https://render.albiononline.com/v1/item/T8_2H_DOUBLEBLADEDSTAFF_CRYSTAL.png?quality=1&size=128",
+            "matchups": {
+                "Boltcasters": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1411.74,
+                    "victimAvgIP": 1408.96,
+                    "gearUses": {
+                        "Head": {
+                            "Stalker Hood": 1
+                        },
+                        "Armor": {
+                            "Knight Armor": 1
+                        },
+                        "Shoes": {
+                            "Hunter Shoes": 1
+                        },
+                        "Cape": {
+                            "Demon Cape": 1
+                        },
+                        "Potion": {
+                            "Minor Poison Potion": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Stalker Hood": "https://render.albiononline.com/v1/item/T8_HEAD_LEATHER_MORGANA.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Knight Armor": "https://render.albiononline.com/v1/item/T8_ARMOR_PLATE_SET2.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Hunter Shoes": "https://render.albiononline.com/v1/item/T8_SHOES_LEATHER_SET2.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Demon Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_DEMON.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Minor Poison Potion": "https://render.albiononline.com/v1/item/T8_POTION_COOLDOWN.png?quality=1&size=128"
+                        }
+                    }
                 }
             }
         }

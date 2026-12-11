@@ -3,8 +3,8 @@
     "fightSize": "others",
     "minIP": 1300,
     "maxIPDiff": 100,
-    "totalKills": 8,
-    "totalWeapons": 14,
+    "totalKills": 9,
+    "totalWeapons": 15,
     "weapons": {
         "Permafrost Prism": {
             "name": "Permafrost Prism",
@@ -167,6 +167,54 @@
                         },
                         "Cape": {
                             "Bridgewatch Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_FW_BRIDGEWATCH.png?quality=1&size=128"
+                        }
+                    }
+                },
+                "Holy Staff": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1370.97,
+                    "victimAvgIP": 1330.69,
+                    "gearUses": {
+                        "Head": {
+                            "Lumberjack Cap": 1
+                        },
+                        "Armor": {
+                            "Quarrier Garb": 1
+                        },
+                        "Shoes": {
+                            "Miner Workboots": 1
+                        },
+                        "Cape": {
+                            "Martlock Cape": 1
+                        },
+                        "Potion": {
+                            "Invisibility Potion": 1
+                        },
+                        "Food": {
+                            "Chicken Pie": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Lumberjack Cap": "https://render.albiononline.com/v1/item/T8_HEAD_GATHERER_WOOD.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Quarrier Garb": "https://render.albiononline.com/v1/item/T8_ARMOR_GATHERER_ROCK.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Miner Workboots": "https://render.albiononline.com/v1/item/T8_SHOES_GATHERER_ORE.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Martlock Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_FW_MARTLOCK.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Invisibility Potion": "https://render.albiononline.com/v1/item/T8_POTION_CLEANSE.png?quality=1&size=128"
+                        },
+                        "Food": {
+                            "Chicken Pie": "https://render.albiononline.com/v1/item/T7_MEAL_PIE.png?quality=1&size=128"
                         }
                     }
                 }
@@ -549,6 +597,22 @@
                     "winrate": 0.0,
                     "killerAvgIP": 1423.52,
                     "victimAvgIP": 1431.18,
+                    "gearUses": {},
+                    "gearImages": {}
+                }
+            }
+        },
+        "Holy Staff": {
+            "name": "Holy Staff",
+            "image": "https://render.albiononline.com/v1/item/T8_MAIN_HOLYSTAFF.png?quality=1&size=128",
+            "matchups": {
+                "Carving Sword": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1330.69,
+                    "victimAvgIP": 1370.97,
                     "gearUses": {},
                     "gearImages": {}
                 }
