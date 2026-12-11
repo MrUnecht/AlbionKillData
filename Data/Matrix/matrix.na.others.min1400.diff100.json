@@ -3,8 +3,8 @@
     "fightSize": "others",
     "minIP": 1400,
     "maxIPDiff": 100,
-    "totalKills": 45,
-    "totalWeapons": 51,
+    "totalKills": 46,
+    "totalWeapons": 52,
     "weapons": {
         "Bloodmoon Staff": {
             "name": "Bloodmoon Staff",
@@ -1643,6 +1643,54 @@
                     "victimAvgIP": 1520.05,
                     "gearUses": {},
                     "gearImages": {}
+                },
+                "Grovekeeper": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1436.66,
+                    "victimAvgIP": 1487.93,
+                    "gearUses": {
+                        "Head": {
+                            "Specter Hood": 1
+                        },
+                        "Armor": {
+                            "Mercenary Jacket": 1
+                        },
+                        "Shoes": {
+                            "Specter Shoes": 1
+                        },
+                        "Cape": {
+                            "Lymhurst Cape": 1
+                        },
+                        "Potion": {
+                            "Invisibility Potion": 1
+                        },
+                        "Food": {
+                            "Avalonian Goat Stew": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Specter Hood": "https://render.albiononline.com/v1/item/T8_HEAD_LEATHER_UNDEAD.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Mercenary Jacket": "https://render.albiononline.com/v1/item/T8_ARMOR_LEATHER_SET1.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Specter Shoes": "https://render.albiononline.com/v1/item/T8_SHOES_LEATHER_UNDEAD.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Lymhurst Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_FW_LYMHURST.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Invisibility Potion": "https://render.albiononline.com/v1/item/T8_POTION_CLEANSE.png?quality=1&size=128"
+                        },
+                        "Food": {
+                            "Avalonian Goat Stew": "https://render.albiononline.com/v1/item/T8_MEAL_STEW_AVALON.png?quality=1&size=128"
+                        }
+                    }
                 }
             }
         },
@@ -2923,6 +2971,22 @@
                             "Goat Stew": "https://render.albiononline.com/v1/item/T8_MEAL_STEW.png?quality=1&size=128"
                         }
                     }
+                }
+            }
+        },
+        "Grovekeeper": {
+            "name": "Grovekeeper",
+            "image": "https://render.albiononline.com/v1/item/T8_2H_RAM_KEEPER.png?quality=1&size=128",
+            "matchups": {
+                "Greataxe": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1487.93,
+                    "victimAvgIP": 1436.66,
+                    "gearUses": {},
+                    "gearImages": {}
                 }
             }
         }
