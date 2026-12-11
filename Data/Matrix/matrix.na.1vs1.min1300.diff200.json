@@ -3,12 +3,18 @@
     "fightSize": "1vs1",
     "minIP": 1300,
     "maxIPDiff": 200,
-    "totalKills": 352,
+    "totalKills": 353,
     "totalWeapons": 90,
     "weapons": {
         "Hellfire Hands": {
             "name": "Hellfire Hands",
             "image": "https://render.albiononline.com/v1/item/T8_2H_KNUCKLES_HELL.png?quality=1&size=128",
+            "overall": {
+                "wins": 4,
+                "losses": 4,
+                "fights": 8,
+                "winrate": 50.0
+            },
             "matchups": {
                 "Greataxe": {
                     "wins": 1,
@@ -235,6 +241,12 @@
         "Greataxe": {
             "name": "Greataxe",
             "image": "https://render.albiononline.com/v1/item/T8_2H_AXE.png?quality=1&size=128",
+            "overall": {
+                "wins": 7,
+                "losses": 10,
+                "fights": 17,
+                "winrate": 41.18
+            },
             "matchups": {
                 "Hellfire Hands": {
                     "wins": 0,
@@ -604,11 +616,11 @@
                 },
                 "Bloodletter": {
                     "wins": 1,
-                    "losses": 0,
-                    "fights": 1,
-                    "winrate": 100.0,
-                    "killerAvgIP": 1359.92,
-                    "victimAvgIP": 1321.0,
+                    "losses": 1,
+                    "fights": 2,
+                    "winrate": 50.0,
+                    "killerAvgIP": 1333.11,
+                    "victimAvgIP": 1359.62,
                     "gearUses": {
                         "Head": {
                             "Soldier Helmet": 1
@@ -649,6 +661,12 @@
         "Infinity Blade": {
             "name": "Infinity Blade",
             "image": "https://render.albiononline.com/v1/item/T8_MAIN_SWORD_CRYSTAL.png?quality=1&size=128",
+            "overall": {
+                "wins": 2,
+                "losses": 0,
+                "fights": 2,
+                "winrate": 100.0
+            },
             "matchups": {
                 "Cursed Staff": {
                     "wins": 1,
@@ -763,6 +781,12 @@
         "Cursed Staff": {
             "name": "Cursed Staff",
             "image": "https://render.albiononline.com/v1/item/T8_MAIN_CURSEDSTAFF.png?quality=1&size=128",
+            "overall": {
+                "wins": 9,
+                "losses": 17,
+                "fights": 26,
+                "winrate": 34.62
+            },
             "matchups": {
                 "Infinity Blade": {
                     "wins": 0,
@@ -1407,6 +1431,12 @@
         "Bear Paws": {
             "name": "Bear Paws",
             "image": "https://render.albiononline.com/v1/item/T8_2H_DUALAXE_KEEPER.png?quality=1&size=128",
+            "overall": {
+                "wins": 10,
+                "losses": 11,
+                "fights": 21,
+                "winrate": 47.62
+            },
             "matchups": {
                 "Dual Swords": {
                     "wins": 1,
@@ -1963,6 +1993,12 @@
         "Dual Swords": {
             "name": "Dual Swords",
             "image": "https://render.albiononline.com/v1/item/T8_2H_DUALSWORD.png?quality=1&size=128",
+            "overall": {
+                "wins": 27,
+                "losses": 12,
+                "fights": 39,
+                "winrate": 69.23
+            },
             "matchups": {
                 "Bear Paws": {
                     "wins": 3,
@@ -2975,6 +3011,12 @@
         "Lifecurse Staff": {
             "name": "Lifecurse Staff",
             "image": "https://render.albiononline.com/v1/item/T8_MAIN_CURSEDSTAFF_UNDEAD.png?quality=1&size=128",
+            "overall": {
+                "wins": 6,
+                "losses": 5,
+                "fights": 11,
+                "winrate": 54.55
+            },
             "matchups": {
                 "Longbow": {
                     "wins": 1,
@@ -3321,6 +3363,12 @@
         "Longbow": {
             "name": "Longbow",
             "image": "https://render.albiononline.com/v1/item/T8_2H_LONGBOW.png?quality=1&size=128",
+            "overall": {
+                "wins": 6,
+                "losses": 7,
+                "fights": 13,
+                "winrate": 46.15
+            },
             "matchups": {
                 "Lifecurse Staff": {
                     "wins": 0,
@@ -3629,6 +3677,12 @@
         "Phantom Twinblade": {
             "name": "Phantom Twinblade",
             "image": "https://render.albiononline.com/v1/item/T8_2H_DOUBLEBLADEDSTAFF_CRYSTAL.png?quality=1&size=128",
+            "overall": {
+                "wins": 3,
+                "losses": 0,
+                "fights": 3,
+                "winrate": 100.0
+            },
             "matchups": {
                 "Lightcaller": {
                     "wins": 1,
@@ -3815,6 +3869,12 @@
         "Lightcaller": {
             "name": "Lightcaller",
             "image": "https://render.albiononline.com/v1/item/T8_2H_SHAPESHIFTER_AVALON.png?quality=1&size=128",
+            "overall": {
+                "wins": 0,
+                "losses": 1,
+                "fights": 1,
+                "winrate": 0.0
+            },
             "matchups": {
                 "Phantom Twinblade": {
                     "wins": 0,
@@ -3831,6 +3891,12 @@
         "Twin Slayers": {
             "name": "Twin Slayers",
             "image": "https://render.albiononline.com/v1/item/T8_2H_DAGGERPAIR_CRYSTAL.png?quality=1&size=128",
+            "overall": {
+                "wins": 0,
+                "losses": 2,
+                "fights": 2,
+                "winrate": 0.0
+            },
             "matchups": {
                 "Phantom Twinblade": {
                     "wins": 0,
@@ -3857,6 +3923,12 @@
         "Battle Bracers": {
             "name": "Battle Bracers",
             "image": "https://render.albiononline.com/v1/item/T8_2H_KNUCKLES_SET2.png?quality=1&size=128",
+            "overall": {
+                "wins": 4,
+                "losses": 9,
+                "fights": 13,
+                "winrate": 30.77
+            },
             "matchups": {
                 "Hellfire Hands": {
                     "wins": 1,
@@ -4111,6 +4183,12 @@
         "Great Fire Staff": {
             "name": "Great Fire Staff",
             "image": "https://render.albiononline.com/v1/item/T8_2H_FIRESTAFF.png?quality=1&size=128",
+            "overall": {
+                "wins": 3,
+                "losses": 2,
+                "fights": 5,
+                "winrate": 60.0
+            },
             "matchups": {
                 "Hellfire Hands": {
                     "wins": 1,
@@ -4265,6 +4343,12 @@
         "Spear": {
             "name": "Spear",
             "image": "https://render.albiononline.com/v1/item/T8_MAIN_SPEAR.png?quality=1&size=128",
+            "overall": {
+                "wins": 8,
+                "losses": 9,
+                "fights": 17,
+                "winrate": 47.06
+            },
             "matchups": {
                 "Deathgivers": {
                     "wins": 2,
@@ -4661,6 +4745,12 @@
         "Deathgivers": {
             "name": "Deathgivers",
             "image": "https://render.albiononline.com/v1/item/T8_2H_DUALSICKLE_UNDEAD.png?quality=1&size=128",
+            "overall": {
+                "wins": 12,
+                "losses": 21,
+                "fights": 33,
+                "winrate": 36.36
+            },
             "matchups": {
                 "Spear": {
                     "wins": 0,
@@ -5249,6 +5339,12 @@
         "Battleaxe": {
             "name": "Battleaxe",
             "image": "https://render.albiononline.com/v1/item/T8_MAIN_AXE.png?quality=1&size=128",
+            "overall": {
+                "wins": 25,
+                "losses": 31,
+                "fights": 56,
+                "winrate": 44.64
+            },
             "matchups": {
                 "Dual Swords": {
                     "wins": 1,
@@ -6559,6 +6655,12 @@
         "Dagger Pair": {
             "name": "Dagger Pair",
             "image": "https://render.albiononline.com/v1/item/T8_2H_DAGGERPAIR.png?quality=1&size=128",
+            "overall": {
+                "wins": 3,
+                "losses": 9,
+                "fights": 12,
+                "winrate": 25.0
+            },
             "matchups": {
                 "Dual Swords": {
                     "wins": 1,
@@ -6779,6 +6881,12 @@
         "Tombhammer": {
             "name": "Tombhammer",
             "image": "https://render.albiononline.com/v1/item/T8_2H_HAMMER_UNDEAD.png?quality=1&size=128",
+            "overall": {
+                "wins": 5,
+                "losses": 0,
+                "fights": 5,
+                "winrate": 100.0
+            },
             "matchups": {
                 "Rift Glaive": {
                     "wins": 1,
@@ -6981,6 +7089,12 @@
         "Rift Glaive": {
             "name": "Rift Glaive",
             "image": "https://render.albiononline.com/v1/item/T8_2H_GLAIVE_CRYSTAL.png?quality=1&size=128",
+            "overall": {
+                "wins": 0,
+                "losses": 1,
+                "fights": 1,
+                "winrate": 0.0
+            },
             "matchups": {
                 "Tombhammer": {
                     "wins": 0,
@@ -6997,6 +7111,12 @@
         "Cursed Skull": {
             "name": "Cursed Skull",
             "image": "https://render.albiononline.com/v1/item/T8_2H_SKULLORB_HELL.png?quality=1&size=128",
+            "overall": {
+                "wins": 5,
+                "losses": 0,
+                "fights": 5,
+                "winrate": 100.0
+            },
             "matchups": {
                 "Whispering Bow": {
                     "wins": 1,
@@ -7191,6 +7311,12 @@
         "Whispering Bow": {
             "name": "Whispering Bow",
             "image": "https://render.albiononline.com/v1/item/T8_2H_LONGBOW_UNDEAD.png?quality=1&size=128",
+            "overall": {
+                "wins": 0,
+                "losses": 1,
+                "fights": 1,
+                "winrate": 0.0
+            },
             "matchups": {
                 "Cursed Skull": {
                     "wins": 0,
@@ -7207,6 +7333,12 @@
         "Skystrider Bow": {
             "name": "Skystrider Bow",
             "image": "https://render.albiononline.com/v1/item/T8_2H_BOW_CRYSTAL.png?quality=1&size=128",
+            "overall": {
+                "wins": 4,
+                "losses": 3,
+                "fights": 7,
+                "winrate": 57.14
+            },
             "matchups": {
                 "Lifecurse Staff": {
                     "wins": 1,
@@ -7423,6 +7555,12 @@
         "Great Holy Staff": {
             "name": "Great Holy Staff",
             "image": "https://render.albiononline.com/v1/item/T8_2H_HOLYSTAFF.png?quality=1&size=128",
+            "overall": {
+                "wins": 0,
+                "losses": 1,
+                "fights": 1,
+                "winrate": 0.0
+            },
             "matchups": {
                 "Battle Bracers": {
                     "wins": 0,
@@ -7439,6 +7577,12 @@
         "Bloodmoon Staff": {
             "name": "Bloodmoon Staff",
             "image": "https://render.albiononline.com/v1/item/T8_2H_SHAPESHIFTER_MORGANA.png?quality=1&size=128",
+            "overall": {
+                "wins": 2,
+                "losses": 1,
+                "fights": 3,
+                "winrate": 66.67
+            },
             "matchups": {
                 "Great Nature Staff": {
                     "wins": 1,
@@ -7539,6 +7683,12 @@
         "Great Nature Staff": {
             "name": "Great Nature Staff",
             "image": "https://render.albiononline.com/v1/item/T8_2H_NATURESTAFF.png?quality=1&size=128",
+            "overall": {
+                "wins": 1,
+                "losses": 4,
+                "fights": 5,
+                "winrate": 20.0
+            },
             "matchups": {
                 "Bloodmoon Staff": {
                     "wins": 0,
@@ -7633,6 +7783,12 @@
         "Bow of Badon": {
             "name": "Bow of Badon",
             "image": "https://render.albiononline.com/v1/item/T8_2H_BOW_KEEPER.png?quality=1&size=128",
+            "overall": {
+                "wins": 13,
+                "losses": 13,
+                "fights": 26,
+                "winrate": 50.0
+            },
             "matchups": {
                 "Cursed Staff": {
                     "wins": 0,
@@ -8343,6 +8499,12 @@
         "Wildfire Staff": {
             "name": "Wildfire Staff",
             "image": "https://render.albiononline.com/v1/item/T8_MAIN_FIRESTAFF_KEEPER.png?quality=1&size=128",
+            "overall": {
+                "wins": 4,
+                "losses": 3,
+                "fights": 7,
+                "winrate": 57.14
+            },
             "matchups": {
                 "Battleaxe": {
                     "wins": 0,
@@ -8583,6 +8745,12 @@
         "Warbow": {
             "name": "Warbow",
             "image": "https://render.albiononline.com/v1/item/T8_2H_WARBOW.png?quality=1&size=128",
+            "overall": {
+                "wins": 13,
+                "losses": 9,
+                "fights": 22,
+                "winrate": 59.09
+            },
             "matchups": {
                 "Longbow": {
                     "wins": 2,
@@ -9115,6 +9283,12 @@
         "Forgebark Staff": {
             "name": "Forgebark Staff",
             "image": "https://render.albiononline.com/v1/item/T8_MAIN_NATURESTAFF_CRYSTAL.png?quality=1&size=128",
+            "overall": {
+                "wins": 1,
+                "losses": 0,
+                "fights": 1,
+                "winrate": 100.0
+            },
             "matchups": {
                 "Polehammer": {
                     "wins": 1,
@@ -9175,6 +9349,12 @@
         "Polehammer": {
             "name": "Polehammer",
             "image": "https://render.albiononline.com/v1/item/T8_2H_POLEHAMMER.png?quality=1&size=128",
+            "overall": {
+                "wins": 1,
+                "losses": 1,
+                "fights": 2,
+                "winrate": 50.0
+            },
             "matchups": {
                 "Forgebark Staff": {
                     "wins": 0,
@@ -9233,6 +9413,12 @@
         "Brimstone Staff": {
             "name": "Brimstone Staff",
             "image": "https://render.albiononline.com/v1/item/T8_2H_FIRESTAFF_HELL.png?quality=1&size=128",
+            "overall": {
+                "wins": 1,
+                "losses": 0,
+                "fights": 1,
+                "winrate": 100.0
+            },
             "matchups": {
                 "Bow": {
                     "wins": 1,
@@ -9275,6 +9461,12 @@
         "Bow": {
             "name": "Bow",
             "image": "https://render.albiononline.com/v1/item/T8_2H_BOW.png?quality=1&size=128",
+            "overall": {
+                "wins": 2,
+                "losses": 4,
+                "fights": 6,
+                "winrate": 33.33
+            },
             "matchups": {
                 "Brimstone Staff": {
                     "wins": 0,
@@ -9453,6 +9645,12 @@
         "Dagger": {
             "name": "Dagger",
             "image": "https://render.albiononline.com/v1/item/T8_MAIN_DAGGER.png?quality=1&size=128",
+            "overall": {
+                "wins": 8,
+                "losses": 11,
+                "fights": 19,
+                "winrate": 42.11
+            },
             "matchups": {
                 "Claymore": {
                     "wins": 1,
@@ -9909,6 +10107,12 @@
         "Claymore": {
             "name": "Claymore",
             "image": "https://render.albiononline.com/v1/item/T8_2H_CLAYMORE.png?quality=1&size=128",
+            "overall": {
+                "wins": 12,
+                "losses": 6,
+                "fights": 18,
+                "winrate": 66.67
+            },
             "matchups": {
                 "Dagger": {
                     "wins": 0,
@@ -10375,6 +10579,12 @@
         "Hellspawn Staff": {
             "name": "Hellspawn Staff",
             "image": "https://render.albiononline.com/v1/item/T8_2H_SHAPESHIFTER_HELL.png?quality=1&size=128",
+            "overall": {
+                "wins": 2,
+                "losses": 1,
+                "fights": 3,
+                "winrate": 66.67
+            },
             "matchups": {
                 "Dagger Pair": {
                     "wins": 0,
@@ -10487,6 +10697,12 @@
         "Boltcasters": {
             "name": "Boltcasters",
             "image": "https://render.albiononline.com/v1/item/T8_2H_DUALCROSSBOW_HELL.png?quality=1&size=128",
+            "overall": {
+                "wins": 9,
+                "losses": 10,
+                "fights": 19,
+                "winrate": 47.37
+            },
             "matchups": {
                 "Spear": {
                     "wins": 1,
@@ -10991,6 +11207,12 @@
         "Bloodletter": {
             "name": "Bloodletter",
             "image": "https://render.albiononline.com/v1/item/T8_MAIN_RAPIER_MORGANA.png?quality=1&size=128",
+            "overall": {
+                "wins": 9,
+                "losses": 9,
+                "fights": 18,
+                "winrate": 50.0
+            },
             "matchups": {
                 "Bow": {
                     "wins": 1,
@@ -11393,20 +11615,64 @@
                     }
                 },
                 "Greataxe": {
-                    "wins": 0,
+                    "wins": 1,
                     "losses": 1,
-                    "fights": 1,
-                    "winrate": 0.0,
-                    "killerAvgIP": 1321.0,
-                    "victimAvgIP": 1359.92,
-                    "gearUses": {},
-                    "gearImages": {}
+                    "fights": 2,
+                    "winrate": 50.0,
+                    "killerAvgIP": 1359.62,
+                    "victimAvgIP": 1333.11,
+                    "gearUses": {
+                        "Head": {
+                            "Fiend Cowl": 1
+                        },
+                        "Armor": {
+                            "Mercenary Jacket": 1
+                        },
+                        "Shoes": {
+                            "Sandals of Purity": 1
+                        },
+                        "OffHand": {
+                            "Torch": 1
+                        },
+                        "Cape": {
+                            "Smuggler Cape": 1
+                        },
+                        "Potion": {
+                            "Minor Poison Potion": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Fiend Cowl": "https://render.albiononline.com/v1/item/T8_HEAD_CLOTH_HELL.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Mercenary Jacket": "https://render.albiononline.com/v1/item/T8_ARMOR_LEATHER_SET1.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Sandals of Purity": "https://render.albiononline.com/v1/item/T8_SHOES_CLOTH_AVALON.png?quality=1&size=128"
+                        },
+                        "OffHand": {
+                            "Torch": "https://render.albiononline.com/v1/item/T8_OFF_TORCH.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Smuggler Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_SMUGGLER.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Minor Poison Potion": "https://render.albiononline.com/v1/item/T8_POTION_COOLDOWN.png?quality=1&size=128"
+                        }
+                    }
                 }
             }
         },
         "Blight Staff": {
             "name": "Blight Staff",
             "image": "https://render.albiononline.com/v1/item/T8_2H_NATURESTAFF_HELL.png?quality=1&size=128",
+            "overall": {
+                "wins": 0,
+                "losses": 2,
+                "fights": 2,
+                "winrate": 0.0
+            },
             "matchups": {
                 "Bear Paws": {
                     "wins": 0,
@@ -11433,6 +11699,12 @@
         "Infernal Staff": {
             "name": "Infernal Staff",
             "image": "https://render.albiononline.com/v1/item/T8_2H_INFERNOSTAFF.png?quality=1&size=128",
+            "overall": {
+                "wins": 3,
+                "losses": 3,
+                "fights": 6,
+                "winrate": 50.0
+            },
             "matchups": {
                 "Longbow": {
                     "wins": 0,
@@ -11597,6 +11869,12 @@
         "Evensong": {
             "name": "Evensong",
             "image": "https://render.albiononline.com/v1/item/T8_2H_ARCANE_RINGPAIR_AVALON.png?quality=1&size=128",
+            "overall": {
+                "wins": 5,
+                "losses": 4,
+                "fights": 9,
+                "winrate": 55.56
+            },
             "matchups": {
                 "Battle Bracers": {
                     "wins": 1,
@@ -11857,6 +12135,12 @@
         "Druidic Staff": {
             "name": "Druidic Staff",
             "image": "https://render.albiononline.com/v1/item/T8_MAIN_NATURESTAFF_KEEPER.png?quality=1&size=128",
+            "overall": {
+                "wins": 5,
+                "losses": 3,
+                "fights": 8,
+                "winrate": 62.5
+            },
             "matchups": {
                 "Clarent Blade": {
                     "wins": 3,
@@ -12073,6 +12357,12 @@
         "Clarent Blade": {
             "name": "Clarent Blade",
             "image": "https://render.albiononline.com/v1/item/T8_MAIN_SCIMITAR_MORGANA.png?quality=1&size=128",
+            "overall": {
+                "wins": 1,
+                "losses": 6,
+                "fights": 7,
+                "winrate": 14.29
+            },
             "matchups": {
                 "Druidic Staff": {
                     "wins": 0,
@@ -12163,6 +12453,12 @@
         "Flamewalker Staff": {
             "name": "Flamewalker Staff",
             "image": "https://render.albiononline.com/v1/item/T8_MAIN_FIRESTAFF_CRYSTAL.png?quality=1&size=128",
+            "overall": {
+                "wins": 9,
+                "losses": 3,
+                "fights": 12,
+                "winrate": 75.0
+            },
             "matchups": {
                 "Quarterstaff": {
                     "wins": 1,
@@ -12701,6 +12997,12 @@
         "Quarterstaff": {
             "name": "Quarterstaff",
             "image": "https://render.albiononline.com/v1/item/T8_2H_QUARTERSTAFF.png?quality=1&size=128",
+            "overall": {
+                "wins": 6,
+                "losses": 10,
+                "fights": 16,
+                "winrate": 37.5
+            },
             "matchups": {
                 "Flamewalker Staff": {
                     "wins": 0,
@@ -13053,6 +13355,12 @@
         "Carving Sword": {
             "name": "Carving Sword",
             "image": "https://render.albiononline.com/v1/item/T8_2H_CLEAVER_HELL.png?quality=1&size=128",
+            "overall": {
+                "wins": 8,
+                "losses": 5,
+                "fights": 13,
+                "winrate": 61.54
+            },
             "matchups": {
                 "Bow of Badon": {
                     "wins": 2,
@@ -13433,6 +13741,12 @@
         "Shadowcaller": {
             "name": "Shadowcaller",
             "image": "https://render.albiononline.com/v1/item/T8_MAIN_CURSEDSTAFF_AVALON.png?quality=1&size=128",
+            "overall": {
+                "wins": 3,
+                "losses": 6,
+                "fights": 9,
+                "winrate": 33.33
+            },
             "matchups": {
                 "Frost Staff": {
                     "wins": 1,
@@ -13643,6 +13957,12 @@
         "Frost Staff": {
             "name": "Frost Staff",
             "image": "https://render.albiononline.com/v1/item/T8_MAIN_FROSTSTAFF.png?quality=1&size=128",
+            "overall": {
+                "wins": 5,
+                "losses": 4,
+                "fights": 9,
+                "winrate": 55.56
+            },
             "matchups": {
                 "Shadowcaller": {
                     "wins": 0,
@@ -13889,6 +14209,12 @@
         "Double Bladed Staff": {
             "name": "Double Bladed Staff",
             "image": "https://render.albiononline.com/v1/item/T8_2H_DOUBLEBLADEDSTAFF.png?quality=1&size=128",
+            "overall": {
+                "wins": 1,
+                "losses": 1,
+                "fights": 2,
+                "winrate": 50.0
+            },
             "matchups": {
                 "Carving Sword": {
                     "wins": 0,
@@ -13953,6 +14279,12 @@
         "Grovekeeper": {
             "name": "Grovekeeper",
             "image": "https://render.albiononline.com/v1/item/T8_2H_RAM_KEEPER.png?quality=1&size=128",
+            "overall": {
+                "wins": 1,
+                "losses": 1,
+                "fights": 2,
+                "winrate": 50.0
+            },
             "matchups": {
                 "Bloodletter": {
                     "wins": 1,
@@ -14011,6 +14343,12 @@
         "Kingmaker": {
             "name": "Kingmaker",
             "image": "https://render.albiononline.com/v1/item/T8_2H_CLAYMORE_AVALON.png?quality=1&size=128",
+            "overall": {
+                "wins": 5,
+                "losses": 4,
+                "fights": 9,
+                "winrate": 55.56
+            },
             "matchups": {
                 "Battleaxe": {
                     "wins": 2,
@@ -14219,6 +14557,12 @@
         "Crystal Reaper": {
             "name": "Crystal Reaper",
             "image": "https://render.albiononline.com/v1/item/T8_2H_SCYTHE_CRYSTAL.png?quality=1&size=128",
+            "overall": {
+                "wins": 2,
+                "losses": 0,
+                "fights": 2,
+                "winrate": 100.0
+            },
             "matchups": {
                 "Holy Staff": {
                     "wins": 1,
@@ -14315,6 +14659,12 @@
         "Holy Staff": {
             "name": "Holy Staff",
             "image": "https://render.albiononline.com/v1/item/T8_MAIN_HOLYSTAFF.png?quality=1&size=128",
+            "overall": {
+                "wins": 11,
+                "losses": 3,
+                "fights": 14,
+                "winrate": 78.57
+            },
             "matchups": {
                 "Crystal Reaper": {
                     "wins": 0,
@@ -14711,6 +15061,12 @@
         "Brawler Gloves": {
             "name": "Brawler Gloves",
             "image": "https://render.albiononline.com/v1/item/T8_2H_KNUCKLES_SET1.png?quality=1&size=128",
+            "overall": {
+                "wins": 1,
+                "losses": 0,
+                "fights": 1,
+                "winrate": 100.0
+            },
             "matchups": {
                 "Bloodletter": {
                     "wins": 1,
@@ -14759,6 +15115,12 @@
         "Spirithunter": {
             "name": "Spirithunter",
             "image": "https://render.albiononline.com/v1/item/T8_2H_HARPOON_HELL.png?quality=1&size=128",
+            "overall": {
+                "wins": 0,
+                "losses": 1,
+                "fights": 1,
+                "winrate": 0.0
+            },
             "matchups": {
                 "Battleaxe": {
                     "wins": 0,
@@ -14775,6 +15137,12 @@
         "Wailing Bow": {
             "name": "Wailing Bow",
             "image": "https://render.albiononline.com/v1/item/T8_2H_BOW_HELL.png?quality=1&size=128",
+            "overall": {
+                "wins": 1,
+                "losses": 1,
+                "fights": 2,
+                "winrate": 50.0
+            },
             "matchups": {
                 "Battleaxe": {
                     "wins": 1,
@@ -14829,6 +15197,12 @@
         "Great Hammer": {
             "name": "Great Hammer",
             "image": "https://render.albiononline.com/v1/item/T8_2H_HAMMER.png?quality=1&size=128",
+            "overall": {
+                "wins": 3,
+                "losses": 2,
+                "fights": 5,
+                "winrate": 60.0
+            },
             "matchups": {
                 "Longbow": {
                     "wins": 1,
@@ -14993,6 +15367,12 @@
         "Nature Staff": {
             "name": "Nature Staff",
             "image": "https://render.albiononline.com/v1/item/T8_MAIN_NATURESTAFF.png?quality=1&size=128",
+            "overall": {
+                "wins": 4,
+                "losses": 2,
+                "fights": 6,
+                "winrate": 66.67
+            },
             "matchups": {
                 "Bow of Badon": {
                     "wins": 1,
@@ -15209,6 +15589,12 @@
         "Fire Staff": {
             "name": "Fire Staff",
             "image": "https://render.albiononline.com/v1/item/T8_MAIN_FIRESTAFF.png?quality=1&size=128",
+            "overall": {
+                "wins": 2,
+                "losses": 6,
+                "fights": 8,
+                "winrate": 25.0
+            },
             "matchups": {
                 "Carving Sword": {
                     "wins": 0,
@@ -15353,6 +15739,12 @@
         "Fists of Avalon": {
             "name": "Fists of Avalon",
             "image": "https://render.albiononline.com/v1/item/T8_2H_KNUCKLES_AVALON.png?quality=1&size=128",
+            "overall": {
+                "wins": 0,
+                "losses": 4,
+                "fights": 4,
+                "winrate": 0.0
+            },
             "matchups": {
                 "Frost Staff": {
                     "wins": 0,
@@ -15399,6 +15791,12 @@
         "Heavy Crossbow": {
             "name": "Heavy Crossbow",
             "image": "https://render.albiononline.com/v1/item/T8_2H_CROSSBOWLARGE.png?quality=1&size=128",
+            "overall": {
+                "wins": 8,
+                "losses": 2,
+                "fights": 10,
+                "winrate": 80.0
+            },
             "matchups": {
                 "Wildfire Staff": {
                     "wins": 0,
@@ -15785,6 +16183,12 @@
         "Forcepulse Bracers": {
             "name": "Forcepulse Bracers",
             "image": "https://render.albiononline.com/v1/item/T8_2H_KNUCKLES_CRYSTAL.png?quality=1&size=128",
+            "overall": {
+                "wins": 1,
+                "losses": 1,
+                "fights": 2,
+                "winrate": 50.0
+            },
             "matchups": {
                 "Heavy Crossbow": {
                     "wins": 1,
@@ -15843,6 +16247,12 @@
         "Claws": {
             "name": "Claws",
             "image": "https://render.albiononline.com/v1/item/T8_2H_CLAWPAIR.png?quality=1&size=128",
+            "overall": {
+                "wins": 2,
+                "losses": 2,
+                "fights": 4,
+                "winrate": 50.0
+            },
             "matchups": {
                 "Carrioncaller": {
                     "wins": 1,
@@ -15947,6 +16357,12 @@
         "Carrioncaller": {
             "name": "Carrioncaller",
             "image": "https://render.albiononline.com/v1/item/T8_2H_HALBERD_MORGANA.png?quality=1&size=128",
+            "overall": {
+                "wins": 0,
+                "losses": 1,
+                "fights": 1,
+                "winrate": 0.0
+            },
             "matchups": {
                 "Claws": {
                     "wins": 0,
@@ -15963,6 +16379,12 @@
         "Mace": {
             "name": "Mace",
             "image": "https://render.albiononline.com/v1/item/T8_MAIN_MACE.png?quality=1&size=128",
+            "overall": {
+                "wins": 1,
+                "losses": 2,
+                "fights": 3,
+                "winrate": 33.33
+            },
             "matchups": {
                 "Dagger": {
                     "wins": 1,
@@ -16043,6 +16465,12 @@
         "Arctic Staff": {
             "name": "Arctic Staff",
             "image": "https://render.albiononline.com/v1/item/T8_2H_FROSTSTAFF_CRYSTAL.png?quality=1&size=128",
+            "overall": {
+                "wins": 3,
+                "losses": 1,
+                "fights": 4,
+                "winrate": 75.0
+            },
             "matchups": {
                 "Dual Swords": {
                     "wins": 0,
@@ -16161,6 +16589,12 @@
         "Black Monk Staff": {
             "name": "Black Monk Staff",
             "image": "https://render.albiononline.com/v1/item/T8_2H_COMBATSTAFF_MORGANA.png?quality=1&size=128",
+            "overall": {
+                "wins": 2,
+                "losses": 0,
+                "fights": 2,
+                "winrate": 100.0
+            },
             "matchups": {
                 "Longbow": {
                     "wins": 1,
@@ -16251,6 +16685,12 @@
         "Broadsword": {
             "name": "Broadsword",
             "image": "https://render.albiononline.com/v1/item/T8_MAIN_SWORD.png?quality=1&size=128",
+            "overall": {
+                "wins": 2,
+                "losses": 3,
+                "fights": 5,
+                "winrate": 40.0
+            },
             "matchups": {
                 "Spear": {
                     "wins": 0,
@@ -16383,6 +16823,12 @@
         "Rotcaller Staff": {
             "name": "Rotcaller Staff",
             "image": "https://render.albiononline.com/v1/item/T8_MAIN_CURSEDSTAFF_CRYSTAL.png?quality=1&size=128",
+            "overall": {
+                "wins": 0,
+                "losses": 1,
+                "fights": 1,
+                "winrate": 0.0
+            },
             "matchups": {
                 "Heavy Crossbow": {
                     "wins": 0,
@@ -16399,6 +16845,12 @@
         "Chillhowl": {
             "name": "Chillhowl",
             "image": "https://render.albiononline.com/v1/item/T8_MAIN_FROSTSTAFF_AVALON.png?quality=1&size=128",
+            "overall": {
+                "wins": 0,
+                "losses": 5,
+                "fights": 5,
+                "winrate": 0.0
+            },
             "matchups": {
                 "Bear Paws": {
                     "wins": 0,
@@ -16455,6 +16907,12 @@
         "Blazing Staff": {
             "name": "Blazing Staff",
             "image": "https://render.albiononline.com/v1/item/T8_2H_INFERNOSTAFF_MORGANA.png?quality=1&size=128",
+            "overall": {
+                "wins": 0,
+                "losses": 2,
+                "fights": 2,
+                "winrate": 0.0
+            },
             "matchups": {
                 "Longbow": {
                     "wins": 0,
@@ -16481,6 +16939,12 @@
         "Icicle Staff": {
             "name": "Icicle Staff",
             "image": "https://render.albiononline.com/v1/item/T8_2H_ICEGAUNTLETS_HELL.png?quality=1&size=128",
+            "overall": {
+                "wins": 0,
+                "losses": 1,
+                "fights": 1,
+                "winrate": 0.0
+            },
             "matchups": {
                 "Battleaxe": {
                     "wins": 0,
@@ -16497,6 +16961,12 @@
         "Daybreaker": {
             "name": "Daybreaker",
             "image": "https://render.albiononline.com/v1/item/T8_MAIN_SPEAR_LANCE_AVALON.png?quality=1&size=128",
+            "overall": {
+                "wins": 3,
+                "losses": 2,
+                "fights": 5,
+                "winrate": 60.0
+            },
             "matchups": {
                 "Boltcasters": {
                     "wins": 1,
@@ -16679,6 +17149,12 @@
         "Forge Hammers": {
             "name": "Forge Hammers",
             "image": "https://render.albiononline.com/v1/item/T8_2H_DUALHAMMER_HELL.png?quality=1&size=128",
+            "overall": {
+                "wins": 3,
+                "losses": 0,
+                "fights": 3,
+                "winrate": 100.0
+            },
             "matchups": {
                 "Longbow": {
                     "wins": 1,
@@ -16811,6 +17287,12 @@
         "Demonic Staff": {
             "name": "Demonic Staff",
             "image": "https://render.albiononline.com/v1/item/T8_2H_DEMONICSTAFF.png?quality=1&size=128",
+            "overall": {
+                "wins": 1,
+                "losses": 0,
+                "fights": 1,
+                "winrate": 100.0
+            },
             "matchups": {
                 "Frost Staff": {
                     "wins": 1,
@@ -16859,6 +17341,12 @@
         "Prowling Staff": {
             "name": "Prowling Staff",
             "image": "https://render.albiononline.com/v1/item/T8_2H_SHAPESHIFTER_SET1.png?quality=1&size=128",
+            "overall": {
+                "wins": 0,
+                "losses": 1,
+                "fights": 1,
+                "winrate": 0.0
+            },
             "matchups": {
                 "Bloodletter": {
                     "wins": 0,
@@ -16875,6 +17363,12 @@
         "Pike": {
             "name": "Pike",
             "image": "https://render.albiononline.com/v1/item/T8_2H_SPEAR.png?quality=1&size=128",
+            "overall": {
+                "wins": 1,
+                "losses": 0,
+                "fights": 1,
+                "winrate": 100.0
+            },
             "matchups": {
                 "Greataxe": {
                     "wins": 1,
@@ -16923,6 +17417,12 @@
         "Witchwork Staff": {
             "name": "Witchwork Staff",
             "image": "https://render.albiononline.com/v1/item/T8_MAIN_ARCANESTAFF_UNDEAD.png?quality=1&size=128",
+            "overall": {
+                "wins": 0,
+                "losses": 1,
+                "fights": 1,
+                "winrate": 0.0
+            },
             "matchups": {
                 "Druidic Staff": {
                     "wins": 0,
@@ -16939,6 +17439,12 @@
         "Infernal Scythe": {
             "name": "Infernal Scythe",
             "image": "https://render.albiononline.com/v1/item/T8_2H_SCYTHE_HELL.png?quality=1&size=128",
+            "overall": {
+                "wins": 0,
+                "losses": 2,
+                "fights": 2,
+                "winrate": 0.0
+            },
             "matchups": {
                 "Bow of Badon": {
                     "wins": 0,
@@ -16965,6 +17471,12 @@
         "Arcane Staff": {
             "name": "Arcane Staff",
             "image": "https://render.albiononline.com/v1/item/T8_MAIN_ARCANESTAFF.png?quality=1&size=128",
+            "overall": {
+                "wins": 0,
+                "losses": 4,
+                "fights": 4,
+                "winrate": 0.0
+            },
             "matchups": {
                 "Holy Staff": {
                     "wins": 0,
@@ -17001,6 +17513,12 @@
         "Trinity Spear": {
             "name": "Trinity Spear",
             "image": "https://render.albiononline.com/v1/item/T8_2H_TRIDENT_UNDEAD.png?quality=1&size=128",
+            "overall": {
+                "wins": 4,
+                "losses": 1,
+                "fights": 5,
+                "winrate": 80.0
+            },
             "matchups": {
                 "Cursed Staff": {
                     "wins": 0,
@@ -17245,6 +17763,12 @@
         "Light Crossbow": {
             "name": "Light Crossbow",
             "image": "https://render.albiononline.com/v1/item/T8_MAIN_1HCROSSBOW.png?quality=1&size=128",
+            "overall": {
+                "wins": 3,
+                "losses": 0,
+                "fights": 3,
+                "winrate": 100.0
+            },
             "matchups": {
                 "Bloodmoon Staff": {
                     "wins": 1,
@@ -17407,6 +17931,12 @@
         "Heron Spear": {
             "name": "Heron Spear",
             "image": "https://render.albiononline.com/v1/item/T8_MAIN_SPEAR_KEEPER.png?quality=1&size=128",
+            "overall": {
+                "wins": 1,
+                "losses": 2,
+                "fights": 3,
+                "winrate": 33.33
+            },
             "matchups": {
                 "Great Nature Staff": {
                     "wins": 0,
@@ -17481,6 +18011,12 @@
         "Great Frost Staff": {
             "name": "Great Frost Staff",
             "image": "https://render.albiononline.com/v1/item/T8_2H_FROSTSTAFF.png?quality=1&size=128",
+            "overall": {
+                "wins": 2,
+                "losses": 0,
+                "fights": 2,
+                "winrate": 100.0
+            },
             "matchups": {
                 "Cursed Staff": {
                     "wins": 1,
@@ -17577,6 +18113,12 @@
         "Dreadstorm Monarch": {
             "name": "Dreadstorm Monarch",
             "image": "https://render.albiononline.com/v1/item/T8_MAIN_MACE_CRYSTAL.png?quality=1&size=128",
+            "overall": {
+                "wins": 0,
+                "losses": 1,
+                "fights": 1,
+                "winrate": 0.0
+            },
             "matchups": {
                 "Hellspawn Staff": {
                     "wins": 0,
@@ -17593,6 +18135,12 @@
         "Realmbreaker": {
             "name": "Realmbreaker",
             "image": "https://render.albiononline.com/v1/item/T8_2H_AXE_AVALON.png?quality=1&size=128",
+            "overall": {
+                "wins": 0,
+                "losses": 1,
+                "fights": 1,
+                "winrate": 0.0
+            },
             "matchups": {
                 "Cursed Staff": {
                     "wins": 0,
@@ -17609,6 +18157,12 @@
         "Arclight Blasters": {
             "name": "Arclight Blasters",
             "image": "https://render.albiononline.com/v1/item/T8_2H_DUALCROSSBOW_CRYSTAL.png?quality=1&size=128",
+            "overall": {
+                "wins": 0,
+                "losses": 1,
+                "fights": 1,
+                "winrate": 0.0
+            },
             "matchups": {
                 "Boltcasters": {
                     "wins": 0,
@@ -17625,6 +18179,12 @@
         "Wild Staff": {
             "name": "Wild Staff",
             "image": "https://render.albiononline.com/v1/item/T8_2H_WILDSTAFF.png?quality=1&size=128",
+            "overall": {
+                "wins": 1,
+                "losses": 0,
+                "fights": 1,
+                "winrate": 100.0
+            },
             "matchups": {
                 "Dagger Pair": {
                     "wins": 1,
@@ -17679,6 +18239,12 @@
         "Mistpiercer": {
             "name": "Mistpiercer",
             "image": "https://render.albiononline.com/v1/item/T8_2H_BOW_AVALON.png?quality=1&size=128",
+            "overall": {
+                "wins": 0,
+                "losses": 1,
+                "fights": 1,
+                "winrate": 0.0
+            },
             "matchups": {
                 "Dual Swords": {
                     "wins": 0,
@@ -17695,6 +18261,12 @@
         "Crossbow": {
             "name": "Crossbow",
             "image": "https://render.albiononline.com/v1/item/T8_2H_CROSSBOW.png?quality=1&size=128",
+            "overall": {
+                "wins": 1,
+                "losses": 0,
+                "fights": 1,
+                "winrate": 100.0
+            },
             "matchups": {
                 "Cursed Staff": {
                     "wins": 1,
@@ -17743,6 +18315,12 @@
         "Great Cursed Staff": {
             "name": "Great Cursed Staff",
             "image": "https://render.albiononline.com/v1/item/T8_2H_CURSEDSTAFF.png?quality=1&size=128",
+            "overall": {
+                "wins": 1,
+                "losses": 0,
+                "fights": 1,
+                "winrate": 100.0
+            },
             "matchups": {
                 "Dagger": {
                     "wins": 1,
