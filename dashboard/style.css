@@ -178,7 +178,7 @@ th:first-child {
     position: sticky;
     left: 0;
     z-index: 1;
-    min-width: 150px;
+    min-width: 175px;
     text-align: left;
     background: var(--panel);
 }
@@ -186,12 +186,43 @@ th:first-child {
 .weapon-label {
     display: flex;
     align-items: center;
-    gap: 7px;
+    gap: 9px;
     font-size: 12px;
     font-weight: bold;
 }
 
-.weapon-label img,
+.weapon-label img {
+    width: 38px;
+    height: 38px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.weapon-info {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    min-width: 0;
+}
+
+.weapon-name {
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.weapon-overall-winrate {
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.weapon-overall-winrate.good {
+    color: var(--green);
+}
+
+.weapon-overall-winrate.bad {
+    color: var(--red);
+}
+
 .weapon-column img {
     width: 38px;
     height: 38px;

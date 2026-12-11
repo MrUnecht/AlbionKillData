@@ -137,6 +137,12 @@ def ensure_weapon(matrix, weapon_name, weapon_id):
         weapons[weapon_name] = {
             "name": weapon_name,
             "image": get_weapon_image_url(weapon_id),
+             "overall": {
+                "wins": 0,
+                "losses": 0,
+                "fights": 0,
+                "winrate": 0
+            },
             "matchups": {}
         }
 
@@ -301,6 +307,8 @@ def process_kill(matrix, kill):
 
     killer_matchup["wins"] += 1
     killer_matchup["fights"] += 1
+    killer_weapon["overall"]["wins"] += 1
+    killer_weapon["overall"]["fights"] += 1
 
     add_ip_statistics(
         killer_matchup,
@@ -324,6 +332,8 @@ def process_kill(matrix, kill):
 
     victim_matchup["losses"] += 1
     victim_matchup["fights"] += 1
+    victim_weapon["overall"]["losses"] += 1
+    victim_weapon["overall"]["fights"] += 1
 
     add_ip_statistics(
         victim_matchup,
@@ -343,6 +353,23 @@ def process_kill(matrix, kill):
 def finalize_matrix(matrix):
 
     for weapon in matrix["weapons"].values():
+
+        # --------------------------------------------------
+        # OVERALL WINRATE
+        # --------------------------------------------------
+
+        overall = weapon["overall"]
+
+        if overall["fights"] > 0:
+
+            overall["winrate"] = round(
+                overall["wins"] / overall["fights"] * 100,
+                2
+            )
+
+        # --------------------------------------------------
+        # INDIVIDUAL MATCHUPS
+        # --------------------------------------------------
 
         for matchup in weapon["matchups"].values():
 
@@ -369,7 +396,6 @@ def finalize_matrix(matrix):
                     2
                 )
 
-            # Remove temporary calculation fields.
             del matchup["killerIPTotal"]
             del matchup["victimIPTotal"]
             del matchup["ipSamples"]
@@ -377,7 +403,6 @@ def finalize_matrix(matrix):
     matrix["totalWeapons"] = len(matrix["weapons"])
 
     return matrix
-
 
 # --------------------------------------------------
 # FILTER

@@ -137,7 +137,13 @@ function renderStats(data) {
 
 function renderMatrix(data) {
     const weapons = Object.values(data.weapons || {})
-        .sort((a, b) => String(a.name).localeCompare(String(b.name)));
+        .sort((a, b) => {
+            const winrateA = Number(a.overall?.winrate ?? -1);
+            const winrateB = Number(b.overall?.winrate ?? -1);
+
+            // Highest overall winrate first.
+            return winrateB - winrateA;
+        });
 
     const table = document.getElementById("matrixTable");
 
@@ -175,7 +181,16 @@ function renderMatrix(data) {
                         alt=""
                         loading="lazy"
                     >
-                    <span>${escapeHtml(weapon.name)}</span>
+                    <div class="weapon-info">
+                        <span class="weapon-name">
+                            ${escapeHtml(weapon.name)}
+                        </span>
+                        <span class="weapon-overall-winrate ${
+                            Number(weapon.overall?.winrate || 0) >= 50 ? "good" : "bad"
+                        }">
+                            Winrate: ${Number(weapon.overall?.winrate || 0).toFixed(1)}%
+                        </span>
+                    </div>
                 </div>
             </td>
         `;
