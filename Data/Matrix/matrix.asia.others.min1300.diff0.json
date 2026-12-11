@@ -3,7 +3,7 @@
     "fightSize": "others",
     "minIP": 1300,
     "maxIPDiff": 0,
-    "totalKills": 467,
+    "totalKills": 469,
     "totalWeapons": 119,
     "weapons": {
         "Dawnsong": {
@@ -8545,30 +8545,35 @@
                     }
                 },
                 "Permafrost Prism": {
-                    "wins": 2,
+                    "wins": 3,
                     "losses": 0,
-                    "fights": 2,
+                    "fights": 3,
                     "winrate": 100.0,
-                    "killerAvgIP": 1596.37,
-                    "victimAvgIP": 1486.09,
+                    "killerAvgIP": 1555.23,
+                    "victimAvgIP": 1465.44,
                     "gearUses": {
                         "Head": {
-                            "Soldier Helmet": 1,
+                            "Soldier Helmet": 2,
                             "Cleric Cowl": 1
                         },
                         "Armor": {
                             "Mistwalker Jacket": 1,
-                            "Hellion Jacket": 1
+                            "Hellion Jacket": 2
                         },
                         "Shoes": {
                             "Graveguard Boots": 1,
-                            "Boots of Valor": 1
+                            "Boots of Valor": 1,
+                            "Stalker Shoes": 1
                         },
                         "Cape": {
-                            "Smuggler Cape": 2
+                            "Smuggler Cape": 2,
+                            "Lymhurst Cape": 1
                         },
                         "Potion": {
-                            "Minor Gigantify Potion": 2
+                            "Minor Gigantify Potion": 3
+                        },
+                        "Food": {
+                            "Goat Stew": 1
                         }
                     },
                     "gearImages": {
@@ -8582,13 +8587,18 @@
                         },
                         "Shoes": {
                             "Graveguard Boots": "https://render.albiononline.com/v1/item/T8_SHOES_PLATE_UNDEAD.png?quality=1&size=128",
-                            "Boots of Valor": "https://render.albiononline.com/v1/item/T8_SHOES_PLATE_AVALON.png?quality=1&size=128"
+                            "Boots of Valor": "https://render.albiononline.com/v1/item/T8_SHOES_PLATE_AVALON.png?quality=1&size=128",
+                            "Stalker Shoes": "https://render.albiononline.com/v1/item/T8_SHOES_LEATHER_MORGANA.png?quality=1&size=128"
                         },
                         "Cape": {
-                            "Smuggler Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_SMUGGLER.png?quality=1&size=128"
+                            "Smuggler Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_SMUGGLER.png?quality=1&size=128",
+                            "Lymhurst Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_FW_LYMHURST.png?quality=1&size=128"
                         },
                         "Potion": {
                             "Minor Gigantify Potion": "https://render.albiononline.com/v1/item/T7_POTION_REVIVE.png?quality=1&size=128"
+                        },
+                        "Food": {
+                            "Goat Stew": "https://render.albiononline.com/v1/item/T8_MEAL_STEW.png?quality=1&size=128"
                         }
                     }
                 },
@@ -20317,27 +20327,29 @@
                     }
                 },
                 "Mace": {
-                    "wins": 1,
+                    "wins": 2,
                     "losses": 0,
-                    "fights": 1,
+                    "fights": 2,
                     "winrate": 100.0,
-                    "killerAvgIP": 1817.98,
-                    "victimAvgIP": 1467.03,
+                    "killerAvgIP": 1683.86,
+                    "victimAvgIP": 1408.26,
                     "gearUses": {
                         "Head": {
-                            "Mistwalker Hood": 1
+                            "Mistwalker Hood": 1,
+                            "Assassin Hood": 1
                         },
                         "Armor": {
-                            "Druid Robe": 1
+                            "Druid Robe": 1,
+                            "Dragonslayer Jacket": 1
                         },
                         "Shoes": {
-                            "Mistwalker Shoes": 1
+                            "Mistwalker Shoes": 2
                         },
                         "Cape": {
-                            "Morgana Cape": 1
+                            "Morgana Cape": 2
                         },
                         "Potion": {
-                            "Minor Gigantify Potion": 1
+                            "Minor Gigantify Potion": 2
                         },
                         "Food": {
                             "Goat Stew": 1
@@ -20345,10 +20357,12 @@
                     },
                     "gearImages": {
                         "Head": {
-                            "Mistwalker Hood": "https://render.albiononline.com/v1/item/T8_HEAD_LEATHER_FEY.png?quality=1&size=128"
+                            "Mistwalker Hood": "https://render.albiononline.com/v1/item/T8_HEAD_LEATHER_FEY.png?quality=1&size=128",
+                            "Assassin Hood": "https://render.albiononline.com/v1/item/T8_HEAD_LEATHER_SET3.png?quality=1&size=128"
                         },
                         "Armor": {
-                            "Druid Robe": "https://render.albiononline.com/v1/item/T8_ARMOR_CLOTH_KEEPER.png?quality=1&size=128"
+                            "Druid Robe": "https://render.albiononline.com/v1/item/T8_ARMOR_CLOTH_KEEPER.png?quality=1&size=128",
+                            "Dragonslayer Jacket": "https://render.albiononline.com/v1/item/T8_ARMOR_LEATHER_DRAGON.png?quality=1&size=128"
                         },
                         "Shoes": {
                             "Mistwalker Shoes": "https://render.albiononline.com/v1/item/T8_SHOES_LEATHER_FEY.png?quality=1&size=128"
@@ -20936,11 +20950,11 @@
             "matchups": {
                 "Realmbreaker": {
                     "wins": 0,
-                    "losses": 2,
-                    "fights": 2,
+                    "losses": 3,
+                    "fights": 3,
                     "winrate": 0.0,
-                    "killerAvgIP": 1486.09,
-                    "victimAvgIP": 1596.37,
+                    "killerAvgIP": 1465.44,
+                    "victimAvgIP": 1555.23,
                     "gearUses": {},
                     "gearImages": {}
                 },
@@ -21776,11 +21790,11 @@
                 },
                 "Energy Shaper": {
                     "wins": 0,
-                    "losses": 1,
-                    "fights": 1,
+                    "losses": 2,
+                    "fights": 2,
                     "winrate": 0.0,
-                    "killerAvgIP": 1467.03,
-                    "victimAvgIP": 1817.98,
+                    "killerAvgIP": 1408.26,
+                    "victimAvgIP": 1683.86,
                     "gearUses": {},
                     "gearImages": {}
                 },
