@@ -36,24 +36,27 @@ jobs:
           python -m pip install --upgrade pip
           pip install requests
 
+      # Generate all data locally in the GitHub Actions runner
       - name: Collect kills and generate matrices
         run: |
           python -c "from scripts.kill_collector import collect_all_servers; from scripts.matrix_builder import build_all_matrices; collect_all_servers(); build_all_matrices()"
 
-      - name: Commit and push updated JSON files
+      # Only commit persistent kill data
+      - name: Commit and push kill data
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          git add Data/KillData/kills.json Data/Matrix/
+          git add Data/KillData/kills.json
 
           if ! git diff --cached --quiet; then
             git commit -m "Update Albion kill data"
             git push
           else
-            echo "No data changes to commit."
+            echo "No kill data changes."
           fi
 
+      # Copy generated matrices and dashboard into deployment folder
       - name: Prepare GitHub Pages site
         run: |
           mkdir -p site/Data/Matrix
@@ -63,6 +66,9 @@ jobs:
           cp dashboard/dashboard.js site/dashboard.js
 
           cp Data/Matrix/*.json site/Data/Matrix/
+
+          echo "Generated matrix files:"
+          ls -lh site/Data/Matrix/
 
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
@@ -80,3 +86,4 @@ jobs:
         run: |
           echo "Trigger: $GITHUB_EVENT_NAME"
           echo "UTC time: $(date -u '+%Y-%m-%d %H:%M:%S')"
+          echo "Matrix files: $(find site/Data/Matrix -name '*.json' | wc -l)"
