@@ -3,8 +3,8 @@
     "fightSize": "1vs1",
     "minIP": 1200,
     "maxIPDiff": 100,
-    "totalKills": 162,
-    "totalWeapons": 78,
+    "totalKills": 163,
+    "totalWeapons": 79,
     "weapons": {
         "Infinity Blade": {
             "name": "Infinity Blade",
@@ -631,6 +631,48 @@
                     "victimAvgIP": 1381.5,
                     "gearUses": {},
                     "gearImages": {}
+                },
+                "Chillhowl": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1348.41,
+                    "victimAvgIP": 1326.11,
+                    "gearUses": {
+                        "Head": {
+                            "Mage Cowl": 1
+                        },
+                        "Armor": {
+                            "Mercenary Jacket": 1
+                        },
+                        "Shoes": {
+                            "Cleric Sandals": 1
+                        },
+                        "Cape": {
+                            "Lymhurst Cape": 1
+                        },
+                        "Potion": {
+                            "Minor Gigantify Potion": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Mage Cowl": "https://render.albiononline.com/v1/item/T8_HEAD_CLOTH_SET3.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Mercenary Jacket": "https://render.albiononline.com/v1/item/T8_ARMOR_LEATHER_SET1.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Cleric Sandals": "https://render.albiononline.com/v1/item/T8_SHOES_CLOTH_SET2.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Lymhurst Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_FW_LYMHURST.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Minor Gigantify Potion": "https://render.albiononline.com/v1/item/T7_POTION_REVIVE.png?quality=1&size=128"
+                        }
+                    }
                 }
             }
         },
@@ -9101,6 +9143,22 @@
                     "winrate": 0.0,
                     "killerAvgIP": 1347.72,
                     "victimAvgIP": 1274.72,
+                    "gearUses": {},
+                    "gearImages": {}
+                }
+            }
+        },
+        "Chillhowl": {
+            "name": "Chillhowl",
+            "image": "https://render.albiononline.com/v1/item/T8_MAIN_FROSTSTAFF_AVALON.png?quality=1&size=128",
+            "matchups": {
+                "Bear Paws": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1326.11,
+                    "victimAvgIP": 1348.41,
                     "gearUses": {},
                     "gearImages": {}
                 }
