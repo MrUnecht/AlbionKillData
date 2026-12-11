@@ -3,8 +3,8 @@
     "fightSize": "1vs1",
     "minIP": 1600,
     "maxIPDiff": 300,
-    "totalKills": 2,
-    "totalWeapons": 3,
+    "totalKills": 3,
+    "totalWeapons": 4,
     "weapons": {
         "Phantom Twinblade": {
             "name": "Phantom Twinblade",
@@ -115,6 +115,66 @@
                     "victimAvgIP": 1684.05,
                     "gearUses": {},
                     "gearImages": {}
+                }
+            }
+        },
+        "Flamewalker Staff": {
+            "name": "Flamewalker Staff",
+            "image": "https://render.albiononline.com/v1/item/T8_MAIN_FIRESTAFF_CRYSTAL.png?quality=1&size=128",
+            "matchups": {
+                "Flamewalker Staff": {
+                    "wins": 0,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1672.64,
+                    "victimAvgIP": 1636.16,
+                    "gearUses": {
+                        "Head": {
+                            "Hood of Tenacity": 1
+                        },
+                        "Armor": {
+                            "Robe of Purity": 1
+                        },
+                        "Shoes": {
+                            "Shoes of Tenacity": 1
+                        },
+                        "OffHand": {
+                            "Facebreaker": 1
+                        },
+                        "Cape": {
+                            "Smuggler Cape": 1
+                        },
+                        "Potion": {
+                            "Minor Healing Potion": 1
+                        },
+                        "Food": {
+                            "Roasted Whitefog Snapper": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Hood of Tenacity": "https://render.albiononline.com/v1/item/T8_HEAD_LEATHER_AVALON.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Robe of Purity": "https://render.albiononline.com/v1/item/T8_ARMOR_CLOTH_AVALON.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Shoes of Tenacity": "https://render.albiononline.com/v1/item/T8_SHOES_LEATHER_AVALON.png?quality=1&size=128"
+                        },
+                        "OffHand": {
+                            "Facebreaker": "https://render.albiononline.com/v1/item/T8_OFF_SPIKEDSHIELD_MORGANA.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Smuggler Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_SMUGGLER.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Minor Healing Potion": "https://render.albiononline.com/v1/item/T6_POTION_HEAL.png?quality=1&size=128"
+                        },
+                        "Food": {
+                            "Roasted Whitefog Snapper": "https://render.albiononline.com/v1/item/T7_MEAL_ROAST_FISH.png?quality=1&size=128"
+                        }
+                    }
                 }
             }
         }
