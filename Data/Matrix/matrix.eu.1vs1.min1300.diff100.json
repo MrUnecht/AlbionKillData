@@ -3,7 +3,7 @@
     "fightSize": "1vs1",
     "minIP": 1300,
     "maxIPDiff": 100,
-    "totalKills": 74,
+    "totalKills": 76,
     "totalWeapons": 53,
     "weapons": {
         "Arclight Blasters": {
@@ -111,27 +111,29 @@
                     "gearImages": {}
                 },
                 "Dagger": {
-                    "wins": 1,
+                    "wins": 2,
                     "losses": 0,
-                    "fights": 1,
+                    "fights": 2,
                     "winrate": 100.0,
-                    "killerAvgIP": 1645.35,
-                    "victimAvgIP": 1625.44,
+                    "killerAvgIP": 1495.31,
+                    "victimAvgIP": 1472.37,
                     "gearUses": {
                         "Head": {
-                            "Cowl of Purity": 1
+                            "Cowl of Purity": 1,
+                            "Hood of Tenacity": 1
                         },
                         "Armor": {
-                            "Jacket of Tenacity": 1
+                            "Jacket of Tenacity": 1,
+                            "Druid Robe": 1
                         },
                         "Shoes": {
-                            "Shoes of Tenacity": 1
+                            "Shoes of Tenacity": 2
                         },
                         "Cape": {
-                            "Smuggler Cape": 1
+                            "Smuggler Cape": 2
                         },
                         "Potion": {
-                            "Minor Healing Potion": 1
+                            "Minor Healing Potion": 2
                         },
                         "Food": {
                             "Roasted Whitefog Snapper": 1
@@ -139,10 +141,12 @@
                     },
                     "gearImages": {
                         "Head": {
-                            "Cowl of Purity": "https://render.albiononline.com/v1/item/T8_HEAD_CLOTH_AVALON.png?quality=1&size=128"
+                            "Cowl of Purity": "https://render.albiononline.com/v1/item/T8_HEAD_CLOTH_AVALON.png?quality=1&size=128",
+                            "Hood of Tenacity": "https://render.albiononline.com/v1/item/T8_HEAD_LEATHER_AVALON.png?quality=1&size=128"
                         },
                         "Armor": {
-                            "Jacket of Tenacity": "https://render.albiononline.com/v1/item/T8_ARMOR_LEATHER_AVALON.png?quality=1&size=128"
+                            "Jacket of Tenacity": "https://render.albiononline.com/v1/item/T8_ARMOR_LEATHER_AVALON.png?quality=1&size=128",
+                            "Druid Robe": "https://render.albiononline.com/v1/item/T8_ARMOR_CLOTH_KEEPER.png?quality=1&size=128"
                         },
                         "Shoes": {
                             "Shoes of Tenacity": "https://render.albiononline.com/v1/item/T8_SHOES_LEATHER_AVALON.png?quality=1&size=128"
@@ -429,6 +433,54 @@
                     "victimAvgIP": 1481.82,
                     "gearUses": {},
                     "gearImages": {}
+                },
+                "Battleaxe": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1350.32,
+                    "victimAvgIP": 1354.07,
+                    "gearUses": {
+                        "Head": {
+                            "Stalker Hood": 1
+                        },
+                        "Armor": {
+                            "Mage Robe": 1
+                        },
+                        "Shoes": {
+                            "Assassin Shoes": 1
+                        },
+                        "Cape": {
+                            "Caerleon Cape": 1
+                        },
+                        "Potion": {
+                            "Minor Gigantify Potion": 1
+                        },
+                        "Food": {
+                            "Goat Stew": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Stalker Hood": "https://render.albiononline.com/v1/item/T8_HEAD_LEATHER_MORGANA.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Mage Robe": "https://render.albiononline.com/v1/item/T8_ARMOR_CLOTH_SET3.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Assassin Shoes": "https://render.albiononline.com/v1/item/T8_SHOES_LEATHER_SET3.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Caerleon Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_FW_CAERLEON.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Minor Gigantify Potion": "https://render.albiononline.com/v1/item/T7_POTION_REVIVE.png?quality=1&size=128"
+                        },
+                        "Food": {
+                            "Goat Stew": "https://render.albiononline.com/v1/item/T8_MEAL_STEW.png?quality=1&size=128"
+                        }
+                    }
                 }
             }
         },
@@ -1604,11 +1656,11 @@
                 },
                 "Arclight Blasters": {
                     "wins": 0,
-                    "losses": 1,
-                    "fights": 1,
+                    "losses": 2,
+                    "fights": 2,
                     "winrate": 0.0,
-                    "killerAvgIP": 1625.44,
-                    "victimAvgIP": 1645.35,
+                    "killerAvgIP": 1472.37,
+                    "victimAvgIP": 1495.31,
                     "gearUses": {},
                     "gearImages": {}
                 },
@@ -2031,6 +2083,16 @@
                     "winrate": 0.0,
                     "killerAvgIP": 1401.25,
                     "victimAvgIP": 1350.01,
+                    "gearUses": {},
+                    "gearImages": {}
+                },
+                "Deathgivers": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1354.07,
+                    "victimAvgIP": 1350.32,
                     "gearUses": {},
                     "gearImages": {}
                 }

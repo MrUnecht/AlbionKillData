@@ -3,8 +3,8 @@
     "fightSize": "2vs2",
     "minIP": 1200,
     "maxIPDiff": 100,
-    "totalKills": 28,
-    "totalWeapons": 36,
+    "totalKills": 30,
+    "totalWeapons": 37,
     "weapons": {
         "Whispering Bow": {
             "name": "Whispering Bow",
@@ -1187,6 +1187,16 @@
                             "Greenriver Eel Stew": "https://render.albiononline.com/v1/item/T8_MEAL_STEW_FISH.png?quality=1&size=128"
                         }
                     }
+                },
+                "Boltcasters": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1240.05,
+                    "victimAvgIP": 1289.32,
+                    "gearUses": {},
+                    "gearImages": {}
                 }
             }
         },
@@ -1293,6 +1303,16 @@
                             "Goat Stew": "https://render.albiononline.com/v1/item/T8_MEAL_STEW.png?quality=1&size=128"
                         }
                     }
+                },
+                "Boltcasters": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1263.9,
+                    "victimAvgIP": 1289.32,
+                    "gearUses": {},
+                    "gearImages": {}
                 }
             }
         },
@@ -1719,6 +1739,108 @@
                         },
                         "Potion": {
                             "Minor Healing Potion": "https://render.albiononline.com/v1/item/T6_POTION_HEAL.png?quality=1&size=128"
+                        }
+                    }
+                }
+            }
+        },
+        "Boltcasters": {
+            "name": "Boltcasters",
+            "image": "https://render.albiononline.com/v1/item/T8_2H_DUALCROSSBOW_HELL.png?quality=1&size=128",
+            "matchups": {
+                "Hellspawn Staff": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1289.32,
+                    "victimAvgIP": 1240.05,
+                    "gearUses": {
+                        "Head": {
+                            "Guardian Helmet": 1
+                        },
+                        "Armor": {
+                            "Robe of Purity": 1
+                        },
+                        "Shoes": {
+                            "Sandals of Purity": 1
+                        },
+                        "Cape": {
+                            "Avalonian Cape": 1
+                        },
+                        "Potion": {
+                            "Minor Gigantify Potion": 1
+                        },
+                        "Food": {
+                            "Goat Stew": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Guardian Helmet": "https://render.albiononline.com/v1/item/T8_HEAD_PLATE_SET3.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Robe of Purity": "https://render.albiononline.com/v1/item/T8_ARMOR_CLOTH_AVALON.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Sandals of Purity": "https://render.albiononline.com/v1/item/T8_SHOES_CLOTH_AVALON.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Avalonian Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_AVALON.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Minor Gigantify Potion": "https://render.albiononline.com/v1/item/T7_POTION_REVIVE.png?quality=1&size=128"
+                        },
+                        "Food": {
+                            "Goat Stew": "https://render.albiononline.com/v1/item/T8_MEAL_STEW.png?quality=1&size=128"
+                        }
+                    }
+                },
+                "Greataxe": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1289.32,
+                    "victimAvgIP": 1263.9,
+                    "gearUses": {
+                        "Head": {
+                            "Guardian Helmet": 1
+                        },
+                        "Armor": {
+                            "Robe of Purity": 1
+                        },
+                        "Shoes": {
+                            "Sandals of Purity": 1
+                        },
+                        "Cape": {
+                            "Avalonian Cape": 1
+                        },
+                        "Potion": {
+                            "Minor Gigantify Potion": 1
+                        },
+                        "Food": {
+                            "Goat Stew": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Guardian Helmet": "https://render.albiononline.com/v1/item/T8_HEAD_PLATE_SET3.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Robe of Purity": "https://render.albiononline.com/v1/item/T8_ARMOR_CLOTH_AVALON.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Sandals of Purity": "https://render.albiononline.com/v1/item/T8_SHOES_CLOTH_AVALON.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Avalonian Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_AVALON.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Minor Gigantify Potion": "https://render.albiononline.com/v1/item/T7_POTION_REVIVE.png?quality=1&size=128"
+                        },
+                        "Food": {
+                            "Goat Stew": "https://render.albiononline.com/v1/item/T8_MEAL_STEW.png?quality=1&size=128"
                         }
                     }
                 }
