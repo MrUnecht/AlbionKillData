@@ -3,8 +3,8 @@
     "fightSize": "1vs1",
     "minIP": 1200,
     "maxIPDiff": 300,
-    "totalKills": 174,
-    "totalWeapons": 66,
+    "totalKills": 177,
+    "totalWeapons": 68,
     "weapons": {
         "Prowling Staff": {
             "name": "Prowling Staff",
@@ -2185,6 +2185,16 @@
                     "winrate": 0.0,
                     "killerAvgIP": 1230.4,
                     "victimAvgIP": 1517.59,
+                    "gearUses": {},
+                    "gearImages": {}
+                },
+                "Polehammer": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1228.53,
+                    "victimAvgIP": 1218.16,
                     "gearUses": {},
                     "gearImages": {}
                 }
@@ -6937,6 +6947,16 @@
                             "Minor Healing Potion": "https://render.albiononline.com/v1/item/T6_POTION_HEAL.png?quality=1&size=128"
                         }
                     }
+                },
+                "Phantom Twinblade": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1256.02,
+                    "victimAvgIP": 1422.66,
+                    "gearUses": {},
+                    "gearImages": {}
                 }
             }
         },
@@ -7531,6 +7551,48 @@
                         },
                         "Food": {
                             "Greenmoor Clam Soup": "https://render.albiononline.com/v1/item/T5_MEAL_SOUP_FISH.png?quality=1&size=128"
+                        }
+                    }
+                },
+                "Battleaxe": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1422.66,
+                    "victimAvgIP": 1256.02,
+                    "gearUses": {
+                        "Head": {
+                            "Mage Cowl": 1
+                        },
+                        "Armor": {
+                            "Assassin Jacket": 1
+                        },
+                        "Shoes": {
+                            "Dragonslayer Shoes": 1
+                        },
+                        "Cape": {
+                            "Smuggler Cape": 1
+                        },
+                        "Potion": {
+                            "Minor Tornado in a Bottle": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Mage Cowl": "https://render.albiononline.com/v1/item/T8_HEAD_CLOTH_SET3.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Assassin Jacket": "https://render.albiononline.com/v1/item/T8_ARMOR_LEATHER_SET3.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Dragonslayer Shoes": "https://render.albiononline.com/v1/item/T8_SHOES_LEATHER_DRAGON.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Smuggler Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_SMUGGLER.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Minor Tornado in a Bottle": "https://render.albiononline.com/v1/item/T6_POTION_TORNADO.png?quality=1&size=128"
                         }
                     }
                 }
@@ -8817,6 +8879,48 @@
                     "victimAvgIP": 1510.64,
                     "gearUses": {},
                     "gearImages": {}
+                },
+                "Demonic Staff": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1338.57,
+                    "victimAvgIP": 1302.98,
+                    "gearUses": {
+                        "Head": {
+                            "Mercenary Hood": 1
+                        },
+                        "Armor": {
+                            "Guardian Armor": 1
+                        },
+                        "Shoes": {
+                            "Scholar Sandals": 1
+                        },
+                        "Cape": {
+                            "Smuggler Cape": 1
+                        },
+                        "Potion": {
+                            "Minor Healing Potion": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Mercenary Hood": "https://render.albiononline.com/v1/item/T8_HEAD_LEATHER_SET1.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Guardian Armor": "https://render.albiononline.com/v1/item/T8_ARMOR_PLATE_SET3.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Scholar Sandals": "https://render.albiononline.com/v1/item/T8_SHOES_CLOTH_SET1.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Smuggler Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_SMUGGLER.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Minor Healing Potion": "https://render.albiononline.com/v1/item/T6_POTION_HEAL.png?quality=1&size=128"
+                        }
+                    }
                 }
             }
         },
@@ -9667,6 +9771,70 @@
                         },
                         "Potion": {
                             "Minor Gigantify Potion": "https://render.albiononline.com/v1/item/T7_POTION_REVIVE.png?quality=1&size=128"
+                        }
+                    }
+                }
+            }
+        },
+        "Demonic Staff": {
+            "name": "Demonic Staff",
+            "image": "https://render.albiononline.com/v1/item/T8_2H_DEMONICSTAFF.png?quality=1&size=128",
+            "matchups": {
+                "Quarterstaff": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1302.98,
+                    "victimAvgIP": 1338.57,
+                    "gearUses": {},
+                    "gearImages": {}
+                }
+            }
+        },
+        "Polehammer": {
+            "name": "Polehammer",
+            "image": "https://render.albiononline.com/v1/item/T8_2H_POLEHAMMER.png?quality=1&size=128",
+            "matchups": {
+                "Druidic Staff": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1218.16,
+                    "victimAvgIP": 1228.53,
+                    "gearUses": {
+                        "Head": {
+                            "Cultist Cowl": 1
+                        },
+                        "Armor": {
+                            "Soldier Armor": 1
+                        },
+                        "Shoes": {
+                            "Assassin Shoes": 1
+                        },
+                        "Cape": {
+                            "Smuggler Cape": 1
+                        },
+                        "Potion": {
+                            "Minor Hellfire Potion": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Cultist Cowl": "https://render.albiononline.com/v1/item/T8_HEAD_CLOTH_MORGANA.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Soldier Armor": "https://render.albiononline.com/v1/item/T8_ARMOR_PLATE_SET1.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Assassin Shoes": "https://render.albiononline.com/v1/item/T8_SHOES_LEATHER_SET3.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Smuggler Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_SMUGGLER.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Minor Hellfire Potion": "https://render.albiononline.com/v1/item/T8_POTION_LAVA.png?quality=1&size=128"
                         }
                     }
                 }

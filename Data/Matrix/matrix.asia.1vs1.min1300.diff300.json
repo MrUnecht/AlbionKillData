@@ -3,8 +3,8 @@
     "fightSize": "1vs1",
     "minIP": 1300,
     "maxIPDiff": 300,
-    "totalKills": 112,
-    "totalWeapons": 56,
+    "totalKills": 113,
+    "totalWeapons": 57,
     "weapons": {
         "Bloodletter": {
             "name": "Bloodletter",
@@ -6357,6 +6357,64 @@
                     "winrate": 0.0,
                     "killerAvgIP": 1477.7,
                     "victimAvgIP": 1510.64,
+                    "gearUses": {},
+                    "gearImages": {}
+                },
+                "Demonic Staff": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1338.57,
+                    "victimAvgIP": 1302.98,
+                    "gearUses": {
+                        "Head": {
+                            "Mercenary Hood": 1
+                        },
+                        "Armor": {
+                            "Guardian Armor": 1
+                        },
+                        "Shoes": {
+                            "Scholar Sandals": 1
+                        },
+                        "Cape": {
+                            "Smuggler Cape": 1
+                        },
+                        "Potion": {
+                            "Minor Healing Potion": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Mercenary Hood": "https://render.albiononline.com/v1/item/T8_HEAD_LEATHER_SET1.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Guardian Armor": "https://render.albiononline.com/v1/item/T8_ARMOR_PLATE_SET3.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Scholar Sandals": "https://render.albiononline.com/v1/item/T8_SHOES_CLOTH_SET1.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Smuggler Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_SMUGGLER.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Minor Healing Potion": "https://render.albiononline.com/v1/item/T6_POTION_HEAL.png?quality=1&size=128"
+                        }
+                    }
+                }
+            }
+        },
+        "Demonic Staff": {
+            "name": "Demonic Staff",
+            "image": "https://render.albiononline.com/v1/item/T8_2H_DEMONICSTAFF.png?quality=1&size=128",
+            "matchups": {
+                "Quarterstaff": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1302.98,
+                    "victimAvgIP": 1338.57,
                     "gearUses": {},
                     "gearImages": {}
                 }
