@@ -3,8 +3,8 @@
     "fightSize": "1vs1",
     "minIP": 1500,
     "maxIPDiff": 400,
-    "totalKills": 19,
-    "totalWeapons": 25,
+    "totalKills": 20,
+    "totalWeapons": 27,
     "weapons": {
         "Lifecurse Staff": {
             "name": "Lifecurse Staff",
@@ -1199,6 +1199,76 @@
                             "Minor Healing Potion": "https://render.albiononline.com/v1/item/T6_POTION_HEAL.png?quality=1&size=128"
                         }
                     }
+                }
+            }
+        },
+        "Cursed Staff": {
+            "name": "Cursed Staff",
+            "image": "https://render.albiononline.com/v1/item/T8_MAIN_CURSEDSTAFF.png?quality=1&size=128",
+            "matchups": {
+                "Arcane Staff": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1512.51,
+                    "victimAvgIP": 1506.78,
+                    "gearUses": {
+                        "Head": {
+                            "Hunter Hood": 1
+                        },
+                        "Armor": {
+                            "Scholar Robe": 1
+                        },
+                        "Shoes": {
+                            "Soldier Boots": 1
+                        },
+                        "OffHand": {
+                            "Shield": 1
+                        },
+                        "Cape": {
+                            "Smuggler Cape": 1
+                        },
+                        "Food": {
+                            "Goat Sandwich": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Hunter Hood": "https://render.albiononline.com/v1/item/T8_HEAD_LEATHER_SET2.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Scholar Robe": "https://render.albiononline.com/v1/item/T8_ARMOR_CLOTH_SET1.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Soldier Boots": "https://render.albiononline.com/v1/item/T8_SHOES_PLATE_SET1.png?quality=1&size=128"
+                        },
+                        "OffHand": {
+                            "Shield": "https://render.albiononline.com/v1/item/T8_OFF_SHIELD.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Smuggler Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_SMUGGLER.png?quality=1&size=128"
+                        },
+                        "Food": {
+                            "Goat Sandwich": "https://render.albiononline.com/v1/item/T8_MEAL_SANDWICH.png?quality=1&size=128"
+                        }
+                    }
+                }
+            }
+        },
+        "Arcane Staff": {
+            "name": "Arcane Staff",
+            "image": "https://render.albiononline.com/v1/item/T8_MAIN_ARCANESTAFF.png?quality=1&size=128",
+            "matchups": {
+                "Cursed Staff": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1506.78,
+                    "victimAvgIP": 1512.51,
+                    "gearUses": {},
+                    "gearImages": {}
                 }
             }
         }

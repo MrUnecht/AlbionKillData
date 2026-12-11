@@ -3,8 +3,8 @@
     "fightSize": "others",
     "minIP": 1600,
     "maxIPDiff": 0,
-    "totalKills": 5,
-    "totalWeapons": 10,
+    "totalKills": 6,
+    "totalWeapons": 12,
     "weapons": {
         "Quarterstaff": {
             "name": "Quarterstaff",
@@ -345,6 +345,76 @@
                     "winrate": 0.0,
                     "killerAvgIP": 1600.06,
                     "victimAvgIP": 1797.52,
+                    "gearUses": {},
+                    "gearImages": {}
+                }
+            }
+        },
+        "Spiked Gauntlets": {
+            "name": "Spiked Gauntlets",
+            "image": "https://render.albiononline.com/v1/item/T8_2H_KNUCKLES_SET3.png?quality=1&size=128",
+            "matchups": {
+                "Demonfang": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1703.84,
+                    "victimAvgIP": 1634.95,
+                    "gearUses": {
+                        "Head": {
+                            "Royal Hood": 1
+                        },
+                        "Armor": {
+                            "Dragonslayer Jacket": 1
+                        },
+                        "Shoes": {
+                            "Royal Shoes": 1
+                        },
+                        "Cape": {
+                            "Smuggler Cape": 1
+                        },
+                        "Potion": {
+                            "Minor Gigantify Potion": 1
+                        },
+                        "Food": {
+                            "Goat Stew": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Royal Hood": "https://render.albiononline.com/v1/item/T8_HEAD_LEATHER_ROYAL.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Dragonslayer Jacket": "https://render.albiononline.com/v1/item/T8_ARMOR_LEATHER_DRAGON.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Royal Shoes": "https://render.albiononline.com/v1/item/T8_SHOES_LEATHER_ROYAL.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Smuggler Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_SMUGGLER.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Minor Gigantify Potion": "https://render.albiononline.com/v1/item/T7_POTION_REVIVE.png?quality=1&size=128"
+                        },
+                        "Food": {
+                            "Goat Stew": "https://render.albiononline.com/v1/item/T8_MEAL_STEW.png?quality=1&size=128"
+                        }
+                    }
+                }
+            }
+        },
+        "Demonfang": {
+            "name": "Demonfang",
+            "image": "https://render.albiononline.com/v1/item/T8_MAIN_DAGGER_HELL.png?quality=1&size=128",
+            "matchups": {
+                "Spiked Gauntlets": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1634.95,
+                    "victimAvgIP": 1703.84,
                     "gearUses": {},
                     "gearImages": {}
                 }
