@@ -3,8 +3,8 @@
     "fightSize": "2vs2",
     "minIP": 1500,
     "maxIPDiff": 400,
-    "totalKills": 2,
-    "totalWeapons": 4,
+    "totalKills": 3,
+    "totalWeapons": 6,
     "weapons": {
         "Spear": {
             "name": "Spear",
@@ -141,6 +141,76 @@
                     "winrate": 0.0,
                     "killerAvgIP": 1528.66,
                     "victimAvgIP": 1510.33,
+                    "gearUses": {},
+                    "gearImages": {}
+                }
+            }
+        },
+        "Deathgivers": {
+            "name": "Deathgivers",
+            "image": "https://render.albiononline.com/v1/item/T8_2H_DUALSICKLE_UNDEAD.png?quality=1&size=128",
+            "matchups": {
+                "Crossbow": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1569.37,
+                    "victimAvgIP": 1612.6,
+                    "gearUses": {
+                        "Head": {
+                            "Fiend Cowl": 1
+                        },
+                        "Armor": {
+                            "Mercenary Jacket": 1
+                        },
+                        "Shoes": {
+                            "Shoes of Tenacity": 1
+                        },
+                        "Cape": {
+                            "Undead Cape": 1
+                        },
+                        "Potion": {
+                            "Invisibility Potion": 1
+                        },
+                        "Food": {
+                            "Goat Stew": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Fiend Cowl": "https://render.albiononline.com/v1/item/T8_HEAD_CLOTH_HELL.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Mercenary Jacket": "https://render.albiononline.com/v1/item/T8_ARMOR_LEATHER_SET1.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Shoes of Tenacity": "https://render.albiononline.com/v1/item/T8_SHOES_LEATHER_AVALON.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Undead Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_UNDEAD.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Invisibility Potion": "https://render.albiononline.com/v1/item/T8_POTION_CLEANSE.png?quality=1&size=128"
+                        },
+                        "Food": {
+                            "Goat Stew": "https://render.albiononline.com/v1/item/T8_MEAL_STEW.png?quality=1&size=128"
+                        }
+                    }
+                }
+            }
+        },
+        "Crossbow": {
+            "name": "Crossbow",
+            "image": "https://render.albiononline.com/v1/item/T8_2H_CROSSBOW.png?quality=1&size=128",
+            "matchups": {
+                "Deathgivers": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1612.6,
+                    "victimAvgIP": 1569.37,
                     "gearUses": {},
                     "gearImages": {}
                 }

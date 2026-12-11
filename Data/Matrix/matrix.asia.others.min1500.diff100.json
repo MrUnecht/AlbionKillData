@@ -3,8 +3,8 @@
     "fightSize": "others",
     "minIP": 1500,
     "maxIPDiff": 100,
-    "totalKills": 89,
-    "totalWeapons": 61,
+    "totalKills": 91,
+    "totalWeapons": 62,
     "weapons": {
         "Infernal Scythe": {
             "name": "Infernal Scythe",
@@ -1173,6 +1173,16 @@
                     "victimAvgIP": 1525.53,
                     "gearUses": {},
                     "gearImages": {}
+                },
+                "Evensong": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1573.58,
+                    "victimAvgIP": 1515.29,
+                    "gearUses": {},
+                    "gearImages": {}
                 }
             }
         },
@@ -1343,6 +1353,16 @@
                     "victimAvgIP": 1629.23,
                     "gearUses": {},
                     "gearImages": {}
+                },
+                "Dagger Pair": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1527.99,
+                    "victimAvgIP": 1611.03,
+                    "gearUses": {},
+                    "gearImages": {}
                 }
             }
         },
@@ -1369,6 +1389,48 @@
                     "victimAvgIP": 1505.89,
                     "gearUses": {},
                     "gearImages": {}
+                },
+                "Forge Hammers": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1515.29,
+                    "victimAvgIP": 1573.58,
+                    "gearUses": {
+                        "Head": {
+                            "Druid Cowl": 1
+                        },
+                        "Armor": {
+                            "Feyscale Robe": 1
+                        },
+                        "Shoes": {
+                            "Royal Shoes": 1
+                        },
+                        "Cape": {
+                            "Smuggler Cape": 1
+                        },
+                        "Potion": {
+                            "Minor Resistance Potion": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Druid Cowl": "https://render.albiononline.com/v1/item/T8_HEAD_CLOTH_KEEPER.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Feyscale Robe": "https://render.albiononline.com/v1/item/T8_ARMOR_CLOTH_FEY.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Royal Shoes": "https://render.albiononline.com/v1/item/T8_SHOES_LEATHER_ROYAL.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Smuggler Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_SMUGGLER.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Minor Resistance Potion": "https://render.albiononline.com/v1/item/T7_POTION_STONESKIN.png?quality=1&size=128"
+                        }
+                    }
                 }
             }
         },
@@ -4827,6 +4889,60 @@
                     "victimAvgIP": 1554.82,
                     "gearUses": {},
                     "gearImages": {}
+                }
+            }
+        },
+        "Dagger Pair": {
+            "name": "Dagger Pair",
+            "image": "https://render.albiononline.com/v1/item/T8_2H_DAGGERPAIR.png?quality=1&size=128",
+            "matchups": {
+                "Bear Paws": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1611.03,
+                    "victimAvgIP": 1527.99,
+                    "gearUses": {
+                        "Head": {
+                            "Mercenary Hood": 1
+                        },
+                        "Armor": {
+                            "Hellion Jacket": 1
+                        },
+                        "Shoes": {
+                            "Sandals of Purity": 1
+                        },
+                        "Cape": {
+                            "Undead Cape": 1
+                        },
+                        "Potion": {
+                            "Minor Poison Potion": 1
+                        },
+                        "Food": {
+                            "Goat Stew": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Mercenary Hood": "https://render.albiononline.com/v1/item/T8_HEAD_LEATHER_SET1.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Hellion Jacket": "https://render.albiononline.com/v1/item/T8_ARMOR_LEATHER_HELL.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Sandals of Purity": "https://render.albiononline.com/v1/item/T8_SHOES_CLOTH_AVALON.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Undead Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_UNDEAD.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Minor Poison Potion": "https://render.albiononline.com/v1/item/T8_POTION_COOLDOWN.png?quality=1&size=128"
+                        },
+                        "Food": {
+                            "Goat Stew": "https://render.albiononline.com/v1/item/T8_MEAL_STEW.png?quality=1&size=128"
+                        }
+                    }
                 }
             }
         }
