@@ -3,8 +3,8 @@
     "fightSize": "others",
     "minIP": 1400,
     "maxIPDiff": 200,
-    "totalKills": 12,
-    "totalWeapons": 19,
+    "totalKills": 13,
+    "totalWeapons": 21,
     "weapons": {
         "Dawnsong": {
             "name": "Dawnsong",
@@ -787,6 +787,76 @@
                     "winrate": 0.0,
                     "killerAvgIP": 1423.89,
                     "victimAvgIP": 1488.69,
+                    "gearUses": {},
+                    "gearImages": {}
+                }
+            }
+        },
+        "Whispering Bow": {
+            "name": "Whispering Bow",
+            "image": "https://render.albiononline.com/v1/item/T8_2H_LONGBOW_UNDEAD.png?quality=1&size=128",
+            "matchups": {
+                "Grailseeker": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1447.53,
+                    "victimAvgIP": 1460.7,
+                    "gearUses": {
+                        "Head": {
+                            "Cowl of Purity": 1
+                        },
+                        "Armor": {
+                            "Robe of Purity": 1
+                        },
+                        "Shoes": {
+                            "Royal Sandals": 1
+                        },
+                        "Cape": {
+                            "Morgana Cape": 1
+                        },
+                        "Potion": {
+                            "Minor Poison Potion": 1
+                        },
+                        "Food": {
+                            "Goat Stew": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Cowl of Purity": "https://render.albiononline.com/v1/item/T8_HEAD_CLOTH_AVALON.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Robe of Purity": "https://render.albiononline.com/v1/item/T8_ARMOR_CLOTH_AVALON.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Royal Sandals": "https://render.albiononline.com/v1/item/T8_SHOES_CLOTH_ROYAL.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Morgana Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_MORGANA.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Minor Poison Potion": "https://render.albiononline.com/v1/item/T8_POTION_COOLDOWN.png?quality=1&size=128"
+                        },
+                        "Food": {
+                            "Goat Stew": "https://render.albiononline.com/v1/item/T8_MEAL_STEW.png?quality=1&size=128"
+                        }
+                    }
+                }
+            }
+        },
+        "Grailseeker": {
+            "name": "Grailseeker",
+            "image": "https://render.albiononline.com/v1/item/T8_2H_QUARTERSTAFF_AVALON.png?quality=1&size=128",
+            "matchups": {
+                "Whispering Bow": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1460.7,
+                    "victimAvgIP": 1447.53,
                     "gearUses": {},
                     "gearImages": {}
                 }
