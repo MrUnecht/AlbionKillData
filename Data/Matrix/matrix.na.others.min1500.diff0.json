@@ -3,8 +3,8 @@
     "fightSize": "others",
     "minIP": 1500,
     "maxIPDiff": 0,
-    "totalKills": 80,
-    "totalWeapons": 62,
+    "totalKills": 83,
+    "totalWeapons": 63,
     "weapons": {
         "Deathgivers": {
             "name": "Deathgivers",
@@ -1227,6 +1227,16 @@
                             "Goat Stew": "https://render.albiononline.com/v1/item/T8_MEAL_STEW.png?quality=1&size=128"
                         }
                     }
+                },
+                "Daybreaker": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1561.16,
+                    "victimAvgIP": 1541.78,
+                    "gearUses": {},
+                    "gearImages": {}
                 }
             }
         },
@@ -3271,6 +3281,16 @@
                     "victimAvgIP": 1522.56,
                     "gearUses": {},
                     "gearImages": {}
+                },
+                "Energy Shaper": {
+                    "wins": 0,
+                    "losses": 2,
+                    "fights": 2,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1540.15,
+                    "victimAvgIP": 1697.92,
+                    "gearUses": {},
+                    "gearImages": {}
                 }
             }
         },
@@ -4541,6 +4561,54 @@
                     "victimAvgIP": 1624.82,
                     "gearUses": {},
                     "gearImages": {}
+                },
+                "Dawnsong": {
+                    "wins": 2,
+                    "losses": 0,
+                    "fights": 2,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1697.92,
+                    "victimAvgIP": 1540.15,
+                    "gearUses": {
+                        "Head": {
+                            "Mistwalker Hood": 2
+                        },
+                        "Armor": {
+                            "Druid Robe": 2
+                        },
+                        "Shoes": {
+                            "Royal Sandals": 2
+                        },
+                        "Cape": {
+                            "Morgana Cape": 2
+                        },
+                        "Potion": {
+                            "Minor Gigantify Potion": 2
+                        },
+                        "Food": {
+                            "Goat Stew": 2
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Mistwalker Hood": "https://render.albiononline.com/v1/item/T8_HEAD_LEATHER_FEY.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Druid Robe": "https://render.albiononline.com/v1/item/T8_ARMOR_CLOTH_KEEPER.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Royal Sandals": "https://render.albiononline.com/v1/item/T8_SHOES_CLOTH_ROYAL.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Morgana Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_MORGANA.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Minor Gigantify Potion": "https://render.albiononline.com/v1/item/T7_POTION_REVIVE.png?quality=1&size=128"
+                        },
+                        "Food": {
+                            "Goat Stew": "https://render.albiononline.com/v1/item/T8_MEAL_STEW.png?quality=1&size=128"
+                        }
+                    }
                 }
             }
         },
@@ -4705,6 +4773,66 @@
                         },
                         "Food": {
                             "Avalonian Chicken Omelette": "https://render.albiononline.com/v1/item/T7_MEAL_OMELETTE_AVALON.png?quality=1&size=128"
+                        }
+                    }
+                }
+            }
+        },
+        "Daybreaker": {
+            "name": "Daybreaker",
+            "image": "https://render.albiononline.com/v1/item/T8_MAIN_SPEAR_LANCE_AVALON.png?quality=1&size=128",
+            "matchups": {
+                "Bear Paws": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1541.78,
+                    "victimAvgIP": 1561.16,
+                    "gearUses": {
+                        "Head": {
+                            "Helmet of Valor": 1
+                        },
+                        "Armor": {
+                            "Hellion Jacket": 1
+                        },
+                        "Shoes": {
+                            "Sandals of Purity": 1
+                        },
+                        "OffHand": {
+                            "Facebreaker": 1
+                        },
+                        "Cape": {
+                            "Lymhurst Cape": 1
+                        },
+                        "Potion": {
+                            "Minor Resistance Potion": 1
+                        },
+                        "Food": {
+                            "Goat Stew": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Helmet of Valor": "https://render.albiononline.com/v1/item/T8_HEAD_PLATE_AVALON.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Hellion Jacket": "https://render.albiononline.com/v1/item/T8_ARMOR_LEATHER_HELL.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Sandals of Purity": "https://render.albiononline.com/v1/item/T8_SHOES_CLOTH_AVALON.png?quality=1&size=128"
+                        },
+                        "OffHand": {
+                            "Facebreaker": "https://render.albiononline.com/v1/item/T8_OFF_SPIKEDSHIELD_MORGANA.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Lymhurst Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_FW_LYMHURST.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Minor Resistance Potion": "https://render.albiononline.com/v1/item/T7_POTION_STONESKIN.png?quality=1&size=128"
+                        },
+                        "Food": {
+                            "Goat Stew": "https://render.albiononline.com/v1/item/T8_MEAL_STEW.png?quality=1&size=128"
                         }
                     }
                 }
