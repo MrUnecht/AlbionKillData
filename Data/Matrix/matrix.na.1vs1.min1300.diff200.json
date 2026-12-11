@@ -3,8 +3,8 @@
     "fightSize": "1vs1",
     "minIP": 1300,
     "maxIPDiff": 200,
-    "totalKills": 144,
-    "totalWeapons": 75,
+    "totalKills": 146,
+    "totalWeapons": 76,
     "weapons": {
         "Hellfire Hands": {
             "name": "Hellfire Hands",
@@ -215,6 +215,16 @@
                     "winrate": 0.0,
                     "killerAvgIP": 1483.25,
                     "victimAvgIP": 1377.33,
+                    "gearUses": {},
+                    "gearImages": {}
+                },
+                "Pike": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1398.18,
+                    "victimAvgIP": 1322.41,
                     "gearUses": {},
                     "gearImages": {}
                 }
@@ -935,29 +945,32 @@
                 "Dual Swords": {
                     "wins": 0,
                     "losses": 0,
-                    "fights": 2,
+                    "fights": 3,
                     "winrate": 0.0,
-                    "killerAvgIP": 1407.88,
-                    "victimAvgIP": 1407.83,
+                    "killerAvgIP": 1388.17,
+                    "victimAvgIP": 1419.35,
                     "gearUses": {
                         "Head": {
                             "Guardian Helmet": 1,
-                            "Stalker Hood": 1
+                            "Stalker Hood": 1,
+                            "Cultist Cowl": 1
                         },
                         "Armor": {
                             "Mercenary Jacket": 1,
-                            "Cleric Robe": 1
+                            "Cleric Robe": 1,
+                            "Mage Robe": 1
                         },
                         "Shoes": {
-                            "Assassin Shoes": 2
+                            "Assassin Shoes": 3
                         },
                         "Cape": {
                             "Undead Cape": 1,
-                            "Keeper Cape": 1
+                            "Keeper Cape": 1,
+                            "Martlock Cape": 1
                         },
                         "Potion": {
                             "Minor Healing Potion": 1,
-                            "Minor Gigantify Potion": 1
+                            "Minor Gigantify Potion": 2
                         },
                         "Food": {
                             "Goat Stew": 1
@@ -966,18 +979,21 @@
                     "gearImages": {
                         "Head": {
                             "Guardian Helmet": "https://render.albiononline.com/v1/item/T8_HEAD_PLATE_SET3.png?quality=1&size=128",
-                            "Stalker Hood": "https://render.albiononline.com/v1/item/T8_HEAD_LEATHER_MORGANA.png?quality=1&size=128"
+                            "Stalker Hood": "https://render.albiononline.com/v1/item/T8_HEAD_LEATHER_MORGANA.png?quality=1&size=128",
+                            "Cultist Cowl": "https://render.albiononline.com/v1/item/T8_HEAD_CLOTH_MORGANA.png?quality=1&size=128"
                         },
                         "Armor": {
                             "Mercenary Jacket": "https://render.albiononline.com/v1/item/T8_ARMOR_LEATHER_SET1.png?quality=1&size=128",
-                            "Cleric Robe": "https://render.albiononline.com/v1/item/T8_ARMOR_CLOTH_SET2.png?quality=1&size=128"
+                            "Cleric Robe": "https://render.albiononline.com/v1/item/T8_ARMOR_CLOTH_SET2.png?quality=1&size=128",
+                            "Mage Robe": "https://render.albiononline.com/v1/item/T8_ARMOR_CLOTH_SET3.png?quality=1&size=128"
                         },
                         "Shoes": {
                             "Assassin Shoes": "https://render.albiononline.com/v1/item/T8_SHOES_LEATHER_SET3.png?quality=1&size=128"
                         },
                         "Cape": {
                             "Undead Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_UNDEAD.png?quality=1&size=128",
-                            "Keeper Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_KEEPER.png?quality=1&size=128"
+                            "Keeper Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_KEEPER.png?quality=1&size=128",
+                            "Martlock Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_FW_MARTLOCK.png?quality=1&size=128"
                         },
                         "Potion": {
                             "Minor Healing Potion": "https://render.albiononline.com/v1/item/T6_POTION_HEAL.png?quality=1&size=128",
@@ -8085,6 +8101,54 @@
                     "victimAvgIP": 1460.11,
                     "gearUses": {},
                     "gearImages": {}
+                }
+            }
+        },
+        "Pike": {
+            "name": "Pike",
+            "image": "https://render.albiononline.com/v1/item/T8_2H_SPEAR.png?quality=1&size=128",
+            "matchups": {
+                "Greataxe": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1322.41,
+                    "victimAvgIP": 1398.18,
+                    "gearUses": {
+                        "Head": {
+                            "Hunter Hood": 1
+                        },
+                        "Armor": {
+                            "Cleric Robe": 1
+                        },
+                        "Shoes": {
+                            "Assassin Shoes": 1
+                        },
+                        "Cape": {
+                            "Martlock Cape": 1
+                        },
+                        "Potion": {
+                            "Minor Poison Potion": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Hunter Hood": "https://render.albiononline.com/v1/item/T8_HEAD_LEATHER_SET2.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Cleric Robe": "https://render.albiononline.com/v1/item/T8_ARMOR_CLOTH_SET2.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Assassin Shoes": "https://render.albiononline.com/v1/item/T8_SHOES_LEATHER_SET3.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Martlock Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_FW_MARTLOCK.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Minor Poison Potion": "https://render.albiononline.com/v1/item/T6_POTION_COOLDOWN.png?quality=1&size=128"
+                        }
+                    }
                 }
             }
         }
