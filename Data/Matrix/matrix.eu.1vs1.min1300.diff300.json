@@ -3,7 +3,7 @@
     "fightSize": "1vs1",
     "minIP": 1300,
     "maxIPDiff": 300,
-    "totalKills": 324,
+    "totalKills": 326,
     "totalWeapons": 82,
     "weapons": {
         "Arclight Blasters": {
@@ -798,11 +798,11 @@
                 },
                 "Shadowcaller": {
                     "wins": 1,
-                    "losses": 1,
-                    "fights": 2,
-                    "winrate": 50.0,
-                    "killerAvgIP": 1583.18,
-                    "victimAvgIP": 1494.12,
+                    "losses": 2,
+                    "fights": 3,
+                    "winrate": 33.33,
+                    "killerAvgIP": 1507.12,
+                    "victimAvgIP": 1501.67,
                     "gearUses": {
                         "Head": {
                             "Helmet of Valor": 1
@@ -9441,6 +9441,54 @@
                     "victimAvgIP": 1611.27,
                     "gearUses": {},
                     "gearImages": {}
+                },
+                "Dawnsong": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1396.27,
+                    "victimAvgIP": 1374.44,
+                    "gearUses": {
+                        "Head": {
+                            "Cultist Cowl": 1
+                        },
+                        "Armor": {
+                            "Mage Robe": 1
+                        },
+                        "Shoes": {
+                            "Soldier Boots": 1
+                        },
+                        "Cape": {
+                            "Martlock Cape": 1
+                        },
+                        "Potion": {
+                            "Minor Healing Potion": 1
+                        },
+                        "Food": {
+                            "Goat Stew": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Cultist Cowl": "https://render.albiononline.com/v1/item/T8_HEAD_CLOTH_MORGANA.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Mage Robe": "https://render.albiononline.com/v1/item/T8_ARMOR_CLOTH_SET3.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Soldier Boots": "https://render.albiononline.com/v1/item/T8_SHOES_PLATE_SET1.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Martlock Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_FW_MARTLOCK.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Minor Healing Potion": "https://render.albiononline.com/v1/item/T6_POTION_HEAL.png?quality=1&size=128"
+                        },
+                        "Food": {
+                            "Goat Stew": "https://render.albiononline.com/v1/item/T8_MEAL_STEW.png?quality=1&size=128"
+                        }
+                    }
                 }
             }
         },
@@ -12921,27 +12969,33 @@
                     }
                 },
                 "Deathgivers": {
-                    "wins": 1,
+                    "wins": 2,
                     "losses": 1,
-                    "fights": 2,
-                    "winrate": 50.0,
-                    "killerAvgIP": 1494.12,
-                    "victimAvgIP": 1583.18,
+                    "fights": 3,
+                    "winrate": 66.67,
+                    "killerAvgIP": 1501.67,
+                    "victimAvgIP": 1507.12,
                     "gearUses": {
                         "Head": {
-                            "Cultist Cowl": 1
+                            "Cultist Cowl": 2
                         },
                         "Armor": {
-                            "Jacket of Tenacity": 1
+                            "Jacket of Tenacity": 2
                         },
                         "Shoes": {
-                            "Demon Boots": 1
+                            "Demon Boots": 2
                         },
                         "OffHand": {
-                            "Muisak": 1
+                            "Muisak": 2
                         },
                         "Cape": {
-                            "Martlock Cape": 1
+                            "Martlock Cape": 2
+                        },
+                        "Potion": {
+                            "Minor Healing Potion": 1
+                        },
+                        "Food": {
+                            "Common Rudd": 1
                         }
                     },
                     "gearImages": {
@@ -12959,6 +13013,12 @@
                         },
                         "Cape": {
                             "Martlock Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_FW_MARTLOCK.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Minor Healing Potion": "https://render.albiononline.com/v1/item/T6_POTION_HEAL.png?quality=1&size=128"
+                        },
+                        "Food": {
+                            "Common Rudd": "https://render.albiononline.com/v1/item/T8_FISH_FRESHWATER_ALL_COMMON.png?quality=1&size=128"
                         }
                     }
                 },
@@ -16115,6 +16175,16 @@
                             "Goat Stew": "https://render.albiononline.com/v1/item/T8_MEAL_STEW.png?quality=1&size=128"
                         }
                     }
+                },
+                "Battle Bracers": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1374.44,
+                    "victimAvgIP": 1396.27,
+                    "gearUses": {},
+                    "gearImages": {}
                 }
             }
         },

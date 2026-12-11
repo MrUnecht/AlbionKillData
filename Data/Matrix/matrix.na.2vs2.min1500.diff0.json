@@ -3,8 +3,8 @@
     "fightSize": "2vs2",
     "minIP": 1500,
     "maxIPDiff": 0,
-    "totalKills": 9,
-    "totalWeapons": 16,
+    "totalKills": 10,
+    "totalWeapons": 17,
     "weapons": {
         "Spear": {
             "name": "Spear",
@@ -195,6 +195,54 @@
                         },
                         "Potion": {
                             "Invisibility Potion": "https://render.albiononline.com/v1/item/T8_POTION_CLEANSE.png?quality=1&size=128"
+                        }
+                    }
+                },
+                "Battleaxe": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1532.53,
+                    "victimAvgIP": 1562.61,
+                    "gearUses": {
+                        "Head": {
+                            "Assassin Hood": 1
+                        },
+                        "Armor": {
+                            "Assassin Jacket": 1
+                        },
+                        "Shoes": {
+                            "Royal Sandals": 1
+                        },
+                        "Cape": {
+                            "Undead Cape": 1
+                        },
+                        "Potion": {
+                            "Invisibility Potion": 1
+                        },
+                        "Food": {
+                            "Greenriver Eel Stew": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Assassin Hood": "https://render.albiononline.com/v1/item/T8_HEAD_LEATHER_SET3.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Assassin Jacket": "https://render.albiononline.com/v1/item/T8_ARMOR_LEATHER_SET3.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Royal Sandals": "https://render.albiononline.com/v1/item/T8_SHOES_CLOTH_ROYAL.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Undead Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_UNDEAD.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Invisibility Potion": "https://render.albiononline.com/v1/item/T8_POTION_CLEANSE.png?quality=1&size=128"
+                        },
+                        "Food": {
+                            "Greenriver Eel Stew": "https://render.albiononline.com/v1/item/T6_MEAL_STEW_FISH.png?quality=1&size=128"
                         }
                     }
                 }
@@ -631,6 +679,22 @@
                     "winrate": 0.0,
                     "killerAvgIP": 1523.35,
                     "victimAvgIP": 1618.62,
+                    "gearUses": {},
+                    "gearImages": {}
+                }
+            }
+        },
+        "Battleaxe": {
+            "name": "Battleaxe",
+            "image": "https://render.albiononline.com/v1/item/T8_MAIN_AXE.png?quality=1&size=128",
+            "matchups": {
+                "Bow of Badon": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1562.61,
+                    "victimAvgIP": 1532.53,
                     "gearUses": {},
                     "gearImages": {}
                 }
