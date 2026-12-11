@@ -3,8 +3,8 @@
     "fightSize": "1vs1",
     "minIP": 1500,
     "maxIPDiff": 300,
-    "totalKills": 3,
-    "totalWeapons": 6,
+    "totalKills": 4,
+    "totalWeapons": 8,
     "weapons": {
         "Bloodletter": {
             "name": "Bloodletter",
@@ -217,6 +217,82 @@
                     "winrate": 0.0,
                     "killerAvgIP": 1515.12,
                     "victimAvgIP": 1515.87,
+                    "gearUses": {},
+                    "gearImages": {}
+                }
+            }
+        },
+        "Frost Staff": {
+            "name": "Frost Staff",
+            "image": "https://render.albiononline.com/v1/item/T8_MAIN_FROSTSTAFF.png?quality=1&size=128",
+            "matchups": {
+                "Fire Staff": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1577.75,
+                    "victimAvgIP": 1519.53,
+                    "gearUses": {
+                        "Head": {
+                            "Cowl of Purity": 1
+                        },
+                        "Armor": {
+                            "Assassin Jacket": 1
+                        },
+                        "Shoes": {
+                            "Boots of Valor": 1
+                        },
+                        "OffHand": {
+                            "Leering Cane": 1
+                        },
+                        "Cape": {
+                            "Smuggler Cape": 1
+                        },
+                        "Potion": {
+                            "Minor Healing Potion": 1
+                        },
+                        "Food": {
+                            "Carrot Soup": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Cowl of Purity": "https://render.albiononline.com/v1/item/T8_HEAD_CLOTH_AVALON.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Assassin Jacket": "https://render.albiononline.com/v1/item/T8_ARMOR_LEATHER_SET3.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Boots of Valor": "https://render.albiononline.com/v1/item/T8_SHOES_PLATE_AVALON.png?quality=1&size=128"
+                        },
+                        "OffHand": {
+                            "Leering Cane": "https://render.albiononline.com/v1/item/T8_OFF_JESTERCANE_HELL.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Smuggler Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_SMUGGLER.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Minor Healing Potion": "https://render.albiononline.com/v1/item/T6_POTION_HEAL.png?quality=1&size=128"
+                        },
+                        "Food": {
+                            "Carrot Soup": "https://render.albiononline.com/v1/item/T5_MEAL_SOUP.png?quality=1&size=128"
+                        }
+                    }
+                }
+            }
+        },
+        "Fire Staff": {
+            "name": "Fire Staff",
+            "image": "https://render.albiononline.com/v1/item/T8_MAIN_FIRESTAFF.png?quality=1&size=128",
+            "matchups": {
+                "Frost Staff": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1519.53,
+                    "victimAvgIP": 1577.75,
                     "gearUses": {},
                     "gearImages": {}
                 }

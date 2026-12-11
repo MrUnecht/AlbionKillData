@@ -3,8 +3,8 @@
     "fightSize": "others",
     "minIP": 1300,
     "maxIPDiff": 100,
-    "totalKills": 2,
-    "totalWeapons": 4,
+    "totalKills": 3,
+    "totalWeapons": 6,
     "weapons": {
         "Mistpiercer": {
             "name": "Mistpiercer",
@@ -141,6 +141,76 @@
                     "winrate": 0.0,
                     "killerAvgIP": 1451.53,
                     "victimAvgIP": 1360.03,
+                    "gearUses": {},
+                    "gearImages": {}
+                }
+            }
+        },
+        "Redemption Staff": {
+            "name": "Redemption Staff",
+            "image": "https://render.albiononline.com/v1/item/T8_2H_HOLYSTAFF_UNDEAD.png?quality=1&size=128",
+            "matchups": {
+                "Holy Staff": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1342.13,
+                    "victimAvgIP": 1353.79,
+                    "gearUses": {
+                        "Head": {
+                            "Scholar Cowl": 1
+                        },
+                        "Armor": {
+                            "Mistwalker Jacket": 1
+                        },
+                        "Shoes": {
+                            "Mercenary Shoes": 1
+                        },
+                        "Cape": {
+                            "Lymhurst Cape": 1
+                        },
+                        "Potion": {
+                            "Minor Resistance Potion": 1
+                        },
+                        "Food": {
+                            "Carefree Leyfin Omelette": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Scholar Cowl": "https://render.albiononline.com/v1/item/T8_HEAD_CLOTH_SET1.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Mistwalker Jacket": "https://render.albiononline.com/v1/item/T8_ARMOR_LEATHER_FEY.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Mercenary Shoes": "https://render.albiononline.com/v1/item/T8_SHOES_LEATHER_SET1.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Lymhurst Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_FW_LYMHURST.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Minor Resistance Potion": "https://render.albiononline.com/v1/item/T7_POTION_STONESKIN.png?quality=1&size=128"
+                        },
+                        "Food": {
+                            "Carefree Leyfin Omelette": "https://render.albiononline.com/v1/item/T7_MEAL_OMELETTE_DRAGONAREA.png?quality=1&size=128"
+                        }
+                    }
+                }
+            }
+        },
+        "Holy Staff": {
+            "name": "Holy Staff",
+            "image": "https://render.albiononline.com/v1/item/T8_MAIN_HOLYSTAFF.png?quality=1&size=128",
+            "matchups": {
+                "Redemption Staff": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1353.79,
+                    "victimAvgIP": 1342.13,
                     "gearUses": {},
                     "gearImages": {}
                 }
