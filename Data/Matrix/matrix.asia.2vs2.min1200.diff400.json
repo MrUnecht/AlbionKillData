@@ -3,7 +3,7 @@
     "fightSize": "2vs2",
     "minIP": 1200,
     "maxIPDiff": 400,
-    "totalKills": 221,
+    "totalKills": 222,
     "totalWeapons": 86,
     "weapons": {
         "Bear Paws": {
@@ -1281,6 +1281,16 @@
                     "winrate": 0.0,
                     "killerAvgIP": 1217.69,
                     "victimAvgIP": 1216.28,
+                    "gearUses": {},
+                    "gearImages": {}
+                },
+                "Prowling Staff": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1273.31,
+                    "victimAvgIP": 1580.37,
                     "gearUses": {},
                     "gearImages": {}
                 }
@@ -11419,6 +11429,48 @@
                     "victimAvgIP": 1209.86,
                     "gearUses": {},
                     "gearImages": {}
+                },
+                "Great Frost Staff": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1580.37,
+                    "victimAvgIP": 1273.31,
+                    "gearUses": {
+                        "Head": {
+                            "Royal Helmet": 1
+                        },
+                        "Armor": {
+                            "Knight Armor": 1
+                        },
+                        "Shoes": {
+                            "Sandals of Purity": 1
+                        },
+                        "Cape": {
+                            "Smuggler Cape": 1
+                        },
+                        "Potion": {
+                            "Minor Healing Potion": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Royal Helmet": "https://render.albiononline.com/v1/item/T8_HEAD_PLATE_ROYAL.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Knight Armor": "https://render.albiononline.com/v1/item/T8_ARMOR_PLATE_SET2.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Sandals of Purity": "https://render.albiononline.com/v1/item/T8_SHOES_CLOTH_AVALON.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Smuggler Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_SMUGGLER.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Minor Healing Potion": "https://render.albiononline.com/v1/item/T6_POTION_HEAL.png?quality=1&size=128"
+                        }
+                    }
                 }
             }
         },
