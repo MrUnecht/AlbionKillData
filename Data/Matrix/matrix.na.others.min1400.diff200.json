@@ -3,8 +3,8 @@
     "fightSize": "others",
     "minIP": 1400,
     "maxIPDiff": 200,
-    "totalKills": 104,
-    "totalWeapons": 74,
+    "totalKills": 105,
+    "totalWeapons": 75,
     "weapons": {
         "Great Holy Staff": {
             "name": "Great Holy Staff",
@@ -975,6 +975,16 @@
                             "Goat Stew": "https://render.albiononline.com/v1/item/T8_MEAL_STEW.png?quality=1&size=128"
                         }
                     }
+                },
+                "Infernal Staff": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1495.36,
+                    "victimAvgIP": 1524.27,
+                    "gearUses": {},
+                    "gearImages": {}
                 }
             }
         },
@@ -6089,6 +6099,48 @@
                     "victimAvgIP": 1466.45,
                     "gearUses": {},
                     "gearImages": {}
+                }
+            }
+        },
+        "Infernal Staff": {
+            "name": "Infernal Staff",
+            "image": "https://render.albiononline.com/v1/item/T8_2H_INFERNOSTAFF.png?quality=1&size=128",
+            "matchups": {
+                "Bear Paws": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1524.27,
+                    "victimAvgIP": 1495.36,
+                    "gearUses": {
+                        "Head": {
+                            "Cowl of Purity": 1
+                        },
+                        "Armor": {
+                            "Robe of Purity": 1
+                        },
+                        "Shoes": {
+                            "Royal Sandals": 1
+                        },
+                        "Cape": {
+                            "Morgana Cape": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Cowl of Purity": "https://render.albiononline.com/v1/item/T8_HEAD_CLOTH_AVALON.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Robe of Purity": "https://render.albiononline.com/v1/item/T8_ARMOR_CLOTH_AVALON.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Royal Sandals": "https://render.albiononline.com/v1/item/T8_SHOES_CLOTH_ROYAL.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Morgana Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_MORGANA.png?quality=1&size=128"
+                        }
+                    }
                 }
             }
         }
