@@ -3,7 +3,7 @@
     "fightSize": "1vs1",
     "minIP": 1300,
     "maxIPDiff": 0,
-    "totalKills": 232,
+    "totalKills": 235,
     "totalWeapons": 82,
     "weapons": {
         "Hellfire Hands": {
@@ -1999,6 +1999,16 @@
                     "victimAvgIP": 1983.63,
                     "gearUses": {},
                     "gearImages": {}
+                },
+                "Boltcasters": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1359.66,
+                    "victimAvgIP": 1497.98,
+                    "gearUses": {},
+                    "gearImages": {}
                 }
             }
         },
@@ -3812,11 +3822,11 @@
                 },
                 "Battleaxe": {
                     "wins": 4,
-                    "losses": 0,
-                    "fights": 4,
-                    "winrate": 100.0,
-                    "killerAvgIP": 1686.35,
-                    "victimAvgIP": 1526.99,
+                    "losses": 1,
+                    "fights": 5,
+                    "winrate": 80.0,
+                    "killerAvgIP": 1628.93,
+                    "victimAvgIP": 1483.34,
                     "gearUses": {
                         "Head": {
                             "Stalker Hood": 4
@@ -4539,14 +4549,58 @@
                     }
                 },
                 "Deathgivers": {
-                    "wins": 0,
+                    "wins": 1,
                     "losses": 4,
-                    "fights": 4,
-                    "winrate": 0.0,
-                    "killerAvgIP": 1526.99,
-                    "victimAvgIP": 1686.35,
-                    "gearUses": {},
-                    "gearImages": {}
+                    "fights": 5,
+                    "winrate": 20.0,
+                    "killerAvgIP": 1483.34,
+                    "victimAvgIP": 1628.93,
+                    "gearUses": {
+                        "Head": {
+                            "Mage Cowl": 1
+                        },
+                        "Armor": {
+                            "Mercenary Jacket": 1
+                        },
+                        "Shoes": {
+                            "Hellion Shoes": 1
+                        },
+                        "OffHand": {
+                            "Torch": 1
+                        },
+                        "Cape": {
+                            "Lymhurst Cape": 1
+                        },
+                        "Potion": {
+                            "Minor Poison Potion": 1
+                        },
+                        "Food": {
+                            "Goat Stew": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Mage Cowl": "https://render.albiononline.com/v1/item/T8_HEAD_CLOTH_SET3.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Mercenary Jacket": "https://render.albiononline.com/v1/item/T8_ARMOR_LEATHER_SET1.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Hellion Shoes": "https://render.albiononline.com/v1/item/T8_SHOES_LEATHER_HELL.png?quality=1&size=128"
+                        },
+                        "OffHand": {
+                            "Torch": "https://render.albiononline.com/v1/item/T8_OFF_TORCH.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Lymhurst Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_FW_LYMHURST.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Minor Poison Potion": "https://render.albiononline.com/v1/item/T4_POTION_COOLDOWN.png?quality=1&size=128"
+                        },
+                        "Food": {
+                            "Goat Stew": "https://render.albiononline.com/v1/item/T8_MEAL_STEW.png?quality=1&size=128"
+                        }
+                    }
                 },
                 "Carving Sword": {
                     "wins": 1,
@@ -5117,6 +5171,54 @@
                     "victimAvgIP": 1460.11,
                     "gearUses": {},
                     "gearImages": {}
+                },
+                "Shadowcaller": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1898.25,
+                    "victimAvgIP": 1369.15,
+                    "gearUses": {
+                        "Head": {
+                            "Royal Helmet": 1
+                        },
+                        "Armor": {
+                            "Armor of Valor": 1
+                        },
+                        "Shoes": {
+                            "Dragonslayer Shoes": 1
+                        },
+                        "Cape": {
+                            "Undead Cape": 1
+                        },
+                        "Potion": {
+                            "Minor Healing Potion": 1
+                        },
+                        "Food": {
+                            "Roasted Whitefog Snapper": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Royal Helmet": "https://render.albiononline.com/v1/item/T8_HEAD_PLATE_ROYAL.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Armor of Valor": "https://render.albiononline.com/v1/item/T8_ARMOR_PLATE_AVALON.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Dragonslayer Shoes": "https://render.albiononline.com/v1/item/T8_SHOES_LEATHER_DRAGON.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Undead Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_UNDEAD.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Minor Healing Potion": "https://render.albiononline.com/v1/item/T6_POTION_HEAL.png?quality=1&size=128"
+                        },
+                        "Food": {
+                            "Roasted Whitefog Snapper": "https://render.albiononline.com/v1/item/T7_MEAL_ROAST_FISH.png?quality=1&size=128"
+                        }
+                    }
                 }
             }
         },
@@ -8189,6 +8291,54 @@
                     "victimAvgIP": 1427.06,
                     "gearUses": {},
                     "gearImages": {}
+                },
+                "Dual Swords": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1497.98,
+                    "victimAvgIP": 1359.66,
+                    "gearUses": {
+                        "Head": {
+                            "Harvester Cap": 1
+                        },
+                        "Armor": {
+                            "Mercenary Jacket": 1
+                        },
+                        "Shoes": {
+                            "Soldier Boots": 1
+                        },
+                        "Cape": {
+                            "Smuggler Cape": 1
+                        },
+                        "Potion": {
+                            "Minor Gigantify Potion": 1
+                        },
+                        "Food": {
+                            "Goat Stew": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Harvester Cap": "https://render.albiononline.com/v1/item/T8_HEAD_GATHERER_FIBER.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Mercenary Jacket": "https://render.albiononline.com/v1/item/T8_ARMOR_LEATHER_SET1.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Soldier Boots": "https://render.albiononline.com/v1/item/T8_SHOES_PLATE_SET1.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Smuggler Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_SMUGGLER.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Minor Gigantify Potion": "https://render.albiononline.com/v1/item/T7_POTION_REVIVE.png?quality=1&size=128"
+                        },
+                        "Food": {
+                            "Goat Stew": "https://render.albiononline.com/v1/item/T8_MEAL_STEW.png?quality=1&size=128"
+                        }
+                    }
                 }
             }
         },
@@ -10291,6 +10441,16 @@
                     "winrate": 0.0,
                     "killerAvgIP": 1463.48,
                     "victimAvgIP": 1469.78,
+                    "gearUses": {},
+                    "gearImages": {}
+                },
+                "Prowling Staff": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1369.15,
+                    "victimAvgIP": 1898.25,
                     "gearUses": {},
                     "gearImages": {}
                 }

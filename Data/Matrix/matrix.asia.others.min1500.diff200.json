@@ -3,7 +3,7 @@
     "fightSize": "others",
     "minIP": 1500,
     "maxIPDiff": 200,
-    "totalKills": 139,
+    "totalKills": 140,
     "totalWeapons": 72,
     "weapons": {
         "Infernal Scythe": {
@@ -1531,6 +1531,16 @@
                     "winrate": 0.0,
                     "killerAvgIP": 1544.11,
                     "victimAvgIP": 1543.77,
+                    "gearUses": {},
+                    "gearImages": {}
+                },
+                "Clarent Blade": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1583.98,
+                    "victimAvgIP": 1631.9,
                     "gearUses": {},
                     "gearImages": {}
                 }
@@ -4901,6 +4911,60 @@
                         },
                         "Potion": {
                             "Minor Gigantify Potion": "https://render.albiononline.com/v1/item/T7_POTION_REVIVE.png?quality=1&size=128"
+                        }
+                    }
+                },
+                "Carving Sword": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1631.9,
+                    "victimAvgIP": 1583.98,
+                    "gearUses": {
+                        "Head": {
+                            "Cultist Cowl": 1
+                        },
+                        "Armor": {
+                            "Robe of Purity": 1
+                        },
+                        "Shoes": {
+                            "Demon Boots": 1
+                        },
+                        "OffHand": {
+                            "Astral Aegis": 1
+                        },
+                        "Cape": {
+                            "Smuggler Cape": 1
+                        },
+                        "Potion": {
+                            "Minor Healing Potion": 1
+                        },
+                        "Food": {
+                            "Carrot Soup": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Cultist Cowl": "https://render.albiononline.com/v1/item/T8_HEAD_CLOTH_MORGANA.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Robe of Purity": "https://render.albiononline.com/v1/item/T8_ARMOR_CLOTH_AVALON.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Demon Boots": "https://render.albiononline.com/v1/item/T8_SHOES_PLATE_HELL.png?quality=1&size=128"
+                        },
+                        "OffHand": {
+                            "Astral Aegis": "https://render.albiononline.com/v1/item/T8_OFF_SHIELD_AVALON.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Smuggler Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_SMUGGLER.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Minor Healing Potion": "https://render.albiononline.com/v1/item/T6_POTION_HEAL.png?quality=1&size=128"
+                        },
+                        "Food": {
+                            "Carrot Soup": "https://render.albiononline.com/v1/item/T5_MEAL_SOUP.png?quality=1&size=128"
                         }
                     }
                 }

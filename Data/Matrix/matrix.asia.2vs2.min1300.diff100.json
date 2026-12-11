@@ -3,8 +3,8 @@
     "fightSize": "2vs2",
     "minIP": 1300,
     "maxIPDiff": 100,
-    "totalKills": 49,
-    "totalWeapons": 40,
+    "totalKills": 50,
+    "totalWeapons": 41,
     "weapons": {
         "Bear Paws": {
             "name": "Bear Paws",
@@ -577,6 +577,48 @@
                     "victimAvgIP": 1473.52,
                     "gearUses": {},
                     "gearImages": {}
+                },
+                "Light Crossbow": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1397.88,
+                    "victimAvgIP": 1362.63,
+                    "gearUses": {
+                        "Head": {
+                            "Mage Cowl": 1
+                        },
+                        "Armor": {
+                            "Scholar Robe": 1
+                        },
+                        "Shoes": {
+                            "Hellion Shoes": 1
+                        },
+                        "Cape": {
+                            "Fort Sterling Cape": 1
+                        },
+                        "Potion": {
+                            "Minor Gigantify Potion": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Mage Cowl": "https://render.albiononline.com/v1/item/T8_HEAD_CLOTH_SET3.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Scholar Robe": "https://render.albiononline.com/v1/item/T8_ARMOR_CLOTH_SET1.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Hellion Shoes": "https://render.albiononline.com/v1/item/T8_SHOES_LEATHER_HELL.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Fort Sterling Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_FW_FORTSTERLING.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Minor Gigantify Potion": "https://render.albiononline.com/v1/item/T7_POTION_REVIVE.png?quality=1&size=128"
+                        }
+                    }
                 }
             }
         },
@@ -2921,6 +2963,22 @@
                     "winrate": 0.0,
                     "killerAvgIP": 1374.52,
                     "victimAvgIP": 1467.3,
+                    "gearUses": {},
+                    "gearImages": {}
+                }
+            }
+        },
+        "Light Crossbow": {
+            "name": "Light Crossbow",
+            "image": "https://render.albiononline.com/v1/item/T8_MAIN_1HCROSSBOW.png?quality=1&size=128",
+            "matchups": {
+                "Blazing Staff": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1362.63,
+                    "victimAvgIP": 1397.88,
                     "gearUses": {},
                     "gearImages": {}
                 }
