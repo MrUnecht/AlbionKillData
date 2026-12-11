@@ -17,15 +17,17 @@
 
 body {
     margin: 0;
-    padding: 24px;
+    padding: 20px 28px;
     background: var(--bg);
     color: var(--text);
     font-family: Arial, sans-serif;
+    min-height: 100vh;
 }
 
 .container {
-    max-width: 1800px;
-    margin: auto;
+    width: 100%;
+    max-width: none;
+    margin: 0;
 }
 
 header {
@@ -131,7 +133,7 @@ button {
 
 .content {
     display: grid;
-    grid-template-columns: minmax(0, 1fr) 350px;
+    grid-template-columns: minmax(0, 1fr) minmax(300px, 22%);
     gap: 20px;
     align-items: start;
 }
@@ -142,7 +144,7 @@ button {
 
 .matrix-scroll {
     overflow: auto;
-    max-height: 75vh;
+    max-height: calc(100vh - 260px);
 }
 
 table {
@@ -405,6 +407,10 @@ footer {
 
     .details {
         position: static;
+    }
+
+    .matrix-scroll {
+        max-height: 70vh;
     }
 }
 
