@@ -3,8 +3,8 @@
     "fightSize": "others",
     "minIP": 1500,
     "maxIPDiff": 400,
-    "totalKills": 15,
-    "totalWeapons": 20,
+    "totalKills": 17,
+    "totalWeapons": 22,
     "weapons": {
         "Infernal Scythe": {
             "name": "Infernal Scythe",
@@ -317,6 +317,16 @@
                     "winrate": 0.0,
                     "killerAvgIP": 1606.11,
                     "victimAvgIP": 1559.61,
+                    "gearUses": {},
+                    "gearImages": {}
+                },
+                "Bloodletter": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1506.21,
+                    "victimAvgIP": 1547.88,
                     "gearUses": {},
                     "gearImages": {}
                 }
@@ -929,6 +939,54 @@
                             "Goat Stew": "https://render.albiononline.com/v1/item/T8_MEAL_STEW.png?quality=1&size=128"
                         }
                     }
+                },
+                "Hallowfall": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1547.88,
+                    "victimAvgIP": 1506.21,
+                    "gearUses": {
+                        "Head": {
+                            "Hellion Hood": 1
+                        },
+                        "Armor": {
+                            "Hellion Jacket": 1
+                        },
+                        "Shoes": {
+                            "Stalker Shoes": 1
+                        },
+                        "OffHand": {
+                            "Facebreaker": 1
+                        },
+                        "Cape": {
+                            "Lymhurst Cape": 1
+                        },
+                        "Potion": {
+                            "Minor Gigantify Potion": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Hellion Hood": "https://render.albiononline.com/v1/item/T8_HEAD_LEATHER_HELL.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Hellion Jacket": "https://render.albiononline.com/v1/item/T8_ARMOR_LEATHER_HELL.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Stalker Shoes": "https://render.albiononline.com/v1/item/T8_SHOES_LEATHER_MORGANA.png?quality=1&size=128"
+                        },
+                        "OffHand": {
+                            "Facebreaker": "https://render.albiononline.com/v1/item/T8_OFF_SPIKEDSHIELD_MORGANA.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Lymhurst Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_FW_LYMHURST.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Minor Gigantify Potion": "https://render.albiononline.com/v1/item/T7_POTION_REVIVE.png?quality=1&size=128"
+                        }
+                    }
                 }
             }
         },
@@ -943,6 +1001,70 @@
                     "winrate": 0.0,
                     "killerAvgIP": 1503.41,
                     "victimAvgIP": 1565.08,
+                    "gearUses": {},
+                    "gearImages": {}
+                }
+            }
+        },
+        "Realmbreaker": {
+            "name": "Realmbreaker",
+            "image": "https://render.albiononline.com/v1/item/T8_2H_AXE_AVALON.png?quality=1&size=128",
+            "matchups": {
+                "Heavy Mace": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1565.49,
+                    "victimAvgIP": 1508.44,
+                    "gearUses": {
+                        "Head": {
+                            "Soldier Helmet": 1
+                        },
+                        "Armor": {
+                            "Hellion Jacket": 1
+                        },
+                        "Shoes": {
+                            "Boots of Valor": 1
+                        },
+                        "Cape": {
+                            "Smuggler Cape": 1
+                        },
+                        "Potion": {
+                            "Minor Gigantify Potion": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Soldier Helmet": "https://render.albiononline.com/v1/item/T8_HEAD_PLATE_SET1.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Hellion Jacket": "https://render.albiononline.com/v1/item/T8_ARMOR_LEATHER_HELL.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Boots of Valor": "https://render.albiononline.com/v1/item/T8_SHOES_PLATE_AVALON.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Smuggler Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_SMUGGLER.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Minor Gigantify Potion": "https://render.albiononline.com/v1/item/T7_POTION_REVIVE.png?quality=1&size=128"
+                        }
+                    }
+                }
+            }
+        },
+        "Heavy Mace": {
+            "name": "Heavy Mace",
+            "image": "https://render.albiononline.com/v1/item/T8_2H_MACE.png?quality=1&size=128",
+            "matchups": {
+                "Realmbreaker": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1508.44,
+                    "victimAvgIP": 1565.49,
                     "gearUses": {},
                     "gearImages": {}
                 }
