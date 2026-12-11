@@ -3,7 +3,7 @@
     "fightSize": "2vs2",
     "minIP": 1400,
     "maxIPDiff": 200,
-    "totalKills": 7,
+    "totalKills": 8,
     "totalWeapons": 10,
     "weapons": {
         "Hellspawn Staff": {
@@ -70,11 +70,11 @@
                 },
                 "Carving Sword": {
                     "wins": 0,
-                    "losses": 1,
-                    "fights": 1,
+                    "losses": 2,
+                    "fights": 2,
                     "winrate": 0.0,
                     "killerAvgIP": 1404.96,
-                    "victimAvgIP": 1407.57,
+                    "victimAvgIP": 1449.87,
                     "gearUses": {},
                     "gearImages": {}
                 }
@@ -219,27 +219,33 @@
             "image": "https://render.albiononline.com/v1/item/T8_2H_CLEAVER_HELL.png?quality=1&size=128",
             "matchups": {
                 "Holy Staff": {
-                    "wins": 1,
+                    "wins": 2,
                     "losses": 0,
-                    "fights": 1,
+                    "fights": 2,
                     "winrate": 100.0,
-                    "killerAvgIP": 1407.57,
+                    "killerAvgIP": 1449.87,
                     "victimAvgIP": 1404.96,
                     "gearUses": {
                         "Head": {
-                            "Fiend Cowl": 1
+                            "Fiend Cowl": 2
                         },
                         "Armor": {
-                            "Mage Robe": 1
+                            "Mage Robe": 1,
+                            "Robe of Purity": 1
                         },
                         "Shoes": {
-                            "Assassin Shoes": 1
+                            "Assassin Shoes": 2
                         },
                         "Cape": {
-                            "Caerleon Cape": 1
+                            "Caerleon Cape": 1,
+                            "Smuggler Cape": 1
                         },
                         "Potion": {
-                            "Minor Energy Potion": 1
+                            "Minor Energy Potion": 1,
+                            "Minor Hellfire Potion": 1
+                        },
+                        "Food": {
+                            "Goat Stew": 1
                         }
                     },
                     "gearImages": {
@@ -247,16 +253,22 @@
                             "Fiend Cowl": "https://render.albiononline.com/v1/item/T8_HEAD_CLOTH_HELL.png?quality=1&size=128"
                         },
                         "Armor": {
-                            "Mage Robe": "https://render.albiononline.com/v1/item/T8_ARMOR_CLOTH_SET3.png?quality=1&size=128"
+                            "Mage Robe": "https://render.albiononline.com/v1/item/T8_ARMOR_CLOTH_SET3.png?quality=1&size=128",
+                            "Robe of Purity": "https://render.albiononline.com/v1/item/T8_ARMOR_CLOTH_AVALON.png?quality=1&size=128"
                         },
                         "Shoes": {
                             "Assassin Shoes": "https://render.albiononline.com/v1/item/T8_SHOES_LEATHER_SET3.png?quality=1&size=128"
                         },
                         "Cape": {
-                            "Caerleon Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_FW_CAERLEON.png?quality=1&size=128"
+                            "Caerleon Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_FW_CAERLEON.png?quality=1&size=128",
+                            "Smuggler Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_SMUGGLER.png?quality=1&size=128"
                         },
                         "Potion": {
-                            "Minor Energy Potion": "https://render.albiononline.com/v1/item/T6_POTION_ENERGY.png?quality=1&size=128"
+                            "Minor Energy Potion": "https://render.albiononline.com/v1/item/T6_POTION_ENERGY.png?quality=1&size=128",
+                            "Minor Hellfire Potion": "https://render.albiononline.com/v1/item/T6_POTION_LAVA.png?quality=1&size=128"
+                        },
+                        "Food": {
+                            "Goat Stew": "https://render.albiononline.com/v1/item/T8_MEAL_STEW.png?quality=1&size=128"
                         }
                     }
                 },
