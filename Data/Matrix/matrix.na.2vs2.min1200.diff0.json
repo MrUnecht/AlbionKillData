@@ -3,8 +3,8 @@
     "fightSize": "2vs2",
     "minIP": 1200,
     "maxIPDiff": 0,
-    "totalKills": 4,
-    "totalWeapons": 8,
+    "totalKills": 5,
+    "totalWeapons": 10,
     "weapons": {
         "Fire Staff": {
             "name": "Fire Staff",
@@ -275,6 +275,76 @@
                     "winrate": 0.0,
                     "killerAvgIP": 1421.65,
                     "victimAvgIP": 1263.09,
+                    "gearUses": {},
+                    "gearImages": {}
+                }
+            }
+        },
+        "Damnation Staff": {
+            "name": "Damnation Staff",
+            "image": "https://render.albiononline.com/v1/item/T8_2H_CURSEDSTAFF_MORGANA.png?quality=1&size=128",
+            "matchups": {
+                "Arctic Staff": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1202.78,
+                    "victimAvgIP": 1317.5,
+                    "gearUses": {
+                        "Head": {
+                            "Dragonslayer Hood": 1
+                        },
+                        "Armor": {
+                            "Dragonslayer Jacket": 1
+                        },
+                        "Shoes": {
+                            "Dragonslayer Shoes": 1
+                        },
+                        "Cape": {
+                            "Thetford Cape": 1
+                        },
+                        "Potion": {
+                            "Minor Healing Potion": 1
+                        },
+                        "Food": {
+                            "Chicken Omelette": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Dragonslayer Hood": "https://render.albiononline.com/v1/item/T8_HEAD_LEATHER_DRAGON.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Dragonslayer Jacket": "https://render.albiononline.com/v1/item/T8_ARMOR_LEATHER_DRAGON.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Dragonslayer Shoes": "https://render.albiononline.com/v1/item/T8_SHOES_LEATHER_DRAGON.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Thetford Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_FW_THETFORD.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Minor Healing Potion": "https://render.albiononline.com/v1/item/T6_POTION_HEAL.png?quality=1&size=128"
+                        },
+                        "Food": {
+                            "Chicken Omelette": "https://render.albiononline.com/v1/item/T7_MEAL_OMELETTE.png?quality=1&size=128"
+                        }
+                    }
+                }
+            }
+        },
+        "Arctic Staff": {
+            "name": "Arctic Staff",
+            "image": "https://render.albiononline.com/v1/item/T8_2H_FROSTSTAFF_CRYSTAL.png?quality=1&size=128",
+            "matchups": {
+                "Damnation Staff": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1317.5,
+                    "victimAvgIP": 1202.78,
                     "gearUses": {},
                     "gearImages": {}
                 }
