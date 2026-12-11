@@ -3,8 +3,8 @@
     "fightSize": "1vs1",
     "minIP": 1400,
     "maxIPDiff": 100,
-    "totalKills": 9,
-    "totalWeapons": 15,
+    "totalKills": 10,
+    "totalWeapons": 16,
     "weapons": {
         "Great Fire Staff": {
             "name": "Great Fire Staff",
@@ -121,6 +121,16 @@
                             "Minor Healing Potion": "https://render.albiononline.com/v1/item/T6_POTION_HEAL.png?quality=1&size=128"
                         }
                     }
+                },
+                "Evensong": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1578.61,
+                    "victimAvgIP": 1668.45,
+                    "gearUses": {},
+                    "gearImages": {}
                 }
             }
         },
@@ -599,6 +609,60 @@
                     "victimAvgIP": 1405.66,
                     "gearUses": {},
                     "gearImages": {}
+                }
+            }
+        },
+        "Evensong": {
+            "name": "Evensong",
+            "image": "https://render.albiononline.com/v1/item/T8_2H_ARCANE_RINGPAIR_AVALON.png?quality=1&size=128",
+            "matchups": {
+                "Battle Bracers": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1668.45,
+                    "victimAvgIP": 1578.61,
+                    "gearUses": {
+                        "Head": {
+                            "Cultist Cowl": 1
+                        },
+                        "Armor": {
+                            "Feyscale Robe": 1
+                        },
+                        "Shoes": {
+                            "Shoes of Tenacity": 1
+                        },
+                        "Cape": {
+                            "Thetford Cape": 1
+                        },
+                        "Potion": {
+                            "Minor Poison Potion": 1
+                        },
+                        "Food": {
+                            "Goat Stew": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Cultist Cowl": "https://render.albiononline.com/v1/item/T8_HEAD_CLOTH_MORGANA.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Feyscale Robe": "https://render.albiononline.com/v1/item/T8_ARMOR_CLOTH_FEY.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Shoes of Tenacity": "https://render.albiononline.com/v1/item/T8_SHOES_LEATHER_AVALON.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Thetford Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_FW_THETFORD.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Minor Poison Potion": "https://render.albiononline.com/v1/item/T8_POTION_COOLDOWN.png?quality=1&size=128"
+                        },
+                        "Food": {
+                            "Goat Stew": "https://render.albiononline.com/v1/item/T8_MEAL_STEW.png?quality=1&size=128"
+                        }
+                    }
                 }
             }
         }
