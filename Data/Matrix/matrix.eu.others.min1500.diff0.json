@@ -3,8 +3,8 @@
     "fightSize": "others",
     "minIP": 1500,
     "maxIPDiff": 0,
-    "totalKills": 29,
-    "totalWeapons": 33,
+    "totalKills": 30,
+    "totalWeapons": 34,
     "weapons": {
         "Quarterstaff": {
             "name": "Quarterstaff",
@@ -764,6 +764,48 @@
                         },
                         "Cape": {
                             "Smuggler Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_SMUGGLER.png?quality=1&size=128"
+                        },
+                        "Potion": {
+                            "Minor Gigantify Potion": "https://render.albiononline.com/v1/item/T7_POTION_REVIVE.png?quality=1&size=128"
+                        }
+                    }
+                },
+                "Great Fire Staff": {
+                    "wins": 1,
+                    "losses": 0,
+                    "fights": 1,
+                    "winrate": 100.0,
+                    "killerAvgIP": 1533.2,
+                    "victimAvgIP": 1522.68,
+                    "gearUses": {
+                        "Head": {
+                            "Assassin Hood": 1
+                        },
+                        "Armor": {
+                            "Cleric Robe": 1
+                        },
+                        "Shoes": {
+                            "Stalker Shoes": 1
+                        },
+                        "Cape": {
+                            "Lymhurst Cape": 1
+                        },
+                        "Potion": {
+                            "Minor Gigantify Potion": 1
+                        }
+                    },
+                    "gearImages": {
+                        "Head": {
+                            "Assassin Hood": "https://render.albiononline.com/v1/item/T8_HEAD_LEATHER_SET3.png?quality=1&size=128"
+                        },
+                        "Armor": {
+                            "Cleric Robe": "https://render.albiononline.com/v1/item/T8_ARMOR_CLOTH_SET2.png?quality=1&size=128"
+                        },
+                        "Shoes": {
+                            "Stalker Shoes": "https://render.albiononline.com/v1/item/T8_SHOES_LEATHER_MORGANA.png?quality=1&size=128"
+                        },
+                        "Cape": {
+                            "Lymhurst Cape": "https://render.albiononline.com/v1/item/T8_CAPEITEM_FW_LYMHURST.png?quality=1&size=128"
                         },
                         "Potion": {
                             "Minor Gigantify Potion": "https://render.albiononline.com/v1/item/T7_POTION_REVIVE.png?quality=1&size=128"
@@ -1783,6 +1825,22 @@
                     "winrate": 0.0,
                     "killerAvgIP": 1597.8,
                     "victimAvgIP": 1615.18,
+                    "gearUses": {},
+                    "gearImages": {}
+                }
+            }
+        },
+        "Great Fire Staff": {
+            "name": "Great Fire Staff",
+            "image": "https://render.albiononline.com/v1/item/T8_2H_FIRESTAFF.png?quality=1&size=128",
+            "matchups": {
+                "Longbow": {
+                    "wins": 0,
+                    "losses": 1,
+                    "fights": 1,
+                    "winrate": 0.0,
+                    "killerAvgIP": 1522.68,
+                    "victimAvgIP": 1533.2,
                     "gearUses": {},
                     "gearImages": {}
                 }
