@@ -13,11 +13,15 @@
 
     <header>
         <h1>Albion Online - Weapon Matrix</h1>
-        <p class="subtitle">Weapon matchup statistics based on collected kill data</p>
+        <p class="subtitle">
+            Weapon matchup statistics based on collected kill data
+        </p>
     </header>
 
+    <!-- FILTERS -->
     <section class="panel">
         <div class="filters">
+
             <div class="filter">
                 <label for="server">Server</label>
                 <select id="server">
@@ -59,38 +63,67 @@
                 </select>
             </div>
 
-            <button id="applyButton" class="apply-button">Apply</button>
+            <div class="filter">
+                <label for="matrixOrderBy">Order by</label>
+                <select id="matrixOrderBy">
+                    <option value="winrate">Winrate</option>
+                    <option value="pickrate">Pickrate</option>
+                </select>
+            </div>
+
+            <div class="filter">
+                <label for="viewMode">View</label>
+                <select id="viewMode">
+                    <option value="matrix">Weapon Matrix</option>
+                    <option value="tierlist">Weapon Tier List</option>
+                </select>
+            </div>
+
         </div>
 
-        <div id="status" class="status">Loading matrix...</div>
+        <div id="status" class="status">
+            Loading matrix...
+        </div>
     </section>
 
+
+    <!-- STATISTICS -->
     <section class="stats">
+
         <div class="stat">
             <div class="stat-label">Total kills</div>
             <div class="stat-value" id="totalKills">-</div>
         </div>
+
         <div class="stat">
             <div class="stat-label">Weapons</div>
             <div class="stat-value" id="totalWeapons">-</div>
         </div>
+
         <div class="stat">
             <div class="stat-label">Server</div>
             <div class="stat-value" id="selectedServer">-</div>
         </div>
+
         <div class="stat">
             <div class="stat-label">Fight type</div>
             <div class="stat-value" id="selectedFightType">-</div>
         </div>
+
     </section>
 
-    <div class="content">
+    <!-- MATRIX VIEW -->
+    <div class="content" id="matrixView">
+
         <section class="panel matrix-panel">
             <h2>Weapon Matchups</h2>
+
             <div class="matrix-scroll">
                 <table id="matrixTable">
                     <tbody>
-                        <tr><td class="empty">Loading...</td></tr>
+                        <tr>
+                            <td class="empty">Loading...</td>
+                        </tr>
                     </tbody>
                 </table>
             </div>
@@ -98,45 +131,35 @@
 
         <aside class="panel details">
             <h2>Matchup Details</h2>
+
             <div id="detailsContent" class="details-placeholder">
                 Select a matchup in the matrix to see its statistics
                 and commonly used equipment.
             </div>
         </aside>
+
     </div>
 
+    <!-- TIER LIST VIEW -->
+    <section class="tierlist-section" id="tierlistView" hidden>
 
-    <section class="tierlist-section">
         <div class="tierlist-header">
             <h2>Weapon Tier List</h2>
-
-            <div class="tierlist-toggle">
-                <button
-                    id="tierWinrate"
-                    class="active"
-                    type="button"
-                    onclick="setTierMetric('winrate')"
-                >
-                    Winrate
-                </button>
-
-                <button
-                    id="tierPickrate"
-                    type="button"
-                    onclick="setTierMetric('pickrate')"
-                >
-                    Pickrate
-                </button>
-            </div>
         </div>
 
         <div id="tierlist">
-            <p class="empty">Load a matrix to generate the tier list.</p>
+            <p class="empty">
+                Load a matrix to generate the tier list.
+            </p>
         </div>
+
     </section>
 
 
-    <footer>Data automatically updated by GitHub Actions.</footer>
+    <footer>
+        Data automatically updated by GitHub Actions.
+    </footer>
+
 </main>
 </body>
 </html>

@@ -30,6 +30,10 @@ body {
     margin: 0;
 }
 
+/* --------------------------------------------------
+   HEADER
+-------------------------------------------------- */
+
 header {
     margin-bottom: 24px;
 }
@@ -49,6 +53,10 @@ h2 {
     font-size: 14px;
 }
 
+/* --------------------------------------------------
+   PANELS
+-------------------------------------------------- */
+
 .panel {
     background: var(--panel);
     border: 1px solid var(--border);
@@ -57,9 +65,13 @@ h2 {
     margin-bottom: 20px;
 }
 
+/* --------------------------------------------------
+   FILTERS
+-------------------------------------------------- */
+
 .filters {
     display: grid;
-    grid-template-columns: repeat(4, minmax(140px, 1fr)) auto;
+    grid-template-columns: repeat(6, minmax(130px, 1fr)) auto;
     gap: 14px;
     align-items: end;
 }
@@ -106,6 +118,10 @@ button {
     font-size: 12px;
 }
 
+/* --------------------------------------------------
+   STATISTICS
+-------------------------------------------------- */
+
 .stats {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
@@ -131,6 +147,10 @@ button {
     font-weight: bold;
 }
 
+/* --------------------------------------------------
+   CONTENT LAYOUT
+-------------------------------------------------- */
+
 .content {
     display: grid;
     grid-template-columns: minmax(0, 1fr) minmax(300px, 22%);
@@ -147,6 +167,10 @@ button {
     max-height: calc(100vh - 260px);
 }
 
+/* --------------------------------------------------
+   MATRIX TABLE
+-------------------------------------------------- */
+
 table {
     border-collapse: separate;
     border-spacing: 3px;
@@ -154,7 +178,8 @@ table {
     min-width: 100%;
 }
 
-th, td {
+th,
+td {
     text-align: center;
     min-width: 82px;
     height: 65px;
@@ -180,7 +205,7 @@ th:first-child {
     position: sticky;
     left: 0;
     z-index: 1;
-    min-width: 175px;
+    min-width: 225px;
     text-align: left;
     background: var(--panel);
 }
@@ -203,24 +228,13 @@ th:first-child {
 .weapon-info {
     display: flex;
     flex-direction: column;
-    gap: 5px;
+    gap: 3px;
     min-width: 0;
 }
 
 .weapon-name {
     font-size: 12px;
     font-weight: bold;
-}
-
-.weapon-header {
-    min-width: 225px;
-}
-
-.weapon-info {
-    display: flex;
-    flex-direction: column;
-    gap: 3px;
-    min-width: 0;
 }
 
 .weapon-overall-stats {
@@ -251,6 +265,10 @@ th:first-child {
     object-fit: contain;
 }
 
+/* --------------------------------------------------
+   MATCHUP CELLS
+-------------------------------------------------- */
+
 .matchup {
     width: 100%;
     height: 100%;
@@ -259,6 +277,7 @@ th:first-child {
     background: transparent;
     color: var(--text);
     border-radius: 4px;
+
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -299,6 +318,10 @@ th:first-child {
 .empty {
     color: #657080;
 }
+
+/* --------------------------------------------------
+   MATCHUP DETAILS
+-------------------------------------------------- */
 
 .details {
     position: sticky;
@@ -358,6 +381,10 @@ th:first-child {
     font-size: 17px;
 }
 
+/* --------------------------------------------------
+   GEAR STATISTICS
+-------------------------------------------------- */
+
 .gear-section {
     margin-top: 18px;
 }
@@ -409,56 +436,12 @@ th:first-child {
     margin-top: 3px;
 }
 
-.error {
-    color: var(--red);
-}
-
-footer {
-    color: var(--muted);
-    font-size: 11px;
-    text-align: center;
-    padding: 8px 0 20px;
-}
-
-@media (max-width: 1050px) {
-    .content {
-        grid-template-columns: 1fr;
-    }
-
-    .details {
-        position: static;
-    }
-
-    .matrix-scroll {
-        max-height: 70vh;
-    }
-}
-
-@media (max-width: 750px) {
-    body {
-        padding: 12px;
-    }
-
-    .filters {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    .apply-button {
-        grid-column: span 2;
-    }
-
-    .stats {
-        grid-template-columns: repeat(2, 1fr);
-    }
-}
-
-
 /* --------------------------------------------------
    WEAPON TIER LIST
 -------------------------------------------------- */
 
 .tierlist-section {
-    margin-top: 30px;
+    margin-top: 20px;
 }
 
 .tierlist-header {
@@ -473,34 +456,15 @@ footer {
     margin: 0;
 }
 
-.tierlist-toggle {
-    display: flex;
-    gap: 5px;
-}
 
-.tierlist-toggle button {
-    padding: 8px 16px;
-    border: 1px solid var(--border-color, #444);
-    background: var(--card-background, #222);
-    color: inherit;
-    border-radius: 6px;
-    cursor: pointer;
-}
-
-.tierlist-toggle button.active {
-    background: var(--accent-color, #d99a32);
-    color: #111;
-    border-color: var(--accent-color, #d99a32);
-    font-weight: bold;
-}
-
+/* Tier rows */
 .tier-row {
     display: flex;
     min-height: 100px;
     margin-bottom: 8px;
     border-radius: 8px;
     overflow: hidden;
-    background: rgba(255,255,255,0.04);
+    background: rgba(255, 255, 255, 0.04);
 }
 
 .tier-label {
@@ -551,14 +515,102 @@ footer {
     opacity: 0.4;
 }
 
-.tier-s .tier-label { background: #ff7777; }
-.tier-a .tier-label { background: #ffbb55; }
-.tier-b .tier-label { background: #ffe477; }
-.tier-c .tier-label { background: #9bdc85; }
-.tier-d .tier-label { background: #85bce8; }
-.tier-e .tier-label { background: #b69be8; }
+/* Tier colors */
+
+.tier-s .tier-label {
+    background: #ff7777;
+}
+
+.tier-a .tier-label {
+    background: #ffbb55;
+}
+
+.tier-b .tier-label {
+    background: #ffe477;
+}
+
+.tier-c .tier-label {
+    background: #9bdc85;
+}
+
+.tier-d .tier-label {
+    background: #85bce8;
+}
+
+.tier-e .tier-label {
+    background: #b69be8;
+}
+
+/* --------------------------------------------------
+   FOOTER
+-------------------------------------------------- */
+
+.error {
+    color: var(--red);
+}
+
+footer {
+    color: var(--muted);
+    font-size: 11px;
+    text-align: center;
+    padding: 8px 0 20px;
+}
+
+/* --------------------------------------------------
+   RESPONSIVE
+-------------------------------------------------- */
+
+@media (max-width: 1400px) {
+
+    .filters {
+        grid-template-columns: repeat(4, minmax(130px, 1fr));
+    }
+
+    .apply-button {
+        min-height: 40px;
+    }
+}
+
+@media (max-width: 1050px) {
+
+    .content {
+        grid-template-columns: 1fr;
+    }
+
+    .details {
+        position: static;
+    }
+
+    .matrix-scroll {
+        max-height: 70vh;
+    }
+
+    .filters {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 750px) {
+
+    body {
+        padding: 12px;
+    }
+
+    .filters {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .apply-button {
+        grid-column: span 2;
+    }
+
+    .stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
 
 @media (max-width: 600px) {
+
     .tierlist-header {
         align-items: flex-start;
         flex-direction: column;
@@ -577,4 +629,17 @@ footer {
         width: 40px;
         height: 40px;
     }
+
+    .tier-weapons {
+        gap: 8px;
+        padding: 8px;
+    }
+}
+
+/* --------------------------------------------------
+   HIDDEN ELEMENTS
+-------------------------------------------------- */
+
+[hidden] {
+    display: none !important;
 }
