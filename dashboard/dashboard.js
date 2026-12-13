@@ -285,7 +285,7 @@ function renderMatrix(data) {
                     >
 
                         <span class="winrate ${colorClass}">
-                            ${winrate.toFixed(1)}%
+                            ${winrate.toFixed(2)}%
                         </span>
 
                         <span class="fight-count">
@@ -320,26 +320,21 @@ function renderTierList(data) {
         .map(weapon => ({
             ...weapon,
             score: Number(
-               weapon.overall?.[currentMatrixOrder] ?? 0
+                weapon.overall?.[currentMatrixOrder] ?? 0
             )
         }))
         .filter(weapon => Number.isFinite(weapon.score));
 
     if (!weapons.length) {
-
         container.innerHTML =
             '<p class="empty">No weapon data available.</p>';
-
         return;
     }
 
-    // Highest value first.
+    // Sort highest score first.
     weapons.sort((a, b) => b.score - a.score);
 
-    // --------------------------------------------------
-    // INITIALIZE TIERS
-    // --------------------------------------------------
-
+    // Initialize tiers.
     const tiers = {
         S: [],
         A: [],
@@ -372,44 +367,17 @@ function renderTierList(data) {
     }
 
     // --------------------------------------------------
-    // WINRATE TIERS: FIXED THRESHOLDS
+    // DYNAMIC TIERS: A - E
     // --------------------------------------------------
 
-    if (currentMatrixOrder === "winrate") {
-
-        for (const weapon of remaining) {
-
-            const score = weapon.score;
-
-            if (score >= 70) {
-                tiers.A.push(weapon);
-            } else if (score >= 65) {
-                tiers.B.push(weapon);
-            } else if (score >= 55) {
-                tiers.C.push(weapon);
-            } else if (score >= 40) {
-                tiers.D.push(weapon);
-            } else {
-                tiers.E.push(weapon);
-            }
-        }
-    }
-
-    // --------------------------------------------------
-    // PICKRATE TIERS: DYNAMIC RANGES
-    // --------------------------------------------------
-
-    else if (currentMatrixOrder === "pickrate" && remaining.length > 0) {
+    if (remaining.length > 0) {
 
         const maxValue = remaining[0].score;
-
         const minValue = remaining[remaining.length - 1].score;
 
         const range = maxValue - minValue;
 
-        // A has the smallest range, E the largest.
-        // Relative widths: A=1, B=2, C=3, D=4, E=5.
-
+        // Relative tier widths.
         const weights = [1, 2, 3, 4, 5];
 
         const totalWeight = weights.reduce(
@@ -417,24 +385,24 @@ function renderTierList(data) {
             0
         );
 
-        const thresholds = [];
-
-        let boundary = maxValue;
-
-        for (const weight of weights) {
-
-            boundary -= range * weight / totalWeight;
-
-            thresholds.push(boundary);
-        }
-
-        // If every remaining weapon has the same pickrate,
-        // put them all in A rather than splitting them.
+        // If all remaining weapons have the same score,
+        // put them all in A.
         if (range === 0) {
 
             tiers.A.push(...remaining);
 
         } else {
+
+            const thresholds = [];
+
+            let boundary = maxValue;
+
+            for (const weight of weights) {
+
+                boundary -= range * weight / totalWeight;
+
+                thresholds.push(boundary);
+            }
 
             for (const weapon of remaining) {
 
@@ -502,7 +470,7 @@ function renderTierList(data) {
                         </span>
 
                         <span class="tier-weapon-score">
-                            ${weapon.score.toFixed(1)}%
+                            ${weapon.score.toFixed(2)}%
                         </span>
 
                     </div>
@@ -518,6 +486,7 @@ function renderTierList(data) {
 
     container.innerHTML = html;
 }
+
 
 // --------------------------------------------------
 // DASHBOARD VIEW AND SORTING
