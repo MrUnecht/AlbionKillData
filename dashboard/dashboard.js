@@ -310,6 +310,7 @@ function renderMatrix(data) {
 // WEAPON TIER LIST
 // --------------------------------------------------
 
+
 function renderTierList(data) {
 
     const container = document.getElementById("tierlist");
@@ -319,11 +320,13 @@ function renderTierList(data) {
     const weapons = Object.values(data.weapons || {})
         .map(weapon => ({
             ...weapon,
-            score: Number(
-                weapon.overall?.[currentMatrixOrder] ?? 0
-            )
+            winrate: Number(weapon.overall?.winrate ?? 0),
+            pickrate: Number(weapon.overall?.pickrate ?? 0),
+            score: Number(weapon.overall?.[currentMatrixOrder] ?? 0)
         }))
-        .filter(weapon => Number.isFinite(weapon.score));
+        .filter(weapon =>
+            Number.isFinite(weapon.score)
+        );
 
     if (!weapons.length) {
         container.innerHTML =
@@ -331,7 +334,7 @@ function renderTierList(data) {
         return;
     }
 
-    // Sort highest score first.
+    // Sort by selected metric.
     weapons.sort((a, b) => b.score - a.score);
 
     // Initialize tiers.
@@ -377,7 +380,6 @@ function renderTierList(data) {
 
         const range = maxValue - minValue;
 
-        // Relative tier widths.
         const weights = [1, 2, 3, 4, 5];
 
         const totalWeight = weights.reduce(
@@ -385,8 +387,6 @@ function renderTierList(data) {
             0
         );
 
-        // If all remaining weapons have the same score,
-        // put them all in A.
         if (range === 0) {
 
             tiers.A.push(...remaining);
@@ -456,7 +456,7 @@ function renderTierList(data) {
                 html += `
                     <div
                         class="tier-weapon"
-                        title="${escapeHtml(weapon.name)} - ${weapon.score.toFixed(2)}%"
+                        title="${escapeHtml(weapon.name)}"
                     >
 
                         <img
@@ -469,9 +469,19 @@ function renderTierList(data) {
                             ${escapeHtml(weapon.name)}
                         </span>
 
-                        <span class="tier-weapon-score">
-                            ${weapon.score.toFixed(2)}%
-                        </span>
+                        <div class="tier-weapon-stats">
+
+                            <span class="tier-weapon-winrate ${
+                                weapon.winrate >= 50 ? "good" : "bad"
+                            }">
+                                Winrate: ${weapon.winrate.toFixed(2)}%
+                            </span>
+
+                            <span class="tier-weapon-pickrate">
+                                Pickrate: ${weapon.pickrate.toFixed(2)}%
+                            </span>
+
+                        </div>
 
                     </div>
                 `;
@@ -486,6 +496,7 @@ function renderTierList(data) {
 
     container.innerHTML = html;
 }
+
 
 
 // --------------------------------------------------
