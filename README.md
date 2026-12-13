@@ -265,9 +265,9 @@ The workflow is scheduled to run every five minutes and can also be triggered ma
 - [x] Track gear usage and item images.
 - [x] Build interactive dashboard.
 - [x] Automate collection and deployment with GitHub Actions.
-- [ ] Expand statistical analysis and weapon rankings.
+- [x] Expand statistical analysis and weapon rankings.
 - [ ] Improve fight detection and identification of third-party interference.
-- [ ] Develop a statistically weighted weapon tier list.
+- [x] Develop a statistically weighted weapon tier list.
 - [x] Add Tests
 - [ ] Add a way to Change Data without reseting Collection
 - [x] Add below Table Tierlist 
