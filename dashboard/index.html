@@ -105,6 +105,37 @@
         </aside>
     </div>
 
+
+    <section class="tierlist-section">
+        <div class="tierlist-header">
+            <h2>Weapon Tier List</h2>
+
+            <div class="tierlist-toggle">
+                <button
+                    id="tierWinrate"
+                    class="active"
+                    type="button"
+                    onclick="setTierMetric('winrate')"
+                >
+                    Winrate
+                </button>
+
+                <button
+                    id="tierPickrate"
+                    type="button"
+                    onclick="setTierMetric('pickrate')"
+                >
+                    Pickrate
+                </button>
+            </div>
+        </div>
+
+        <div id="tierlist">
+            <p class="empty">Load a matrix to generate the tier list.</p>
+        </div>
+    </section>
+
+
     <footer>Data automatically updated by GitHub Actions.</footer>
 </main>
 </body>

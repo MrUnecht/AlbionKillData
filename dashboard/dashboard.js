@@ -80,6 +80,7 @@ async function applyFilters() {
 
         renderMatrix(result);
         renderStats(result);
+        renderTierList(result);
 
         document.getElementById("detailsContent").textContent =
             "Select a matchup in the matrix to see its statistics and equipment.";
@@ -251,6 +252,201 @@ function renderMatrix(data) {
     html += "</tbody>";
     table.innerHTML = html;
 }
+
+
+// --------------------------------------------------
+// WEAPON TIER LIST
+// --------------------------------------------------
+
+let currentTierMetric = "winrate";
+
+const TIER_ORDER = ["S", "A", "B", "C", "D", "E"];
+
+function setTierMetric(metric) {
+
+    currentTierMetric = metric;
+
+    document.getElementById("tierWinrate")
+        .classList.toggle("active", metric === "winrate");
+
+    document.getElementById("tierPickrate")
+        .classList.toggle("active", metric === "pickrate");
+
+    if (currentMatrix) {
+        renderTierList(currentMatrix);
+    }
+}
+
+
+function renderTierList(data) {
+
+    const container = document.getElementById("tierlist");
+
+    if (!container) return;
+
+    const weapons = Object.values(data.weapons || {})
+        .map(weapon => ({
+            ...weapon,
+            score: Number(
+                weapon.overall?.[currentTierMetric] ?? 0
+            )
+        }))
+        .filter(weapon => Number.isFinite(weapon.score));
+
+    if (!weapons.length) {
+        container.innerHTML =
+            '<p class="empty">No weapon data available.</p>';
+        return;
+    }
+
+    // Highest value first.
+    weapons.sort((a, b) => b.score - a.score);
+
+    // --------------------------------------------------
+    // S TIER: TOP 3 INCLUDING TIES
+    // --------------------------------------------------
+
+    const thirdScore = weapons.length >= 3
+        ? weapons[2].score
+        : null;
+
+    const tiers = {
+        S: [],
+        A: [],
+        B: [],
+        C: [],
+        D: [],
+        E: []
+    };
+
+    const remaining = [];
+
+    weapons.forEach(weapon => {
+
+        if (
+            thirdScore !== null &&
+            weapon.score >= thirdScore &&
+            tiers.S.length >= 3
+        ) {
+            tiers.S.push(weapon);
+        } else if (tiers.S.length < 3) {
+            tiers.S.push(weapon);
+        } else {
+            remaining.push(weapon);
+        }
+    });
+
+    // --------------------------------------------------
+    // A-E TIER RANGES
+    // --------------------------------------------------
+
+    if (remaining.length > 0) {
+
+        const maxValue = remaining[0].score;
+        const minValue = remaining[remaining.length - 1].score;
+
+        const range = maxValue - minValue;
+
+        // A has the smallest range, E the largest.
+        // Relative widths: A=1, B=2, C=3, D=4, E=5.
+        const weights = [1, 2, 3, 4, 5];
+        const totalWeight = weights.reduce((a, b) => a + b, 0);
+
+        let boundary = maxValue;
+
+        const thresholds = [];
+
+        for (let i = 0; i < weights.length; i++) {
+
+            boundary -= range * weights[i] / totalWeight;
+
+            thresholds.push(boundary);
+        }
+
+        remaining.forEach(weapon => {
+
+            const score = weapon.score;
+
+            if (score >= thresholds[0]) {
+                tiers.A.push(weapon);
+            } else if (score >= thresholds[1]) {
+                tiers.B.push(weapon);
+            } else if (score >= thresholds[2]) {
+                tiers.C.push(weapon);
+            } else if (score >= thresholds[3]) {
+                tiers.D.push(weapon);
+            } else {
+                tiers.E.push(weapon);
+            }
+        });
+    }
+
+    // --------------------------------------------------
+    // RENDER
+    // --------------------------------------------------
+
+    let html = "";
+
+    const metricLabel = currentTierMetric === "winrate"
+        ? "Winrate"
+        : "Pickrate";
+
+    for (const tier of TIER_ORDER) {
+
+        const tierWeapons = tiers[tier];
+
+        html += `
+            <div class="tier-row tier-${tier.toLowerCase()}">
+
+                <div class="tier-label">
+                    ${tier}
+                </div>
+
+                <div class="tier-weapons">
+        `;
+
+        if (tierWeapons.length === 0) {
+
+            html += `
+                <span class="tier-empty">-</span>
+            `;
+
+        } else {
+
+            for (const weapon of tierWeapons) {
+
+                html += `
+                    <div class="tier-weapon"
+                         title="${escapeHtml(weapon.name)} - ${weapon.score.toFixed(2)}%">
+
+                        <img
+                            src="${escapeHtml(weapon.image || "")}"
+                            alt="${escapeHtml(weapon.name)}"
+                            loading="lazy"
+                        >
+
+                        <span class="tier-weapon-name">
+                            ${escapeHtml(weapon.name)}
+                        </span>
+
+                        <span class="tier-weapon-score">
+                            ${weapon.score.toFixed(1)}%
+                        </span>
+
+                    </div>
+                `;
+            }
+        }
+
+        html += `
+                </div>
+            </div>
+        `;
+    }
+
+    container.innerHTML = html;
+}
+
 
 // --------------------------------------------------
 // MATCHUP DETAILS

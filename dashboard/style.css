@@ -451,3 +451,130 @@ footer {
         grid-template-columns: repeat(2, 1fr);
     }
 }
+
+
+/* --------------------------------------------------
+   WEAPON TIER LIST
+-------------------------------------------------- */
+
+.tierlist-section {
+    margin-top: 30px;
+}
+
+.tierlist-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.tierlist-header h2 {
+    margin: 0;
+}
+
+.tierlist-toggle {
+    display: flex;
+    gap: 5px;
+}
+
+.tierlist-toggle button {
+    padding: 8px 16px;
+    border: 1px solid var(--border-color, #444);
+    background: var(--card-background, #222);
+    color: inherit;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.tierlist-toggle button.active {
+    background: var(--accent-color, #d99a32);
+    color: #111;
+    border-color: var(--accent-color, #d99a32);
+    font-weight: bold;
+}
+
+.tier-row {
+    display: flex;
+    min-height: 100px;
+    margin-bottom: 8px;
+    border-radius: 8px;
+    overflow: hidden;
+    background: rgba(255,255,255,0.04);
+}
+
+.tier-label {
+    width: 65px;
+    min-width: 65px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+    font-weight: bold;
+    color: #111;
+}
+
+.tier-weapons {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+    padding: 12px;
+}
+
+.tier-weapon {
+    width: 85px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 4px;
+}
+
+.tier-weapon img {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+}
+
+.tier-weapon-name {
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.tier-weapon-score {
+    font-size: 11px;
+    opacity: 0.75;
+}
+
+.tier-empty {
+    opacity: 0.4;
+}
+
+.tier-s .tier-label { background: #ff7777; }
+.tier-a .tier-label { background: #ffbb55; }
+.tier-b .tier-label { background: #ffe477; }
+.tier-c .tier-label { background: #9bdc85; }
+.tier-d .tier-label { background: #85bce8; }
+.tier-e .tier-label { background: #b69be8; }
+
+@media (max-width: 600px) {
+    .tierlist-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .tier-label {
+        width: 45px;
+        min-width: 45px;
+    }
+
+    .tier-weapon {
+        width: 65px;
+    }
+
+    .tier-weapon img {
+        width: 40px;
+        height: 40px;
+    }
+}
