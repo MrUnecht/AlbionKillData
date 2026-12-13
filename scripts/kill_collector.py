@@ -98,7 +98,7 @@ def save_database(data):
         json.dump(
             data,
             file,
-            indent=4,
+            separators=(",", ":"),
             ensure_ascii=False
         )
 

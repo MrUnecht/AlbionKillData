@@ -68,12 +68,11 @@ def save_matrix(matrix, file_path):
         json.dump(
             matrix,
             file,
-            indent=4,
+            separators=(",", ":"),
             ensure_ascii=False
         )
 
     temp_path.replace(file_path)
-
 
 # --------------------------------------------------
 # ITEM HELPERS
@@ -141,7 +140,9 @@ def ensure_weapon(matrix, weapon_name, weapon_id):
                 "wins": 0,
                 "losses": 0,
                 "fights": 0,
-                "winrate": 0
+                "winrate": 0,
+                "picks": 0,
+                "pickrate": 0
             },
             "matchups": {}
         }
@@ -268,6 +269,11 @@ def process_kill(matrix, kill):
         victim_id
     )
 
+    # Count weapon appearances (both players)
+    killer_weapon["overall"]["picks"] += 1
+    victim_weapon["overall"]["picks"] += 1
+
+
     # --------------------------------------------------
     # MIRROR MATCHUP
     # --------------------------------------------------
@@ -366,6 +372,21 @@ def finalize_matrix(matrix):
                 overall["wins"] / overall["fights"] * 100,
                 2
             )
+
+        # --------------------------------------------------
+        # OVERALL PICKRATE
+        # --------------------------------------------------
+
+        total_player_appearances = matrix["totalKills"] * 2
+
+        if total_player_appearances > 0:
+
+            overall["pickrate"] = round(
+                overall["picks"] / total_player_appearances * 100,
+                2
+            )
+
+        del overall["picks"]
 
         # --------------------------------------------------
         # INDIVIDUAL MATCHUPS
@@ -532,6 +553,112 @@ def build_server_matrices(server, database):
     return generated
 
 
+
+# --------------------------------------------------
+# BUILD COMBINED SERVER MATRICES
+# --------------------------------------------------
+
+def build_combined_matrices(database):
+
+    print("\n[MATRIX] Processing ALL SERVERS...")
+
+    generated = 0
+
+    # Combine kills from EU, NA and ASIA.
+    combined_data = {}
+
+    for fight_type in FIGHT_TYPES:
+
+        combined_data[fight_type] = []
+
+        for server in SERVERS:
+
+            server_data = database.get(server, {})
+
+            if not isinstance(server_data, dict):
+                continue
+
+            kills = server_data.get(fight_type, [])
+
+            if isinstance(kills, list):
+                combined_data[fight_type].extend(kills)
+
+    # Create the three combined fight types.
+    combined_fight_types = {
+        "1vs1": combined_data["1vs1"],
+        "2vs2": combined_data["2vs2"],
+        "others": (
+            combined_data["1vs1"]
+            + combined_data["2vs2"]
+            + combined_data["others"]
+        )
+    }
+
+    for fight_type, kills in combined_fight_types.items():
+
+        print(
+            f"[MATRIX] ALL SERVERS {fight_type}: "
+            f"{len(kills)} stored kills"
+        )
+
+        matrices = {}
+
+        # Create all 25 IP filter combinations.
+        for min_ip in MIN_IP_VALUES:
+
+            for max_ip_diff in MAX_IP_DIFF_VALUES:
+
+                matrices[(min_ip, max_ip_diff)] = create_matrix(
+                    "all",
+                    fight_type,
+                    min_ip,
+                    max_ip_diff
+                )
+
+        # Distribute kills into matching matrices.
+        for kill in kills:
+
+            for min_ip in MIN_IP_VALUES:
+
+                for max_ip_diff in MAX_IP_DIFF_VALUES:
+
+                    if not passes_ip_filter(
+                        kill,
+                        min_ip,
+                        max_ip_diff
+                    ):
+                        continue
+
+                    matrix = matrices[(min_ip, max_ip_diff)]
+
+                    process_kill(matrix, kill)
+
+        # Finalize and save.
+        for (min_ip, max_ip_diff), matrix in matrices.items():
+
+            finalize_matrix(matrix)
+
+            filename = get_matrix_filename(
+                "all",
+                fight_type,
+                min_ip,
+                max_ip_diff
+            )
+
+            save_matrix(
+                matrix,
+                MATRIX_DIR / filename
+            )
+
+            generated += 1
+
+    print(
+        f"[MATRIX] Generated {generated} combined matrices."
+    )
+
+    return generated
+
+
 # --------------------------------------------------
 # BUILD ALL MATRICES
 # --------------------------------------------------
@@ -548,12 +675,16 @@ def build_all_matrices():
 
     total_generated = 0
 
+    # Individual server matrices
     for server in SERVERS:
 
         total_generated += build_server_matrices(
             server,
             database
         )
+
+    # Combined EU + NA + ASIA matrices
+    total_generated += build_combined_matrices(database)
 
     print("\n" + "=" * 60)
     print(f"[MATRIX] Generated {total_generated} matrix files.")

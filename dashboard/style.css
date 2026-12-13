@@ -212,9 +212,24 @@ th:first-child {
     font-weight: bold;
 }
 
-.weapon-overall-winrate {
-    font-size: 11px;
+.weapon-header {
+    min-width: 225px;
+}
+
+.weapon-info {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    min-width: 0;
+}
+
+.weapon-overall-stats {
+    display: flex;
+    align-items: center;
+    white-space: nowrap;
+    font-size: 9px;
     font-weight: bold;
+    gap: 3px;
 }
 
 .weapon-overall-winrate.good {
@@ -223,6 +238,11 @@ th:first-child {
 
 .weapon-overall-winrate.bad {
     color: var(--red);
+}
+
+.weapon-overall-pickrate {
+    color: var(--muted);
+    font-weight: normal;
 }
 
 .weapon-column img {

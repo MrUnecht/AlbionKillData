@@ -185,11 +185,16 @@ function renderMatrix(data) {
                         <span class="weapon-name">
                             ${escapeHtml(weapon.name)}
                         </span>
-                        <span class="weapon-overall-winrate ${
-                            Number(weapon.overall?.winrate || 0) >= 50 ? "good" : "bad"
-                        }">
-                            Winrate: ${Number(weapon.overall?.winrate || 0).toFixed(1)}%
-                        </span>
+                        <div class="weapon-overall-stats">
+                            <span class="weapon-overall-winrate ${
+                                Number(weapon.overall?.winrate || 0) >= 50 ? "good" : "bad"
+                            }">
+                               Winrate: ${Number(weapon.overall?.winrate || 0).toFixed(1)}%
+                            </span>
+                            <span class="weapon-overall-pickrate">
+                                - Pickrate ${Number(weapon.overall?.pickrate || 0).toFixed(1)}%
+                            </span>
+                        </div>
                     </div>
                 </div>
             </td>

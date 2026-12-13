@@ -1,2 +1,10 @@
-# from root folder
-py -m tests.test_itemimages
+# Use from Root Folder:
+
+# Test Collector:
+py -m tests.test_killcollector
+
+# Test Matrix
+py -m tests.test_matrix 
+
+# Test Website
+py -m tests.test_website
