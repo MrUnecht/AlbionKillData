@@ -1,26 +1,20 @@
 
-name: Update Albion Kill Data and Deploy Dashboard
+name: Update Albion Kill Data
 
 on:
   workflow_dispatch:
 
 permissions:
   contents: write
-  pages: write
-  id-token: write
 
 concurrency:
   group: albion-kill-data
   cancel-in-progress: false
 
 jobs:
-  update-and-deploy:
+  update-kills:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
-
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+    timeout-minutes: 15
 
     steps:
       - name: Checkout repository
@@ -36,10 +30,10 @@ jobs:
           python -m pip install --upgrade pip
           pip install requests
 
-      # Collect today's kills and build matrices locally.
-      - name: Collect kills and generate matrices
+      # Collect kills into today's kills.YYYY-MM-DD.json file.
+      - name: Collect daily kill data
         run: |
-          python -c "from scripts.kill_collector import collect_all_servers; from scripts.matrix_builder import build_all_matrices; collect_all_servers(); build_all_matrices()"
+          python -c "from scripts.kill_collector import collect_all_servers; collect_all_servers()"
 
       # Only commit daily kill JSON files.
       - name: Commit and push kill data
@@ -56,39 +50,9 @@ jobs:
             echo "No kill data changes."
           fi
 
-      # Copy generated matrices and dashboard into deployment folder.
-      # Matrix files are never committed to the repository.
-      - name: Prepare GitHub Pages site
-        run: |
-          mkdir -p site/Data/Matrix
-
-          cp dashboard/index.html site/index.html
-          cp dashboard/style.css site/style.css
-          cp dashboard/dashboard.js site/dashboard.js
-
-          cp Data/Matrix/matrix.*.json site/Data/Matrix/
-
-          echo "Generated matrix files:"
-          ls -lh site/Data/Matrix/
-
-      - name: Configure GitHub Pages
-        uses: actions/configure-pages@v5
-
-      - name: Upload GitHub Pages artifact
-        uses: actions/upload-pages-artifact@v5
-        with:
-          path: site
-
-      - name: Wait for artifact availability
-        run: sleep 60
-
-      - name: Deploy GitHub Pages
-        id: deployment
-        uses: actions/deploy-pages@v5
-
       - name: Show execution information
         run: |
           echo "Trigger: $GITHUB_EVENT_NAME"
           echo "UTC time: $(date -u '+%Y-%m-%d %H:%M:%S')"
-          echo "Daily kill files: $(find Data/KillData -maxdepth 1 -name 'kills.*.json' | wc -l)"
-          echo "Matrix files deployed: $(find site/Data/Matrix -name 'matrix.*.json' | wc -l)"
+          echo "Daily kill files:"
+          find Data/KillData -maxdepth 1 -name 'kills.*.json' -print
