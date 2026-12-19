@@ -16,7 +16,7 @@ concurrency:
 jobs:
   update-and-deploy:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 30
 
     environment:
       name: github-pages
@@ -36,27 +36,28 @@ jobs:
           python -m pip install --upgrade pip
           pip install requests
 
-      # Generate all data locally in the GitHub Actions runner
+      # Collect today's kills and build matrices locally.
       - name: Collect kills and generate matrices
         run: |
           python -c "from scripts.kill_collector import collect_all_servers; from scripts.matrix_builder import build_all_matrices; collect_all_servers(); build_all_matrices()"
 
-      # Only commit persistent kill data
+      # Only commit daily kill JSON files.
       - name: Commit and push kill data
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          git add Data/KillData/kills.json
+          git add -- 'Data/KillData/kills.*.json'
 
           if ! git diff --cached --quiet; then
-            git commit -m "Update Albion kill data"
+            git commit -m "Update Albion daily kill data"
             git push
           else
             echo "No kill data changes."
           fi
 
-      # Copy generated matrices and dashboard into deployment folder
+      # Copy generated matrices and dashboard into deployment folder.
+      # Matrix files are never committed to the repository.
       - name: Prepare GitHub Pages site
         run: |
           mkdir -p site/Data/Matrix
@@ -65,7 +66,7 @@ jobs:
           cp dashboard/style.css site/style.css
           cp dashboard/dashboard.js site/dashboard.js
 
-          cp Data/Matrix/*.json site/Data/Matrix/
+          cp Data/Matrix/matrix.*.json site/Data/Matrix/
 
           echo "Generated matrix files:"
           ls -lh site/Data/Matrix/
@@ -89,4 +90,5 @@ jobs:
         run: |
           echo "Trigger: $GITHUB_EVENT_NAME"
           echo "UTC time: $(date -u '+%Y-%m-%d %H:%M:%S')"
-          echo "Matrix files: $(find site/Data/Matrix -name '*.json' | wc -l)"
+          echo "Daily kill files: $(find Data/KillData -maxdepth 1 -name 'kills.*.json' | wc -l)"
+          echo "Matrix files deployed: $(find site/Data/Matrix -name 'matrix.*.json' | wc -l)"

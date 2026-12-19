@@ -1,8 +1,9 @@
 
+import gc
 import json
+import sqlite3
 
 from pathlib import Path
-from collections import defaultdict
 
 from scripts.item_names import normalize_weapon
 from scripts.item_images import get_item_image
@@ -14,7 +15,7 @@ from scripts.item_images import get_item_image
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 
-KILLDATA_FILE = BASE_DIR / "Data" / "KillData" / "kills.json"
+KILLDATA_DIR = BASE_DIR / "Data" / "KillData"
 MATRIX_DIR = BASE_DIR / "Data" / "Matrix"
 
 SERVERS = ["eu", "na", "asia"]
@@ -39,25 +40,50 @@ GEAR_SLOTS = [
 
 
 # --------------------------------------------------
-# JSON
+# JSON HELPERS
 # --------------------------------------------------
 
-def load_kill_database():
+def get_daily_files():
 
-    if not KILLDATA_FILE.exists():
+    if not KILLDATA_DIR.exists():
         raise FileNotFoundError(
-            f"Kill database not found: {KILLDATA_FILE}"
+            f"Kill database directory not found: {KILLDATA_DIR}"
         )
 
-    print("[MATRIX] Loading kill database...")
+    files = sorted(KILLDATA_DIR.glob("kills.*.json"))
 
-    with open(KILLDATA_FILE, "r", encoding="utf-8") as file:
+    if not files:
+        raise FileNotFoundError(
+            f"No daily kill files found in: {KILLDATA_DIR}"
+        )
+
+    return files
+
+
+def load_daily_database(file_path):
+
+    with open(file_path, "r", encoding="utf-8") as file:
         data = json.load(file)
 
     if not isinstance(data, dict):
-        raise ValueError("Invalid kill database structure.")
+        raise ValueError(
+            f"Invalid database structure: {file_path.name}"
+        )
 
     return data
+
+
+def load_matrix(file_path):
+
+    with open(file_path, "r", encoding="utf-8") as file:
+        matrix = json.load(file)
+
+    if not isinstance(matrix, dict):
+        raise ValueError(
+            f"Invalid matrix structure: {file_path.name}"
+        )
+
+    return matrix
 
 
 def save_matrix(matrix, file_path):
@@ -73,6 +99,7 @@ def save_matrix(matrix, file_path):
         )
 
     temp_path.replace(file_path)
+
 
 # --------------------------------------------------
 # ITEM HELPERS
@@ -127,6 +154,60 @@ def create_matrix(server, fight_type, min_ip, max_ip_diff):
     }
 
 
+def get_matrix_filename(server, fight_type, min_ip, max_ip_diff):
+
+    return (
+        f"matrix.{server}.{fight_type}."
+        f"min{min_ip}.diff{max_ip_diff}.json"
+    )
+
+
+def initialize_all_matrices():
+
+    print("\n[MATRIX] Initializing 300 empty matrix files...")
+
+    generated = 0
+
+    for server in SERVERS + ["all"]:
+
+        for fight_type in FIGHT_TYPES:
+
+            for min_ip in MIN_IP_VALUES:
+
+                for max_ip_diff in MAX_IP_DIFF_VALUES:
+
+                    matrix = create_matrix(
+                        server,
+                        fight_type,
+                        min_ip,
+                        max_ip_diff
+                    )
+
+                    filename = get_matrix_filename(
+                        server,
+                        fight_type,
+                        min_ip,
+                        max_ip_diff
+                    )
+
+                    save_matrix(
+                        matrix,
+                        MATRIX_DIR / filename
+                    )
+
+                    generated += 1
+
+        print(f"[MATRIX] Initialized {server.upper()} matrices.")
+
+    print(f"[MATRIX] Initialized {generated} matrices.")
+
+    return generated
+
+
+# --------------------------------------------------
+# WEAPON AND MATCHUP STRUCTURE
+# --------------------------------------------------
+
 def ensure_weapon(matrix, weapon_name, weapon_id):
 
     weapons = matrix["weapons"]
@@ -136,7 +217,7 @@ def ensure_weapon(matrix, weapon_name, weapon_id):
         weapons[weapon_name] = {
             "name": weapon_name,
             "image": get_weapon_image_url(weapon_id),
-             "overall": {
+            "overall": {
                 "wins": 0,
                 "losses": 0,
                 "fights": 0,
@@ -269,10 +350,8 @@ def process_kill(matrix, kill):
         victim_id
     )
 
-    # Count weapon appearances (both players)
     killer_weapon["overall"]["picks"] += 1
     victim_weapon["overall"]["picks"] += 1
-
 
     # --------------------------------------------------
     # MIRROR MATCHUP
@@ -313,6 +392,7 @@ def process_kill(matrix, kill):
 
     killer_matchup["wins"] += 1
     killer_matchup["fights"] += 1
+
     killer_weapon["overall"]["wins"] += 1
     killer_weapon["overall"]["fights"] += 1
 
@@ -338,6 +418,7 @@ def process_kill(matrix, kill):
 
     victim_matchup["losses"] += 1
     victim_matchup["fights"] += 1
+
     victim_weapon["overall"]["losses"] += 1
     victim_weapon["overall"]["fights"] += 1
 
@@ -353,16 +434,302 @@ def process_kill(matrix, kill):
 
 
 # --------------------------------------------------
+# IP FILTER
+# --------------------------------------------------
+
+def passes_ip_filter(kill, min_ip, max_ip_diff):
+
+    killer = kill.get("killer", {})
+    victim = kill.get("victim", {})
+
+    if not isinstance(killer, dict) or not isinstance(victim, dict):
+        return False
+
+    try:
+        killer_ip = float(killer.get("ip"))
+        victim_ip = float(victim.get("ip"))
+    except (TypeError, ValueError):
+        return False
+
+    if killer_ip < min_ip or victim_ip < min_ip:
+        return False
+
+    if max_ip_diff > 0:
+
+        difference = abs(killer_ip - victim_ip)
+
+        if difference > max_ip_diff:
+            return False
+
+    return True
+
+
+# --------------------------------------------------
+# SQLITE DUPLICATE TRACKING
+# --------------------------------------------------
+
+def create_duplicate_database():
+
+    database_path = MATRIX_DIR / ".matrix_builder_seen_ids.sqlite3"
+
+    if database_path.exists():
+        database_path.unlink()
+
+    connection = sqlite3.connect(database_path)
+
+    connection.execute("""
+        CREATE TABLE seen_events (
+            server TEXT NOT NULL,
+            event_id TEXT NOT NULL,
+            PRIMARY KEY (server, event_id)
+        )
+    """)
+
+    connection.commit()
+
+    return connection, database_path
+
+
+def is_new_event(connection, server, event_id):
+
+    if event_id is None:
+        return True
+
+    cursor = connection.execute(
+        """
+        INSERT OR IGNORE INTO seen_events (server, event_id)
+        VALUES (?, ?)
+        """,
+        (server, str(event_id))
+    )
+
+    return cursor.rowcount == 1
+
+
+# --------------------------------------------------
+# PREPARE DAILY KILLS
+# --------------------------------------------------
+
+def prepare_daily_kills(daily_database, connection, file_name):
+
+    daily_kills = {
+        server: {
+            fight_type: []
+            for fight_type in FIGHT_TYPES
+        }
+        for server in SERVERS
+    }
+
+    loaded = 0
+    duplicates = 0
+
+    print(f"\n[MATRIX] Reading kills from {file_name}...")
+
+    for server in SERVERS:
+
+        server_data = daily_database.get(server, {})
+
+        if not isinstance(server_data, dict):
+            continue
+
+        for fight_type in FIGHT_TYPES:
+
+            kills = server_data.get(fight_type, [])
+
+            if not isinstance(kills, list):
+                continue
+
+            print(
+                f"[MATRIX] {server.upper()} {fight_type}: "
+                f"{len(kills)} stored kills"
+            )
+
+            for kill in kills:
+
+                if not isinstance(kill, dict):
+                    continue
+
+                event_id = kill.get("eventID")
+
+                if not is_new_event(
+                    connection,
+                    server,
+                    event_id
+                ):
+                    duplicates += 1
+                    continue
+
+                daily_kills[server][fight_type].append(kill)
+                loaded += 1
+
+    connection.commit()
+
+    print(
+        f"[MATRIX] {file_name}: "
+        f"{loaded} unique kills, "
+        f"{duplicates} duplicates skipped."
+    )
+
+    return daily_kills, loaded, duplicates
+
+
+# --------------------------------------------------
+# GET KILLS FOR A MATRIX
+# --------------------------------------------------
+
+def get_kills_for_matrix(daily_kills, server, fight_type):
+
+    if server != "all":
+
+        return daily_kills[server][fight_type]
+
+    # Combined 1vs1 and 2vs2 matrices contain
+    # the corresponding fight type from every server.
+
+    if fight_type in ("1vs1", "2vs2"):
+
+        combined = []
+
+        for current_server in SERVERS:
+
+            combined.extend(
+                daily_kills[current_server][fight_type]
+            )
+
+        return combined
+
+    # Combined "all/others" contains every fight type
+    # from every server.
+
+    combined = []
+
+    for current_server in SERVERS:
+
+        for current_fight_type in FIGHT_TYPES:
+
+            combined.extend(
+                daily_kills[current_server][current_fight_type]
+            )
+
+    return combined
+
+
+# --------------------------------------------------
+# UPDATE ONE MATRIX WITH ONE DAILY FILE
+# --------------------------------------------------
+
+def update_matrix_for_daily_file(
+    daily_kills,
+    server,
+    fight_type,
+    min_ip,
+    max_ip_diff
+):
+
+    filename = get_matrix_filename(
+        server,
+        fight_type,
+        min_ip,
+        max_ip_diff
+    )
+
+    file_path = MATRIX_DIR / filename
+
+    # Only one matrix is loaded into memory here.
+    matrix = load_matrix(file_path)
+
+    kills = get_kills_for_matrix(
+        daily_kills,
+        server,
+        fight_type
+    )
+
+    processed = 0
+
+    for kill in kills:
+
+        if not passes_ip_filter(
+            kill,
+            min_ip,
+            max_ip_diff
+        ):
+            continue
+
+        if process_kill(matrix, kill):
+            processed += 1
+
+    # Save the updated matrix immediately.
+    save_matrix(matrix, file_path)
+
+    # Release the matrix before loading the next one.
+    del matrix
+
+    return processed
+
+
+# --------------------------------------------------
+# PROCESS ALL MATRICES FOR ONE DAILY FILE
+# --------------------------------------------------
+
+def process_daily_file(daily_kills, file_name):
+
+    print("\n" + "-" * 60)
+    print(f"[MATRIX] Updating matrices with {file_name}")
+    print("-" * 60)
+
+    updated = 0
+    processed = 0
+
+    total_matrices = (
+        len(SERVERS + ["all"])
+        * len(FIGHT_TYPES)
+        * len(MIN_IP_VALUES)
+        * len(MAX_IP_DIFF_VALUES)
+    )
+
+    current = 0
+
+    for server in SERVERS + ["all"]:
+
+        for fight_type in FIGHT_TYPES:
+
+            for min_ip in MIN_IP_VALUES:
+
+                for max_ip_diff in MAX_IP_DIFF_VALUES:
+
+                    current += 1
+
+                    matrix_processed = update_matrix_for_daily_file(
+                        daily_kills,
+                        server,
+                        fight_type,
+                        min_ip,
+                        max_ip_diff
+                    )
+
+                    processed += matrix_processed
+                    updated += 1
+
+        print(
+            f"[MATRIX] Updated {server.upper()} matrices."
+        )
+
+    print(
+        f"[MATRIX] {file_name}: "
+        f"{updated}/{total_matrices} matrices updated, "
+        f"{processed} kill records processed across matrices."
+    )
+
+    return updated, processed
+
+
+# --------------------------------------------------
 # FINALIZE MATRIX
 # --------------------------------------------------
 
 def finalize_matrix(matrix):
 
     for weapon in matrix["weapons"].values():
-
-        # --------------------------------------------------
-        # OVERALL WINRATE
-        # --------------------------------------------------
 
         overall = weapon["overall"]
 
@@ -373,10 +740,6 @@ def finalize_matrix(matrix):
                 2
             )
 
-        # --------------------------------------------------
-        # OVERALL PICKRATE
-        # --------------------------------------------------
-
         total_player_appearances = matrix["totalKills"] * 2
 
         if total_player_appearances > 0:
@@ -386,11 +749,8 @@ def finalize_matrix(matrix):
                 2
             )
 
+        # Picks are only needed while accumulating data.
         del overall["picks"]
-
-        # --------------------------------------------------
-        # INDIVIDUAL MATCHUPS
-        # --------------------------------------------------
 
         for matchup in weapon["matchups"].values():
 
@@ -425,238 +785,57 @@ def finalize_matrix(matrix):
 
     return matrix
 
-# --------------------------------------------------
-# FILTER
-# --------------------------------------------------
-
-def passes_ip_filter(kill, min_ip, max_ip_diff):
-
-    killer = kill.get("killer", {})
-    victim = kill.get("victim", {})
-
-    try:
-        killer_ip = float(killer.get("ip"))
-        victim_ip = float(victim.get("ip"))
-    except (TypeError, ValueError):
-        return False
-
-    # Both players must meet the minimum IP.
-    if killer_ip < min_ip or victim_ip < min_ip:
-        return False
-
-    # 0 means no maximum IP difference.
-    if max_ip_diff > 0:
-
-        difference = abs(killer_ip - victim_ip)
-
-        if difference > max_ip_diff:
-            return False
-
-    return True
-
 
 # --------------------------------------------------
-# MATRIX GENERATION
+# FINALIZE AND SAVE ALL MATRICES
 # --------------------------------------------------
 
-def get_matrix_filename(server, fight_type, min_ip, max_ip_diff):
+def finalize_all_matrices():
 
-    return (
-        f"matrix.{server}.{fight_type}."
-        f"min{min_ip}.diff{max_ip_diff}.json"
-    )
+    print("\n" + "=" * 60)
+    print("[MATRIX] FINALIZING ALL MATRICES")
+    print("=" * 60)
 
+    finalized = 0
 
-def build_server_matrices(server, database):
+    for server in SERVERS + ["all"]:
 
-    print(f"\n[MATRIX] Processing {server.upper()}...")
-
-    server_data = database.get(server, {})
-
-    if not isinstance(server_data, dict):
-        print(f"[MATRIX] No data for {server.upper()}.")
-        return 0
-
-    generated = 0
-
-    for fight_type in FIGHT_TYPES:
-
-        kills = server_data.get(fight_type, [])
-
-        if not isinstance(kills, list):
-            print(
-                f"[MATRIX] Invalid data: "
-                f"{server.upper()} / {fight_type}"
-            )
-            continue
-
-        print(
-            f"[MATRIX] {server.upper()} {fight_type}: "
-            f"{len(kills)} stored kills"
-        )
-
-        # Create all 25 matrices for this fight type.
-        matrices = {}
-
-        for min_ip in MIN_IP_VALUES:
-
-            for max_ip_diff in MAX_IP_DIFF_VALUES:
-
-                matrices[(min_ip, max_ip_diff)] = create_matrix(
-                    server,
-                    fight_type,
-                    min_ip,
-                    max_ip_diff
-                )
-
-        # Process every kill once and distribute it
-        # to all matching filter combinations.
-        for kill in kills:
+        for fight_type in FIGHT_TYPES:
 
             for min_ip in MIN_IP_VALUES:
 
                 for max_ip_diff in MAX_IP_DIFF_VALUES:
 
-                    if not passes_ip_filter(
-                        kill,
+                    filename = get_matrix_filename(
+                        server,
+                        fight_type,
                         min_ip,
                         max_ip_diff
-                    ):
-                        continue
-
-                    matrix = matrices[(min_ip, max_ip_diff)]
-
-                    process_kill(
-                        matrix,
-                        kill
                     )
 
-        # Finalize and save all 25 matrices.
-        for (min_ip, max_ip_diff), matrix in matrices.items():
+                    file_path = MATRIX_DIR / filename
 
-            finalize_matrix(matrix)
+                    # Load one matrix.
+                    matrix = load_matrix(file_path)
 
-            filename = get_matrix_filename(
-                server,
-                fight_type,
-                min_ip,
-                max_ip_diff
-            )
+                    # Calculate final statistics.
+                    finalize_matrix(matrix)
 
-            save_matrix(
-                matrix,
-                MATRIX_DIR / filename
-            )
+                    # Save finalized matrix.
+                    save_matrix(matrix, file_path)
 
-            generated += 1
+                    # Release it before continuing.
+                    del matrix
 
-    return generated
-
-
-
-# --------------------------------------------------
-# BUILD COMBINED SERVER MATRICES
-# --------------------------------------------------
-
-def build_combined_matrices(database):
-
-    print("\n[MATRIX] Processing ALL SERVERS...")
-
-    generated = 0
-
-    # Combine kills from EU, NA and ASIA.
-    combined_data = {}
-
-    for fight_type in FIGHT_TYPES:
-
-        combined_data[fight_type] = []
-
-        for server in SERVERS:
-
-            server_data = database.get(server, {})
-
-            if not isinstance(server_data, dict):
-                continue
-
-            kills = server_data.get(fight_type, [])
-
-            if isinstance(kills, list):
-                combined_data[fight_type].extend(kills)
-
-    # Create the three combined fight types.
-    combined_fight_types = {
-        "1vs1": combined_data["1vs1"],
-        "2vs2": combined_data["2vs2"],
-        "others": (
-            combined_data["1vs1"]
-            + combined_data["2vs2"]
-            + combined_data["others"]
-        )
-    }
-
-    for fight_type, kills in combined_fight_types.items():
+                    finalized += 1
 
         print(
-            f"[MATRIX] ALL SERVERS {fight_type}: "
-            f"{len(kills)} stored kills"
+            f"[MATRIX] Finalized {server.upper()} matrices."
         )
 
-        matrices = {}
+    print(f"[MATRIX] Finalized {finalized} matrices.")
 
-        # Create all 25 IP filter combinations.
-        for min_ip in MIN_IP_VALUES:
-
-            for max_ip_diff in MAX_IP_DIFF_VALUES:
-
-                matrices[(min_ip, max_ip_diff)] = create_matrix(
-                    "all",
-                    fight_type,
-                    min_ip,
-                    max_ip_diff
-                )
-
-        # Distribute kills into matching matrices.
-        for kill in kills:
-
-            for min_ip in MIN_IP_VALUES:
-
-                for max_ip_diff in MAX_IP_DIFF_VALUES:
-
-                    if not passes_ip_filter(
-                        kill,
-                        min_ip,
-                        max_ip_diff
-                    ):
-                        continue
-
-                    matrix = matrices[(min_ip, max_ip_diff)]
-
-                    process_kill(matrix, kill)
-
-        # Finalize and save.
-        for (min_ip, max_ip_diff), matrix in matrices.items():
-
-            finalize_matrix(matrix)
-
-            filename = get_matrix_filename(
-                "all",
-                fight_type,
-                min_ip,
-                max_ip_diff
-            )
-
-            save_matrix(
-                matrix,
-                MATRIX_DIR / filename
-            )
-
-            generated += 1
-
-    print(
-        f"[MATRIX] Generated {generated} combined matrices."
-    )
-
-    return generated
+    return finalized
 
 
 # --------------------------------------------------
@@ -665,34 +844,136 @@ def build_combined_matrices(database):
 
 def build_all_matrices():
 
+    clean_matrix_directory()
+
     MATRIX_DIR.mkdir(parents=True, exist_ok=True)
 
     print("=" * 60)
     print("              ALBION MATRIX BUILDER")
     print("=" * 60)
 
-    database = load_kill_database()
+    files = get_daily_files()
 
-    total_generated = 0
+    print(f"\n[MATRIX] Found {len(files)} daily files.")
+    print(f"[MATRIX] Input directory: {KILLDATA_DIR}")
+    print(f"[MATRIX] Output directory: {MATRIX_DIR}")
 
-    # Individual server matrices
-    for server in SERVERS:
+    # --------------------------------------------------
+    # INITIALIZE OUTPUT FILES
+    # --------------------------------------------------
 
-        total_generated += build_server_matrices(
-            server,
-            database
-        )
+    initialize_all_matrices()
 
-    # Combined EU + NA + ASIA matrices
-    total_generated += build_combined_matrices(database)
+    # --------------------------------------------------
+    # INITIALIZE DISK-BASED DUPLICATE TRACKING
+    # --------------------------------------------------
+
+    connection, duplicate_database_path = (
+        create_duplicate_database()
+    )
+
+    total_loaded = 0
+    total_duplicates = 0
+    total_matrix_updates = 0
+    total_processed = 0
+
+    try:
+
+        # --------------------------------------------------
+        # PROCESS DAILY FILES ONE BY ONE
+        # --------------------------------------------------
+
+        for index, file_path in enumerate(files, start=1):
+
+            print("\n" + "=" * 60)
+            print(
+                f"[MATRIX] DAILY FILE {index}/{len(files)}"
+            )
+            print(f"[MATRIX] {file_path.name}")
+            print("=" * 60)
+
+            # Load only one daily kill database.
+            daily_database = load_daily_database(file_path)
+
+            # Remove duplicate event IDs across all daily files.
+            daily_kills, loaded, duplicates = prepare_daily_kills(
+                daily_database,
+                connection,
+                file_path.name
+            )
+
+            total_loaded += loaded
+            total_duplicates += duplicates
+
+            # The original JSON database is no longer needed.
+            del daily_database
+            gc.collect()
+
+            # Update each matrix individually on disk.
+            updated, processed = process_daily_file(
+                daily_kills,
+                file_path.name
+            )
+
+            total_matrix_updates += updated
+            total_processed += processed
+
+            # Release the daily kill data.
+            del daily_kills
+            gc.collect()
+
+            print(
+                f"[MATRIX] Released daily data for "
+                f"{file_path.name}."
+            )
+
+    finally:
+
+        connection.close()
+
+        if duplicate_database_path.exists():
+            duplicate_database_path.unlink()
+
+    # --------------------------------------------------
+    # FINALIZE ALL MATRICES
+    # --------------------------------------------------
+
+    total_finalized = finalize_all_matrices()
+
+    # --------------------------------------------------
+    # SUMMARY
+    # --------------------------------------------------
 
     print("\n" + "=" * 60)
-    print(f"[MATRIX] Generated {total_generated} matrix files.")
-    print(f"[MATRIX] Output directory: {MATRIX_DIR}")
+    print("MATRIX GENERATION COMPLETED")
     print("=" * 60)
 
-    return total_generated
+    print(f"[MATRIX] Daily files processed: {len(files)}")
+    print(f"[MATRIX] Unique kills loaded: {total_loaded}")
+    print(f"[MATRIX] Duplicate kills skipped: {total_duplicates}")
+    print(f"[MATRIX] Matrix updates: {total_matrix_updates}")
+    print(f"[MATRIX] Kill records processed across matrices: {total_processed}")
+    print(f"[MATRIX] Matrices finalized: {total_finalized}")
+    print(f"[MATRIX] Output directory: {MATRIX_DIR}")
 
+    print("=" * 60)
+
+    return total_finalized
+
+# --------------------------------------------------
+# CLEAN MATRIX DIRECTORY
+# --------------------------------------------------
+def clean_matrix_directory():
+
+    MATRIX_DIR.mkdir(parents=True, exist_ok=True)
+
+    deleted = 0
+
+    for file_path in MATRIX_DIR.glob("matrix.*.json"):
+        file_path.unlink()
+        deleted += 1
+
+    print(f"[MATRIX] Removed {deleted} existing matrix files.")
 
 # --------------------------------------------------
 # ENTRY POINT
@@ -700,4 +981,3 @@ def build_all_matrices():
 
 if __name__ == "__main__":
     build_all_matrices()
-
