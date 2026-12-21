@@ -38,6 +38,11 @@ GEAR_SLOTS = [
     "Food"
 ]
 
+# Weapons excluded from all matrices.
+EXCLUDED_WEAPONS = [
+    "Siege Hammer"
+]
+
 
 # --------------------------------------------------
 # JSON HELPERS
@@ -356,16 +361,26 @@ def process_kill(matrix, kill):
     if not killer_id or not victim_id:
         return False
 
-    try:
-        killer_ip = float(killer_ip)
-        victim_ip = float(victim_ip)
-    except (TypeError, ValueError):
-        return False
-
     killer_name = get_weapon_name(killer_id)
     victim_name = get_weapon_name(victim_id)
 
     if not killer_name or not victim_name:
+        return False
+
+    # --------------------------------------------------
+    # EXCLUDED WEAPONS
+    # --------------------------------------------------
+
+    if killer_name in EXCLUDED_WEAPONS:
+        return False
+
+    if victim_name in EXCLUDED_WEAPONS:
+        return False
+
+    try:
+        killer_ip = float(killer_ip)
+        victim_ip = float(victim_ip)
+    except (TypeError, ValueError):
         return False
 
     killer_weapon = ensure_weapon(
