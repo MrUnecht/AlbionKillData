@@ -26,14 +26,14 @@ MIN_IP_VALUES = [1200, 1300, 1400, 1500, 1600]
 
 MAX_IP_DIFF_VALUES = [0, 100, 200, 300, 400]
 
+# MainHand is deliberately excluded.
+# Bag and Mount are not used by the dashboard and are excluded.
 GEAR_SLOTS = [
     "Head",
     "Armor",
     "Shoes",
     "OffHand",
     "Cape",
-    "Bag",
-    "Mount",
     "Potion",
     "Food"
 ]
@@ -121,14 +121,6 @@ def get_gear_name(item_id):
     return normalize_weapon(item_id)
 
 
-def get_weapon_image_url(item_id):
-
-    if not item_id:
-        return None
-
-    return get_item_image(item_id)
-
-
 def get_gear_image_url(item_id):
 
     if not item_id:
@@ -150,7 +142,8 @@ def create_matrix(server, fight_type, min_ip, max_ip_diff):
         "maxIPDiff": max_ip_diff,
         "totalKills": 0,
         "totalWeapons": 0,
-        "weapons": {}
+        "weapons": {},
+        "gearImages": {}
     }
 
 
@@ -164,7 +157,7 @@ def get_matrix_filename(server, fight_type, min_ip, max_ip_diff):
 
 def initialize_all_matrices():
 
-    print("\n[MATRIX] Initializing 300 empty matrix files...")
+    print("\n[MATRIX] Initializing empty matrix files...")
 
     generated = 0
 
@@ -208,7 +201,7 @@ def initialize_all_matrices():
 # WEAPON AND MATCHUP STRUCTURE
 # --------------------------------------------------
 
-def ensure_weapon(matrix, weapon_name, weapon_id):
+def ensure_weapon(matrix, weapon_name):
 
     weapons = matrix["weapons"]
 
@@ -216,7 +209,6 @@ def ensure_weapon(matrix, weapon_name, weapon_id):
 
         weapons[weapon_name] = {
             "name": weapon_name,
-            "image": get_weapon_image_url(weapon_id),
             "overall": {
                 "wins": 0,
                 "losses": 0,
@@ -229,6 +221,32 @@ def ensure_weapon(matrix, weapon_name, weapon_id):
         }
 
     return weapons[weapon_name]
+
+
+def ensure_weapon_image(matrix, weapon_name, weapon_id):
+
+    """
+    Store weapon images centrally at:
+
+        matrix["gearImages"]["MainHand"][weapon_name]
+
+    Weapon usage is already identified by the parent weapon key,
+    so MainHand is not stored inside matchup gearUses.
+    """
+
+    if not weapon_name or not weapon_id:
+        return
+
+    root_gear_images = matrix.setdefault("gearImages", {})
+
+    mainhand_images = root_gear_images.setdefault("MainHand", {})
+
+    if weapon_name not in mainhand_images:
+
+        image_url = get_gear_image_url(weapon_id)
+
+        if image_url:
+            mainhand_images[weapon_name] = image_url
 
 
 def ensure_matchup(weapon, opponent_name):
@@ -263,8 +281,18 @@ def ensure_matchup(weapon, opponent_name):
 
 def add_gear_usage(matchup, gear):
 
+    """
+    Add gear usage for the seven displayed equipment slots.
+
+    MainHand is excluded because the parent weapon key already
+    identifies the player's weapon.
+
+    Bag and Mount are excluded because they are not displayed
+    in the dashboard.
+    """
+
     if not isinstance(gear, dict):
-        return
+        gear = {}
 
     for slot in GEAR_SLOTS:
 
@@ -278,12 +306,14 @@ def add_gear_usage(matchup, gear):
         if not item_name:
             continue
 
+        # Count item usage.
         slot_uses = matchup["gearUses"].setdefault(slot, {})
 
         slot_uses[item_name] = (
             slot_uses.get(item_name, 0) + 1
         )
 
+        # Store image temporarily until top-three selection.
         slot_images = matchup["gearImages"].setdefault(slot, {})
 
         if item_name not in slot_images:
@@ -340,16 +370,31 @@ def process_kill(matrix, kill):
 
     killer_weapon = ensure_weapon(
         matrix,
+        killer_name
+    )
+
+    victim_weapon = ensure_weapon(
+        matrix,
+        victim_name
+    )
+
+    # --------------------------------------------------
+    # CENTRAL WEAPON IMAGES
+    # --------------------------------------------------
+
+    ensure_weapon_image(
+        matrix,
         killer_name,
         killer_id
     )
 
-    victim_weapon = ensure_weapon(
+    ensure_weapon_image(
         matrix,
         victim_name,
         victim_id
     )
 
+    # Every player appearance counts as one pick.
     killer_weapon["overall"]["picks"] += 1
     victim_weapon["overall"]["picks"] += 1
 
@@ -426,6 +471,11 @@ def process_kill(matrix, kill):
         victim_matchup,
         victim_ip,
         killer_ip
+    )
+
+    add_gear_usage(
+        victim_matchup,
+        victim.get("gear", {})
     )
 
     matrix["totalKills"] += 1
@@ -579,39 +629,28 @@ def prepare_daily_kills(daily_database, connection, file_name):
 
 def get_kills_for_matrix(daily_kills, server, fight_type):
 
+    """
+    Yield kills for one matrix without creating additional combined lists.
+
+    Only the current daily kill file is held in memory. For combined matrices,
+    kills are streamed from the existing per-server/per-fight-type lists.
+    """
+
     if server != "all":
+        yield from daily_kills[server][fight_type]
+        return
 
-        return daily_kills[server][fight_type]
-
-    # Combined 1vs1 and 2vs2 matrices contain
-    # the corresponding fight type from every server.
-
-    if fight_type in ("1vs1", "2vs2"):
-
-        combined = []
-
-        for current_server in SERVERS:
-
-            combined.extend(
-                daily_kills[current_server][fight_type]
-            )
-
-        return combined
-
-    # Combined "all/others" contains every fight type
+    # Combined 1vs1 and 2vs2 matrices contain the corresponding fight type
     # from every server.
+    if fight_type in ("1vs1", "2vs2"):
+        for current_server in SERVERS:
+            yield from daily_kills[current_server][fight_type]
+        return
 
-    combined = []
-
+    # Combined "all/others" contains every fight type from every server.
     for current_server in SERVERS:
-
         for current_fight_type in FIGHT_TYPES:
-
-            combined.extend(
-                daily_kills[current_server][current_fight_type]
-            )
-
-    return combined
+            yield from daily_kills[current_server][current_fight_type]
 
 
 # --------------------------------------------------
@@ -729,12 +768,16 @@ def process_daily_file(daily_kills, file_name):
 
 def finalize_matrix(matrix):
 
+    # All images are collected at matrix root level.
+    # MainHand contains weapon images.
+    # Other slots contain images for retained top-three gear items.
+    root_gear_images = matrix.setdefault("gearImages", {})
+
     for weapon in matrix["weapons"].values():
 
         overall = weapon["overall"]
 
         if overall["fights"] > 0:
-
             overall["winrate"] = round(
                 overall["wins"] / overall["fights"] * 100,
                 2
@@ -743,21 +786,19 @@ def finalize_matrix(matrix):
         total_player_appearances = matrix["totalKills"] * 2
 
         if total_player_appearances > 0:
-
             overall["pickrate"] = round(
                 overall["picks"] / total_player_appearances * 100,
                 2
             )
 
         # Picks are only needed while accumulating data.
-        del overall["picks"]
+        overall.pop("picks", None)
 
         for matchup in weapon["matchups"].values():
 
             fights = matchup["fights"]
 
             if fights > 0:
-
                 matchup["winrate"] = round(
                     matchup["wins"] / fights * 100,
                     2
@@ -766,7 +807,6 @@ def finalize_matrix(matrix):
             samples = matchup["ipSamples"]
 
             if samples > 0:
-
                 matchup["killerAvgIP"] = round(
                     matchup["killerIPTotal"] / samples,
                     2
@@ -777,9 +817,65 @@ def finalize_matrix(matrix):
                     2
                 )
 
-            del matchup["killerIPTotal"]
-            del matchup["victimIPTotal"]
-            del matchup["ipSamples"]
+            matchup.pop("killerIPTotal", None)
+            matchup.pop("victimIPTotal", None)
+            matchup.pop("ipSamples", None)
+
+            # Keep only the three most-used items per gear slot.
+            # Sorting by item name makes ties deterministic.
+            gear_uses = matchup.get("gearUses", {})
+            matchup_images = matchup.pop("gearImages", {})
+
+            # Safety cleanup for old or unexpected data.
+            gear_uses.pop("MainHand", None)
+            gear_uses.pop("Bag", None)
+            gear_uses.pop("Mount", None)
+
+            matchup_images.pop("MainHand", None)
+            matchup_images.pop("Bag", None)
+            matchup_images.pop("Mount", None)
+
+            for slot, slot_uses in list(gear_uses.items()):
+
+                if slot not in GEAR_SLOTS:
+                    gear_uses.pop(slot, None)
+                    continue
+
+                if not isinstance(slot_uses, dict):
+                    gear_uses.pop(slot, None)
+                    continue
+
+                top_items = sorted(
+                    slot_uses.items(),
+                    key=lambda item: (-item[1], item[0])
+                )[:3]
+
+                if not top_items:
+                    gear_uses.pop(slot, None)
+                    continue
+
+                gear_uses[slot] = dict(top_items)
+
+                # Copy only images belonging to retained top-three items.
+                slot_images = matchup_images.get(slot, {})
+
+                if not isinstance(slot_images, dict):
+                    continue
+
+                root_slot_images = root_gear_images.setdefault(slot, {})
+
+                for item_name, _uses in top_items:
+
+                    image_url = slot_images.get(item_name)
+
+                    if image_url and item_name not in root_slot_images:
+                        root_slot_images[item_name] = image_url
+
+    # Remove empty image slots so the root key contains only useful images.
+    for slot in list(root_gear_images):
+
+        if not root_gear_images[slot]:
+            del root_gear_images[slot]
 
     matrix["totalWeapons"] = len(matrix["weapons"])
 
@@ -818,7 +914,7 @@ def finalize_all_matrices():
                     # Load one matrix.
                     matrix = load_matrix(file_path)
 
-                    # Calculate final statistics.
+                    # Calculate final statistics and collect images.
                     finalize_matrix(matrix)
 
                     # Save finalized matrix.
@@ -960,9 +1056,11 @@ def build_all_matrices():
 
     return total_finalized
 
+
 # --------------------------------------------------
 # CLEAN MATRIX DIRECTORY
 # --------------------------------------------------
+
 def clean_matrix_directory():
 
     MATRIX_DIR.mkdir(parents=True, exist_ok=True)
@@ -974,6 +1072,7 @@ def clean_matrix_directory():
         deleted += 1
 
     print(f"[MATRIX] Removed {deleted} existing matrix files.")
+
 
 # --------------------------------------------------
 # ENTRY POINT

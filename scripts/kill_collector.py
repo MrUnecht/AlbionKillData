@@ -277,9 +277,13 @@ def is_valid_kill(event):
     return True
 
 
+
 # --------------------------------------------------
 # TIMESTAMP
 # --------------------------------------------------
+
+import re
+
 
 def parse_event_date(value):
 
@@ -292,7 +296,8 @@ def parse_event_date(value):
 
             timestamp = float(value)
 
-            if timestamp > 10_000_000_000:
+            # Milliseconds -> seconds
+            if abs(timestamp) >= 10_000_000_000:
                 timestamp /= 1000
 
             return datetime.fromtimestamp(
@@ -307,24 +312,29 @@ def parse_event_date(value):
             if not value:
                 return None
 
+            # Handle Unix timestamps stored as strings
             try:
-
-                timestamp = float(value)
-
-                if timestamp > 10_000_000_000:
-                    timestamp /= 1000
-
-                return datetime.fromtimestamp(
-                    timestamp,
-                    tz=timezone.utc
-                ).date()
-
+                return parse_event_date(float(value))
             except ValueError:
                 pass
 
-            return datetime.fromisoformat(
-                value.replace("Z", "+00:00")
-            ).date()
+            # Handle ISO timestamps with nanosecond precision.
+            # Python datetime supports a maximum of 6 fractional digits.
+            value = re.sub(
+                r"(\.\d{6})\d+",
+                r"\1",
+                value
+            )
+
+            # Convert Z to an explicit UTC offset
+            value = value.replace("Z", "+00:00")
+
+            parsed = datetime.fromisoformat(value)
+
+            if parsed.tzinfo is None:
+                parsed = parsed.replace(tzinfo=timezone.utc)
+
+            return parsed.astimezone(timezone.utc).date()
 
     except (
         ValueError,
@@ -341,9 +351,9 @@ def get_event_timestamp(event):
 
     timestamp = get_value(
         event,
-        "timestamp",
         "TimeStamp",
-        "Timestamp"
+        "Timestamp",
+        "timestamp"
     )
 
     parsed_date = parse_event_date(timestamp)
@@ -352,6 +362,7 @@ def get_event_timestamp(event):
         return None
 
     return parsed_date.isoformat()
+
 
 
 # --------------------------------------------------

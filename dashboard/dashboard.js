@@ -39,6 +39,18 @@ function setStatus(message, isError = false) {
 }
 
 // --------------------------------------------------
+// IMAGE HELPERS
+// --------------------------------------------------
+
+function getWeaponImage(data, weapon) {
+    if (!data || !weapon || !weapon.name) {
+        return "";
+    }
+
+    return data.gearImages?.MainHand?.[weapon.name] || "";
+}
+
+// --------------------------------------------------
 // LOAD MATRIX
 // --------------------------------------------------
 
@@ -178,10 +190,12 @@ function renderMatrix(data) {
     // Column headers.
     for (const weapon of weapons) {
 
+        const weaponImage = getWeaponImage(data, weapon);
+
         html += `
             <th class="weapon-column" title="${escapeHtml(weapon.name)}">
                 <img
-                    src="${escapeHtml(weapon.image || "")}"
+                    src="${escapeHtml(weaponImage)}"
                     alt="${escapeHtml(weapon.name)}"
                     loading="lazy"
                 >
@@ -194,6 +208,8 @@ function renderMatrix(data) {
     // Matrix rows.
     for (const weapon of weapons) {
 
+        const weaponImage = getWeaponImage(data, weapon);
+
         html += "<tr>";
 
         html += `
@@ -201,7 +217,7 @@ function renderMatrix(data) {
                 <div class="weapon-label">
 
                     <img
-                        src="${escapeHtml(weapon.image || "")}"
+                        src="${escapeHtml(weaponImage)}"
                         alt=""
                         loading="lazy"
                     >
@@ -309,7 +325,6 @@ function renderMatrix(data) {
 // --------------------------------------------------
 // WEAPON TIER LIST
 // --------------------------------------------------
-
 
 function renderTierList(data) {
 
@@ -453,6 +468,8 @@ function renderTierList(data) {
 
             for (const weapon of tierWeapons) {
 
+                const weaponImage = getWeaponImage(data, weapon);
+
                 html += `
                     <div
                         class="tier-weapon"
@@ -460,7 +477,7 @@ function renderTierList(data) {
                     >
 
                         <img
-                            src="${escapeHtml(weapon.image || "")}"
+                            src="${escapeHtml(weaponImage)}"
                             alt="${escapeHtml(weapon.name)}"
                             loading="lazy"
                         >
@@ -496,8 +513,6 @@ function renderTierList(data) {
 
     container.innerHTML = html;
 }
-
-
 
 // --------------------------------------------------
 // DASHBOARD VIEW AND SORTING
@@ -540,12 +555,14 @@ function showMatchup(weaponName, opponentName) {
 
     const winrate = Number(matchup.winrate || 0);
 
+    const weaponImage = getWeaponImage(currentMatrix, weapon);
+
     const html = `
 
         <div class="matchup-title">
 
             <img
-                src="${escapeHtml(weapon.image || "")}"
+                src="${escapeHtml(weaponImage)}"
                 alt=""
             >
 
@@ -594,7 +611,7 @@ function showMatchup(weaponName, opponentName) {
 
             <h3>Commonly used equipment</h3>
 
-            ${renderGear(matchup)}
+            ${renderGear(matchup, currentMatrix.gearImages || {})}
 
         </div>
     `;
@@ -606,11 +623,12 @@ function showMatchup(weaponName, opponentName) {
 // GEAR
 // --------------------------------------------------
 
-function renderGear(matchup) {
+function renderGear(matchup, matrixGearImages = {}) {
 
     const gearUses = matchup.gearUses || {};
 
-    const gearImages = matchup.gearImages || {};
+    // All item images are stored once at the matrix root level.
+    const gearImages = matrixGearImages || {};
 
     const TOP_ITEMS = 3;
 
