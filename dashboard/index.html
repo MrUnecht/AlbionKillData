@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -21,7 +20,6 @@
     <!-- FILTERS -->
     <section class="panel">
         <div class="filters">
-
             <div class="filter">
                 <label for="server">Server</label>
                 <select id="server">
@@ -78,83 +76,68 @@
                     <option value="tierlist">Weapon Tier List</option>
                 </select>
             </div>
-
         </div>
 
-        <div id="status" class="status">
-            Loading matrix...
-        </div>
+        <div id="status" class="status">Loading matrix...</div>
     </section>
-
 
     <!-- STATISTICS -->
     <section class="stats">
-
         <div class="stat">
             <div class="stat-label">Total kills</div>
             <div class="stat-value" id="totalKills">-</div>
         </div>
-
         <div class="stat">
             <div class="stat-label">Weapons</div>
             <div class="stat-value" id="totalWeapons">-</div>
         </div>
-
         <div class="stat">
             <div class="stat-label">Server</div>
             <div class="stat-value" id="selectedServer">-</div>
         </div>
-
         <div class="stat">
             <div class="stat-label">Fight type</div>
             <div class="stat-value" id="selectedFightType">-</div>
         </div>
-
     </section>
 
     <!-- MATRIX VIEW -->
     <div class="content" id="matrixView">
-
         <section class="panel matrix-panel">
             <h2>Weapon Matchups</h2>
 
             <div class="matrix-scroll">
                 <table id="matrixTable">
                     <tbody>
-                        <tr>
-                            <td class="empty">Loading...</td>
-                        </tr>
+                        <tr><td class="empty">Loading...</td></tr>
                     </tbody>
                 </table>
             </div>
+
+            <!-- Selected weapon overview appears below the matrix -->
+            <section id="weaponOverview" class="weapon-overview" hidden>
+                <div id="weaponOverviewContent"></div>
+            </section>
         </section>
 
         <aside class="panel details">
             <h2>Matchup Details</h2>
-
             <div id="detailsContent" class="details-placeholder">
                 Select a matchup in the matrix to see its statistics
                 and commonly used equipment.
             </div>
         </aside>
-
     </div>
 
     <!-- TIER LIST VIEW -->
     <section class="tierlist-section" id="tierlistView" hidden>
-
         <div class="tierlist-header">
             <h2>Weapon Tier List</h2>
         </div>
-
         <div id="tierlist">
-            <p class="empty">
-                Load a matrix to generate the tier list.
-            </p>
+            <p class="empty">Load a matrix to generate the tier list.</p>
         </div>
-
     </section>
-
 
     <footer>
         Data automatically updated by GitHub Actions.

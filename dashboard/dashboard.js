@@ -1,16 +1,9 @@
-
 let currentMatrix = null;
 let currentMatrixOrder = "winrate";
 
 const SLOT_ORDER = [
-    "MainHand",
-    "OffHand",
-    "Head",
-    "Armor",
-    "Shoes",
-    "Cape",
-    "Potion",
-    "Food"
+    "MainHand", "OffHand", "Head", "Armor",
+    "Shoes", "Cape", "Potion", "Food"
 ];
 
 const TIER_ORDER = ["S", "A", "B", "C", "D", "E"];
@@ -23,17 +16,13 @@ function formatNumber(value) {
 
 function escapeHtml(value) {
     return String(value ?? "").replace(/[&<>"']/g, character => ({
-        "&": "&amp;",
-        "<": "&lt;",
-        ">": "&gt;",
-        '"': "&quot;",
-        "'": "&#039;"
+        "&": "&amp;", "<": "&lt;", ">": "&gt;",
+        '"': "&quot;", "'": "&#039;"
     })[character]);
 }
 
 function setStatus(message, isError = false) {
     const status = document.getElementById("status");
-
     status.textContent = message;
     status.classList.toggle("error", isError);
 }
@@ -43,10 +32,7 @@ function setStatus(message, isError = false) {
 // --------------------------------------------------
 
 function getWeaponImage(data, weapon) {
-    if (!data || !weapon || !weapon.name) {
-        return "";
-    }
-
+    if (!data || !weapon || !weapon.name) return "";
     return data.gearImages?.MainHand?.[weapon.name] || "";
 }
 
@@ -55,7 +41,6 @@ function getWeaponImage(data, weapon) {
 // --------------------------------------------------
 
 async function applyFilters() {
-
     const filters = {
         server: document.getElementById("server").value,
         fightType: document.getElementById("fightType").value,
@@ -67,15 +52,11 @@ async function applyFilters() {
         `matrix.${filters.server}.${filters.fightType}.` +
         `min${filters.minIP}.diff${filters.maxIPDiff}.json`;
 
-    // Relative URL is important for GitHub Pages project sites.
     const matrixUrl = `./Data/Matrix/${filename}`;
-
     setStatus(`Loading ${filename} ...`);
 
     try {
-        const response = await fetch(matrixUrl, {
-            cache: "no-store"
-        });
+        const response = await fetch(matrixUrl, { cache: "no-store" });
 
         if (!response.ok) {
             throw new Error(
@@ -94,6 +75,7 @@ async function applyFilters() {
         renderMatrix(result);
         renderStats(result);
         renderTierList(result);
+        hideWeaponOverview();
 
         document.getElementById("detailsContent").textContent =
             "Select a matchup in the matrix to see its statistics and equipment.";
@@ -106,7 +88,6 @@ async function applyFilters() {
             `Loaded ${String(result.server).toUpperCase()} / ` +
             `${result.fightSize} / ${result.minIP} minimum IP / ${diffText}.`
         );
-
     } catch (error) {
         currentMatrix = null;
 
@@ -119,14 +100,14 @@ async function applyFilters() {
         document.getElementById("detailsContent").textContent =
             "Matchup details are unavailable until a matrix has loaded.";
 
+        hideWeaponOverview();
+
         document.getElementById("totalKills").textContent = "-";
         document.getElementById("totalWeapons").textContent = "-";
         document.getElementById("selectedServer").textContent = "-";
         document.getElementById("selectedFightType").textContent = "-";
 
         setStatus(error.message, true);
-
-    } finally {
     }
 }
 
@@ -137,13 +118,10 @@ async function applyFilters() {
 function renderStats(data) {
     document.getElementById("totalKills").textContent =
         formatNumber(data.totalKills);
-
     document.getElementById("totalWeapons").textContent =
         formatNumber(data.totalWeapons);
-
     document.getElementById("selectedServer").textContent =
         String(data.server || "").toUpperCase();
-
     document.getElementById("selectedFightType").textContent =
         data.fightSize || "-";
 }
@@ -153,27 +131,15 @@ function renderStats(data) {
 // --------------------------------------------------
 
 function renderMatrix(data) {
+    const weapons = Object.values(data.weapons || {}).sort((a, b) => {
+        const scoreA = Number(a.overall?.[currentMatrixOrder] ?? -1);
+        const scoreB = Number(b.overall?.[currentMatrixOrder] ?? -1);
 
-    const weapons = Object.values(data.weapons || {})
-        .sort((a, b) => {
+        if (scoreB !== scoreA) return scoreB - scoreA;
 
-            const scoreA = Number(
-                a.overall?.[currentMatrixOrder] ?? -1
-            );
-
-            const scoreB = Number(
-                b.overall?.[currentMatrixOrder] ?? -1
-            );
-
-            // Highest selected metric first.
-            if (scoreB !== scoreA) {
-                return scoreB - scoreA;
-            }
-
-            // Secondary sorting by winrate.
-            return Number(b.overall?.winrate ?? -1) -
-                   Number(a.overall?.winrate ?? -1);
-        });
+        return Number(b.overall?.winrate ?? -1) -
+               Number(a.overall?.winrate ?? -1);
+    });
 
     const table = document.getElementById("matrixTable");
 
@@ -183,133 +149,79 @@ function renderMatrix(data) {
         return;
     }
 
-    let html = "<thead><tr>";
+    let html = "<thead><tr><th class=\"weapon-header\">Weapon</th>";
 
-    html += '<th class="weapon-header">Weapon</th>';
-
-    // Column headers.
     for (const weapon of weapons) {
-
         const weaponImage = getWeaponImage(data, weapon);
 
         html += `
             <th class="weapon-column" title="${escapeHtml(weapon.name)}">
-                <img
-                    src="${escapeHtml(weaponImage)}"
-                    alt="${escapeHtml(weapon.name)}"
-                    loading="lazy"
-                >
+                <img src="${escapeHtml(weaponImage)}"
+                     alt="${escapeHtml(weapon.name)}" loading="lazy">
             </th>
         `;
     }
 
     html += "</tr></thead><tbody>";
 
-    // Matrix rows.
     for (const weapon of weapons) {
-
         const weaponImage = getWeaponImage(data, weapon);
-
         html += "<tr>";
 
         html += `
             <td class="weapon-header">
                 <div class="weapon-label">
-
-                    <img
-                        src="${escapeHtml(weaponImage)}"
-                        alt=""
-                        loading="lazy"
-                    >
-
+                    <img src="${escapeHtml(weaponImage)}"
+                         alt="" loading="lazy">
                     <div class="weapon-info">
-
-                        <span class="weapon-name">
+                        <button class="weapon-name weapon-select"
+                                type="button"
+                                data-select-weapon="${escapeHtml(weapon.name)}"
+                                title="Show ${escapeHtml(weapon.name)} overview">
                             ${escapeHtml(weapon.name)}
-                        </span>
-
+                        </button>
                         <div class="weapon-overall-stats">
-
                             <span class="weapon-overall-winrate ${
                                 Number(weapon.overall?.winrate || 0) >= 50
-                                    ? "good"
-                                    : "bad"
+                                    ? "good" : "bad"
                             }">
-                                WR:
-                                ${Number(weapon.overall?.winrate || 0).toFixed(2)}%
+                                WR: ${Number(weapon.overall?.winrate || 0).toFixed(2)}%
                             </span>
-
                             <span class="weapon-overall-pickrate">
-                                - Usages:
-                                ${Number(weapon.overall?.pickrate || 0).toFixed(2)}%
+                                - Usages: ${Number(weapon.overall?.pickrate || 0).toFixed(2)}%
                             </span>
-
                         </div>
-
                     </div>
                 </div>
             </td>
         `;
 
-        // Matchup cells.
         for (const opponent of weapons) {
-
             if (weapon.name === opponent.name) {
-
-                const mirror =
-                    weapon.matchups?.[opponent.name]?.fights || 0;
-
-                html += `
-                    <td>
-                        <div class="mirror">
-                            ${formatNumber(mirror)}
-                        </div>
-                    </td>
-                `;
-
+                const mirror = weapon.matchups?.[opponent.name]?.fights || 0;
+                html += `<td><div class="mirror">${formatNumber(mirror)}</div></td>`;
                 continue;
             }
 
             const matchup = weapon.matchups?.[opponent.name];
 
             if (!matchup || Number(matchup.fights) === 0) {
-
-                html += `
-                    <td>
-                        <div class="empty">-</div>
-                    </td>
-                `;
-
+                html += `<td><div class="empty">-</div></td>`;
                 continue;
             }
 
             const winrate = Number(matchup.winrate || 0);
-
-            const colorClass = winrate >= 50
-                ? "good"
-                : "bad";
+            const colorClass = winrate >= 50 ? "good" : "bad";
 
             html += `
                 <td>
-
-                    <button
-                        class="matchup"
-                        type="button"
-                        data-weapon="${escapeHtml(weapon.name)}"
-                        data-opponent="${escapeHtml(opponent.name)}"
-                        title="${escapeHtml(weapon.name)} vs ${escapeHtml(opponent.name)}"
-                    >
-
-                        <span class="winrate ${colorClass}">
-                            ${winrate.toFixed(2)}%
-                        </span>
-
-                        <span class="fight-count">
-                            ${formatNumber(matchup.fights)} fights
-                        </span>
-
+                    <button class="matchup" type="button"
+                            data-weapon="${escapeHtml(weapon.name)}"
+                            data-opponent="${escapeHtml(opponent.name)}"
+                            title="${escapeHtml(weapon.name)} vs ${escapeHtml(opponent.name)}">
+                        <span class="winrate ${colorClass}">${winrate.toFixed(2)}%</span>
+                        <span class="fight-count">${formatNumber(matchup.fights)} fights</span>
                     </button>
-
                 </td>
             `;
         }
@@ -318,8 +230,180 @@ function renderMatrix(data) {
     }
 
     html += "</tbody>";
-
     table.innerHTML = html;
+}
+
+// --------------------------------------------------
+// WEAPON OVERVIEW
+// --------------------------------------------------
+
+function hideWeaponOverview() {
+    const section = document.getElementById("weaponOverview");
+    const content = document.getElementById("weaponOverviewContent");
+
+    if (section) section.hidden = true;
+    if (content) content.innerHTML = "";
+}
+
+function calculateWeaponOverview(weapon) {
+    const matchups = Object.entries(weapon.matchups || {});
+
+    let totalIP = 0;
+    let totalIPFights = 0;
+    const aggregatedGear = {};
+
+    for (const [, matchup] of matchups) {
+        const fights = Number(matchup.fights || 0);
+
+        if (fights <= 0) continue;
+
+        // killerAvgIP is the selected weapon's IP in this weapon's matchup row.
+        // Weight each matchup average by its fight count. Mirror matchups are
+        // included here because the selected weapon is still the killer side.
+        const killerAvgIP = Number(matchup.killerAvgIP);
+
+        if (Number.isFinite(killerAvgIP)) {
+            totalIP += killerAvgIP * fights;
+            totalIPFights += fights;
+        }
+
+        // gearUses also describes the selected weapon's killer-side equipment.
+        // Sum the item counts across all matchups, including mirror matchups.
+        const gearUses = matchup.gearUses || {};
+
+        for (const [slot, items] of Object.entries(gearUses)) {
+            if (!aggregatedGear[slot]) aggregatedGear[slot] = {};
+
+            for (const [itemName, countValue] of Object.entries(items || {})) {
+                const count = Number(countValue || 0);
+                aggregatedGear[slot][itemName] =
+                    (aggregatedGear[slot][itemName] || 0) + count;
+            }
+        }
+    }
+
+    const strongest = matchups
+        .filter(([opponentName, matchup]) =>
+            opponentName !== weapon.name &&
+            Number(matchup.fights || 0) > 0 &&
+            Number(matchup.winrate) > 50
+        )
+        .sort((a, b) => Number(b[1].winrate) - Number(a[1].winrate));
+
+    const weakest = matchups
+        .filter(([opponentName, matchup]) =>
+            opponentName !== weapon.name &&
+            Number(matchup.fights || 0) > 0 &&
+            Number(matchup.winrate) < 50
+        )
+        .sort((a, b) => Number(a[1].winrate) - Number(b[1].winrate));
+
+    return {
+        averageIP: totalIPFights > 0 ? totalIP / totalIPFights : null,
+        aggregatedGear,
+        strongest,
+        weakest
+    };
+}
+
+function renderWeaponMatchupList(entries, weaponName) {
+    if (!entries.length) {
+        return '<p class="overview-empty">No qualifying matchups in this dataset.</p>';
+    }
+
+    return entries.map(([opponentName, matchup]) => {
+        const opponentImage =
+            currentMatrix.gearImages?.MainHand?.[opponentName] || "";
+        const winrate = Number(matchup.winrate || 0);
+
+        return `
+            <button class="overview-matchup" type="button"
+                    data-weapon="${escapeHtml(weaponName)}"
+                    data-opponent="${escapeHtml(opponentName)}"
+                    title="Open ${escapeHtml(weaponName)} vs ${escapeHtml(opponentName)} details">
+                <img src="${escapeHtml(opponentImage)}"
+                     alt="" loading="lazy">
+                <span class="overview-matchup-name">${escapeHtml(opponentName)}</span>
+                <span class="overview-matchup-result ${winrate >= 50 ? "good" : "bad"}">
+                    ${winrate.toFixed(2)}%
+                </span>
+                <span class="overview-matchup-fights">
+                    ${formatNumber(matchup.fights)} fights
+                </span>
+            </button>
+        `;
+    }).join("");
+}
+
+function showWeaponOverview(weaponName) {
+    if (!currentMatrix) return;
+
+    const weapon = currentMatrix.weapons?.[weaponName];
+    if (!weapon) return;
+
+    const overview = calculateWeaponOverview(weapon);
+    const weaponImage = getWeaponImage(currentMatrix, weapon);
+    const overall = weapon.overall || {};
+
+    const html = `
+        <div class="weapon-overview-header">
+            <img src="${escapeHtml(weaponImage)}"
+                 alt="${escapeHtml(weaponName)}">
+            <div class="weapon-overview-heading">
+                <h2>${escapeHtml(weaponName)}</h2>
+                <span>Weapon overview</span>
+            </div>
+        </div>
+
+        <div class="weapon-overview-stats">
+            <div class="overview-stat">
+                <span>Overall winrate</span>
+                <strong class="${Number(overall.winrate || 0) >= 50 ? "good" : "bad"}">
+                    ${formatNumber(overall.winrate)}%
+                </strong>
+            </div>
+            <div class="overview-stat">
+                <span>Pickrate</span>
+                <strong>${formatNumber(overall.pickrate)}%</strong>
+            </div>
+            <div class="overview-stat">
+                <span>Average IP</span>
+                <strong>${overview.averageIP === null
+                    ? "N/A" : formatNumber(overview.averageIP)}</strong>
+            </div>
+            <div class="overview-stat">
+                <span>Total fights</span>
+                <strong>${formatNumber(overall.fights)}</strong>
+            </div>
+        </div>
+
+        <div class="weapon-overview-grid">
+            <section class="overview-section overview-equipment">
+                <h3>Most used equipment</h3>
+                ${renderGear(
+                    { gearUses: overview.aggregatedGear },
+                    currentMatrix.gearImages || {}
+                )}
+            </section>
+
+            <section class="overview-section">
+                <h3>Strongest matchups <span>(over 50% WR)</span></h3>
+                <div class="overview-matchup-list">
+                    ${renderWeaponMatchupList(overview.strongest, weaponName)}
+                </div>
+            </section>
+
+            <section class="overview-section">
+                <h3>Weakest matchups <span>(under 50% WR)</span></h3>
+                <div class="overview-matchup-list">
+                    ${renderWeaponMatchupList(overview.weakest, weaponName)}
+                </div>
+            </section>
+        </div>
+    `;
+
+    document.getElementById("weaponOverviewContent").innerHTML = html;
+    document.getElementById("weaponOverview").hidden = false;
 }
 
 // --------------------------------------------------
@@ -327,9 +411,7 @@ function renderMatrix(data) {
 // --------------------------------------------------
 
 function renderTierList(data) {
-
     const container = document.getElementById("tierlist");
-
     if (!container) return;
 
     const weapons = Object.values(data.weapons || {})
@@ -339,176 +421,94 @@ function renderTierList(data) {
             pickrate: Number(weapon.overall?.pickrate ?? 0),
             score: Number(weapon.overall?.[currentMatrixOrder] ?? 0)
         }))
-        .filter(weapon =>
-            Number.isFinite(weapon.score)
-        );
+        .filter(weapon => Number.isFinite(weapon.score));
 
     if (!weapons.length) {
-        container.innerHTML =
-            '<p class="empty">No weapon data available.</p>';
+        container.innerHTML = '<p class="empty">No weapon data available.</p>';
         return;
     }
 
-    // Sort by selected metric.
     weapons.sort((a, b) => b.score - a.score);
 
-    // Initialize tiers.
-    const tiers = {
-        S: [],
-        A: [],
-        B: [],
-        C: [],
-        D: [],
-        E: []
-    };
+    const tiers = { S: [], A: [], B: [], C: [], D: [], E: [] };
 
-    // --------------------------------------------------
-    // S TIER: TOP 3 INCLUDING TIES
-    // --------------------------------------------------
-
-    const sTierCutoff = weapons.length >= 3
-        ? weapons[2].score
-        : null;
-
+    const sTierCutoff = weapons.length >= 3 ? weapons[2].score : null;
     const remaining = [];
 
     for (const weapon of weapons) {
-
-        if (
-            sTierCutoff !== null &&
-            weapon.score >= sTierCutoff
-        ) {
+        if (sTierCutoff !== null && weapon.score >= sTierCutoff) {
             tiers.S.push(weapon);
         } else {
             remaining.push(weapon);
         }
     }
 
-    // --------------------------------------------------
-    // DYNAMIC TIERS: A - E
-    // --------------------------------------------------
-
     if (remaining.length > 0) {
-
         const maxValue = remaining[0].score;
         const minValue = remaining[remaining.length - 1].score;
-
         const range = maxValue - minValue;
-
         const weights = [1, 2, 3, 4, 5];
-
-        const totalWeight = weights.reduce(
-            (sum, value) => sum + value,
-            0
-        );
+        const totalWeight = weights.reduce((sum, value) => sum + value, 0);
 
         if (range === 0) {
-
             tiers.A.push(...remaining);
-
         } else {
-
             const thresholds = [];
-
             let boundary = maxValue;
 
             for (const weight of weights) {
-
                 boundary -= range * weight / totalWeight;
-
                 thresholds.push(boundary);
             }
 
             for (const weapon of remaining) {
-
                 const score = weapon.score;
 
-                if (score >= thresholds[0]) {
-                    tiers.A.push(weapon);
-                } else if (score >= thresholds[1]) {
-                    tiers.B.push(weapon);
-                } else if (score >= thresholds[2]) {
-                    tiers.C.push(weapon);
-                } else if (score >= thresholds[3]) {
-                    tiers.D.push(weapon);
-                } else {
-                    tiers.E.push(weapon);
-                }
+                if (score >= thresholds[0]) tiers.A.push(weapon);
+                else if (score >= thresholds[1]) tiers.B.push(weapon);
+                else if (score >= thresholds[2]) tiers.C.push(weapon);
+                else if (score >= thresholds[3]) tiers.D.push(weapon);
+                else tiers.E.push(weapon);
             }
         }
     }
 
-    // --------------------------------------------------
-    // RENDER TIER LIST
-    // --------------------------------------------------
-
     let html = "";
 
     for (const tier of TIER_ORDER) {
-
         const tierWeapons = tiers[tier];
 
         html += `
             <div class="tier-row tier-${tier.toLowerCase()}">
-
-                <div class="tier-label">
-                    ${tier}
-                </div>
-
+                <div class="tier-label">${tier}</div>
                 <div class="tier-weapons">
         `;
 
         if (tierWeapons.length === 0) {
-
-            html += `
-                <span class="tier-empty">-</span>
-            `;
-
+            html += '<span class="tier-empty">-</span>';
         } else {
-
             for (const weapon of tierWeapons) {
-
                 const weaponImage = getWeaponImage(data, weapon);
 
                 html += `
-                    <div
-                        class="tier-weapon"
-                        title="${escapeHtml(weapon.name)}"
-                    >
-
-                        <img
-                            src="${escapeHtml(weaponImage)}"
-                            alt="${escapeHtml(weapon.name)}"
-                            loading="lazy"
-                        >
-
-                        <span class="tier-weapon-name">
-                            ${escapeHtml(weapon.name)}
-                        </span>
-
+                    <div class="tier-weapon" title="${escapeHtml(weapon.name)}">
+                        <img src="${escapeHtml(weaponImage)}"
+                             alt="${escapeHtml(weapon.name)}" loading="lazy">
+                        <span class="tier-weapon-name">${escapeHtml(weapon.name)}</span>
                         <div class="tier-weapon-stats">
-
                             <span class="tier-weapon-winrate ${
                                 weapon.winrate >= 50 ? "good" : "bad"
-                            }">
-                                Winrate: ${weapon.winrate.toFixed(2)}%
-                            </span>
-
+                            }">Winrate: ${weapon.winrate.toFixed(2)}%</span>
                             <span class="tier-weapon-pickrate">
                                 Pickrate: ${weapon.pickrate.toFixed(2)}%
                             </span>
-
                         </div>
-
                     </div>
                 `;
             }
         }
 
-        html += `
-                </div>
-            </div>
-        `;
+        html += "</div></div>";
     }
 
     container.innerHTML = html;
@@ -519,7 +519,6 @@ function renderTierList(data) {
 // --------------------------------------------------
 
 function setMatrixOrder(metric) {
-
     currentMatrixOrder = metric;
 
     if (currentMatrix) {
@@ -529,14 +528,8 @@ function setMatrixOrder(metric) {
 }
 
 function setViewMode(mode) {
-
-    const matrixView = document.getElementById("matrixView");
-
-    const tierlistView = document.getElementById("tierlistView");
-
-    matrixView.hidden = mode !== "matrix";
-
-    tierlistView.hidden = mode !== "tierlist";
+    document.getElementById("matrixView").hidden = mode !== "matrix";
+    document.getElementById("tierlistView").hidden = mode !== "tierlist";
 }
 
 // --------------------------------------------------
@@ -544,75 +537,49 @@ function setViewMode(mode) {
 // --------------------------------------------------
 
 function showMatchup(weaponName, opponentName) {
-
     if (!currentMatrix) return;
 
     const weapon = currentMatrix.weapons?.[weaponName];
-
     const matchup = weapon?.matchups?.[opponentName];
 
     if (!weapon || !matchup) return;
 
     const winrate = Number(matchup.winrate || 0);
-
     const weaponImage = getWeaponImage(currentMatrix, weapon);
 
     const html = `
-
         <div class="matchup-title">
-
-            <img
-                src="${escapeHtml(weaponImage)}"
-                alt=""
-            >
-
+            <img src="${escapeHtml(weaponImage)}" alt="">
             <div>
                 <strong>${escapeHtml(weaponName)}</strong>
                 <span>vs ${escapeHtml(opponentName)}</span>
             </div>
-
         </div>
 
         <div class="detail-stats">
-
             <div class="detail-stat">
-                <span>Winrate</span>
-                <strong>${winrate.toFixed(2)}%</strong>
+                <span>Winrate</span><strong>${winrate.toFixed(2)}%</strong>
             </div>
-
             <div class="detail-stat">
-                <span>Fights</span>
-                <strong>${formatNumber(matchup.fights)}</strong>
+                <span>Fights</span><strong>${formatNumber(matchup.fights)}</strong>
             </div>
-
             <div class="detail-stat">
-                <span>Wins</span>
-                <strong>${formatNumber(matchup.wins)}</strong>
+                <span>Wins</span><strong>${formatNumber(matchup.wins)}</strong>
             </div>
-
             <div class="detail-stat">
-                <span>Losses</span>
-                <strong>${formatNumber(matchup.losses)}</strong>
+                <span>Losses</span><strong>${formatNumber(matchup.losses)}</strong>
             </div>
-
             <div class="detail-stat">
-                <span>Average IP</span>
-                <strong>${formatNumber(matchup.killerAvgIP)}</strong>
+                <span>Average IP</span><strong>${formatNumber(matchup.killerAvgIP)}</strong>
             </div>
-
             <div class="detail-stat">
-                <span>Opponent average IP</span>
-                <strong>${formatNumber(matchup.victimAvgIP)}</strong>
+                <span>Opponent average IP</span><strong>${formatNumber(matchup.victimAvgIP)}</strong>
             </div>
-
         </div>
 
         <div class="gear-section">
-
             <h3>Commonly used equipment</h3>
-
             ${renderGear(matchup, currentMatrix.gearImages || {})}
-
         </div>
     `;
 
@@ -624,62 +591,36 @@ function showMatchup(weaponName, opponentName) {
 // --------------------------------------------------
 
 function renderGear(matchup, matrixGearImages = {}) {
-
     const gearUses = matchup.gearUses || {};
-
-    // All item images are stored once at the matrix root level.
     const gearImages = matrixGearImages || {};
-
     const TOP_ITEMS = 3;
 
     let html = "";
 
     for (const slot of SLOT_ORDER) {
-
         const items = gearUses[slot];
 
-        if (!items || Object.keys(items).length === 0) {
-            continue;
-        }
+        if (!items || Object.keys(items).length === 0) continue;
 
-        // Sort by usage count and keep only the top 3.
         const sortedItems = Object.entries(items)
             .sort((a, b) => Number(b[1]) - Number(a[1]))
             .slice(0, TOP_ITEMS);
 
         html += `
             <div class="gear-slot">
-
-                <div class="gear-slot-title">
-                    ${escapeHtml(slot)}
-                </div>
+                <div class="gear-slot-title">${escapeHtml(slot)}</div>
         `;
 
         for (const [itemName, count] of sortedItems) {
-
             const image = gearImages[slot]?.[itemName] || "";
 
             html += `
                 <div class="gear-item">
-
-                    <img
-                        src="${escapeHtml(image)}"
-                        alt=""
-                        loading="lazy"
-                    >
-
+                    <img src="${escapeHtml(image)}" alt="" loading="lazy">
                     <div class="gear-info">
-
-                        <div class="gear-name">
-                            ${escapeHtml(itemName)}
-                        </div>
-
-                        <div class="gear-count">
-                            Used ${formatNumber(count)} times
-                        </div>
-
+                        <div class="gear-name">${escapeHtml(itemName)}</div>
+                        <div class="gear-count">Used ${formatNumber(count)} times</div>
                     </div>
-
                 </div>
             `;
         }
@@ -688,9 +629,7 @@ function renderGear(matchup, matrixGearImages = {}) {
     }
 
     return html || `
-        <div class="details-placeholder">
-            No equipment statistics available.
-        </div>
+        <div class="details-placeholder">No equipment statistics available.</div>
     `;
 }
 
@@ -699,49 +638,52 @@ function renderGear(matchup, matrixGearImages = {}) {
 // --------------------------------------------------
 
 document.addEventListener("DOMContentLoaded", () => {
-
-    // Automatically reload when filters change.
-    const filterIds = [
-        "server",
-        "fightType",
-        "minIP",
-        "maxIPDiff"
-    ];
+    const filterIds = ["server", "fightType", "minIP", "maxIPDiff"];
 
     filterIds.forEach(id => {
-        document.getElementById(id)
-            .addEventListener("change", applyFilters);
+        document.getElementById(id).addEventListener("change", applyFilters);
     });
 
-    // Automatically update sorting and tier list.
     document.getElementById("matrixOrderBy")
-        .addEventListener("change", event => {
-            setMatrixOrder(event.target.value);
-        });
+        .addEventListener("change", event => setMatrixOrder(event.target.value));
 
-    // Switch between matrix and tier list.
     document.getElementById("viewMode")
-        .addEventListener("change", event => {
-            setViewMode(event.target.value);
-        });
+        .addEventListener("change", event => setViewMode(event.target.value));
 
-    // Matrix matchup clicks.
-    document.getElementById("matrixTable")
+    document.getElementById("matrixTable").addEventListener("click", event => {
+        const matchupButton = event.target.closest(
+            "button[data-weapon][data-opponent]"
+        );
+
+        if (matchupButton) {
+            showMatchup(
+                matchupButton.dataset.weapon,
+                matchupButton.dataset.opponent
+            );
+            return;
+        }
+
+        const weaponButton = event.target.closest("button[data-select-weapon]");
+
+        if (weaponButton) {
+            showWeaponOverview(weaponButton.dataset.selectWeapon);
+        }
+    });
+
+    document.getElementById("weaponOverviewContent")
         .addEventListener("click", event => {
-
-            const button = event.target.closest(
+            const matchupButton = event.target.closest(
                 "button[data-weapon][data-opponent]"
             );
 
-            if (!button) return;
+            if (!matchupButton) return;
 
             showMatchup(
-                button.dataset.weapon,
-                button.dataset.opponent
+                matchupButton.dataset.weapon,
+                matchupButton.dataset.opponent
             );
         });
 
     setViewMode("matrix");
-
     applyFilters();
 });
