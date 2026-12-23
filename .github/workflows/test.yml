@@ -1,0 +1,19 @@
+name: Schedule Test
+
+on:
+  schedule:
+    - cron: '* * * * *'
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Test scheduled execution
+        run: |
+          echo "Schedule workflow triggered successfully!"
+          echo "Current UTC time:"
+          date -u
+          echo "Event: ${{ github.event_name }}"
+          echo "Commit: ${{ github.sha }}"
