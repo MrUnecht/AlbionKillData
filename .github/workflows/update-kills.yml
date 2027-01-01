@@ -8,13 +8,13 @@ permissions:
   contents: write
 
 concurrency:
-  group: albion-kill-data
+  group: albion-matrix-data
   cancel-in-progress: false
 
 jobs:
   update-kills:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 360
 
     steps:
       - name: Checkout repository
@@ -30,24 +30,26 @@ jobs:
           python -m pip install --upgrade pip
           pip install requests
 
-      # Collect kills into today's kills.YYYY-MM-DD.json file.
-      - name: Collect daily kill data
+      # Collect today's kills, process eligible older files, and mark them done.
+      - name: Collect kills and generate matrices
         run: |
           python -c "from scripts.kill_collector import collect_all_servers; collect_all_servers()"
+          python -c "from scripts.matrix_generator import generate_matrices; generate_matrices()"
 
-      # Only commit daily kill JSON files.
-      - name: Commit and push kill data
+      # Commit both updated daily kill files and raw matrix files.
+      - name: Commit and push kill and matrix data
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
           git add -- 'Data/KillData/kills.*.json'
+          git add -- 'Data/Matrix/matrix.*.json'
 
           if ! git diff --cached --quiet; then
-            git commit -m "Update Albion daily kill data"
+            git commit -m "Update Albion kill and matrix data"
             git push
           else
-            echo "No kill data changes."
+            echo "No kill or matrix data changes."
           fi
 
       - name: Show execution information
@@ -56,3 +58,4 @@ jobs:
           echo "UTC time: $(date -u '+%Y-%m-%d %H:%M:%S')"
           echo "Daily kill files:"
           find Data/KillData -maxdepth 1 -name 'kills.*.json' -print
+          echo "Matrix files: $(find Data/Matrix -maxdepth 1 -name 'matrix.*.json' | wc -l)"

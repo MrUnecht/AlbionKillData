@@ -15,7 +15,7 @@ from pathlib import Path
 BASE_DIR = Path(__file__).resolve().parent.parent
 
 DASHBOARD_DIR = BASE_DIR / "dashboard"
-DATA_DIR = BASE_DIR / "Data" / "Matrix"
+DATA_DIR = BASE_DIR / "Data" / "FinalizedMatrix"
 SITE_DIR = BASE_DIR / "site"
 
 HOST = "127.0.0.1"

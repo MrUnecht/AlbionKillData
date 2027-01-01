@@ -23,7 +23,7 @@ import scripts.kill_collector as kill_collector
 # TEST CONFIGURATION
 # --------------------------------------------------
 
-OUTPUT_DIR = Path(__file__).resolve().parent / "Data" / "Output"
+OUTPUT_DIR = Path(__file__).resolve().parent / "Data" / "KillData"
 
 # Redirect all collector output to the test directory.
 kill_collector.DATA_DIR = OUTPUT_DIR

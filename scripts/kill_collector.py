@@ -623,6 +623,8 @@ def collect_all_servers():
 
         print("\n[COLLECTOR] Saving daily database...")
 
+        database.setdefault("info", {})["matrix"] = False
+
         save_database(
             database_file,
             database

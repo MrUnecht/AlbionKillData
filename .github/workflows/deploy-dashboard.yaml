@@ -36,10 +36,10 @@ jobs:
           python -m pip install --upgrade pip
           pip install requests
 
-      # Build all matrices using the committed daily kill files.
-      - name: Generate matrices
+      # Finalize raw matrix data for dashboard use.
+      - name: Build finalized site matrices
         run: |
-          python -c "from scripts.matrix_builder import build_all_matrices; build_all_matrices()"
+          python -c "from scripts.site_matrix_builder import build_site_matrices; build_site_matrices()"
 
       # Prepare GitHub Pages deployment directory.
       - name: Prepare GitHub Pages site
@@ -50,9 +50,9 @@ jobs:
           cp dashboard/style.css site/style.css
           cp dashboard/dashboard.js site/dashboard.js
 
-          cp Data/Matrix/matrix.*.json site/Data/Matrix/
+          cp Data/FinalizedMatrix/matrix.*.json site/Data/Matrix/
 
-          echo "Generated matrix files:"
+          echo "Finalized matrix files deployed:"
           ls -lh site/Data/Matrix/
 
       - name: Configure GitHub Pages

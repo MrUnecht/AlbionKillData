@@ -1,0 +1,56 @@
+name: Generate Albion Matrices
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: albion-matrix-data
+  cancel-in-progress: false
+
+jobs:
+  generate-matrices:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.10"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install requests
+
+      - name: Generate matrices from unprocessed kill files
+        run: |
+          python -c "from scripts.matrix_generator import generate_matrices; generate_matrices()"
+
+      - name: Commit and push matrix data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add -- 'Data/KillData/kills.*.json'
+          git add -- 'Data/Matrix/matrix.*.json'
+
+          if ! git diff --cached --quiet; then
+            git commit -m "Generate Albion matrices"
+            git push
+          else
+            echo "No kill or matrix data changes."
+          fi
+
+      - name: Show execution information
+        run: |
+          echo "Trigger: $GITHUB_EVENT_NAME"
+          echo "UTC time: $(date -u '+%Y-%m-%d %H:%M:%S')"
+          echo "Daily kill files: $(find Data/KillData -maxdepth 1 -name 'kills.*.json' | wc -l)"
+          echo "Matrix files: $(find Data/Matrix -maxdepth 1 -name 'matrix.*.json' | wc -l)"

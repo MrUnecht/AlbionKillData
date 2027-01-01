@@ -4,7 +4,7 @@ from pathlib import Path
 
 
 TEST_DIR = Path(__file__).resolve().parent
-INPUT_DIR = TEST_DIR / "Data" / "Input"
+INPUT_DIR = TEST_DIR / "Data" / "KillData"
 DATABASE_FILENAME = re.compile(r"^kills\.(\d{4}-\d{2}-\d{2})\.json$")
 
 

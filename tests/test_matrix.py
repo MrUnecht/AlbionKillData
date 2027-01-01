@@ -24,8 +24,8 @@ import scripts.matrix_builder as matrix_builder
 # TEST CONFIGURATION
 # --------------------------------------------------
 
-INPUT_DIR = TEST_DIR / "Data" / "Input"
-OUTPUT_DIR = TEST_DIR / "Data" / "Output"
+INPUT_DIR = TEST_DIR / "Data" / "KillData"
+OUTPUT_DIR = TEST_DIR / "Data" / "Matrix"
 
 # Redirect matrix builder paths to test directories.
 matrix_builder.KILLDATA_DIR = INPUT_DIR

@@ -10,8 +10,8 @@ from collections import defaultdict
 
 TEST_DIR = Path(__file__).resolve().parent
 
-INPUT_FILE = TEST_DIR / "Data" / "Input" / "kills.json"
-OUTPUT_DIR = TEST_DIR / "Data" / "Output"
+INPUT_FILE = TEST_DIR / "Data" / "KillData" / "kills.json"
+OUTPUT_DIR = TEST_DIR / "Data" / "Others"
 
 SERVERS = ("eu", "na", "asia")
 FIGHT_TYPES = ("1vs1", "2vs2", "others")

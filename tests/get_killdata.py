@@ -29,7 +29,7 @@ SERVERS = {
     "asia": "https://gameinfo-sgp.albiononline.com/api/gameinfo",
 }
 
-OUTPUT_DIR = Path(__file__).resolve().parent / "Data" / "Output"
+OUTPUT_DIR = Path(__file__).resolve().parent / "Data" / "Others"
 OUTPUT_FILE = OUTPUT_DIR / "test_killdata.json"
 
 
