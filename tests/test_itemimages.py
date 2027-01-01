@@ -1,5 +1,10 @@
 
+import sys
 import webbrowser
+from pathlib import Path
+
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(PROJECT_ROOT))
 
 from scripts.item_images import get_item_image
 
@@ -9,7 +14,7 @@ from scripts.item_images import get_item_image
 # --------------------------------------------------
 
 test_items = [
-    "T6_MEAL_STEW",
+    "Roasted Whitefog Snapper",
 ]
 
 

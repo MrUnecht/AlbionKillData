@@ -2,7 +2,6 @@ import json
 from pathlib import Path
 
 from scripts.item_images import get_item_image
-from scripts.item_names import get_item_id
 
 
 # --------------------------------------------------
@@ -52,8 +51,7 @@ def add_weapon_images(matrix):
     mainhand_images = gear_images.setdefault("MainHand", {})
 
     for weapon_name in matrix["weapons"]:
-        item_id = get_item_id(weapon_name)
-        image_url = get_image_url(item_id)
+        image_url = get_image_url(weapon_name)
         if image_url:
             mainhand_images[weapon_name] = image_url
 
@@ -124,8 +122,7 @@ def finalize_matrix(matrix):
                 gear_uses[slot] = dict(top_items)
                 root_slot_images = root_gear_images.setdefault(slot, {})
                 for item_name, _uses in top_items:
-                    item_id = get_item_id(item_name)
-                    image_url = get_image_url(item_id)
+                    image_url = get_image_url(item_name)
                     if image_url and item_name not in root_slot_images:
                         root_slot_images[item_name] = image_url
 

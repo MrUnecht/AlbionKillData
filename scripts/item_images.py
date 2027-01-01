@@ -13,6 +13,7 @@ DEFAULT_IMAGE_TIER = 8
 
 IMAGE_QUALITY = 1
 IMAGE_SIZE = 128
+ITEM_ID_PATTERN = re.compile(r"^(?:T\d+_)?[A-Z0-9_]+(?:@\d+)?$")
 
 
 # --------------------------------------------------
@@ -29,7 +30,7 @@ def parse_item_id(item_id):
     POTION_REVIVE      -> (None, POTION_REVIVE)
     """
 
-    if not item_id:
+    if not isinstance(item_id, str) or not item_id:
         return None, None
 
     item_id = item_id.split("@")[0]
@@ -68,7 +69,7 @@ def is_consumable(item_id):
 
 def get_item_image(item_id):
     """
-    Generate Albion Render Service image URL.
+    Generate an Albion Render Service image URL from an item ID or display name.
 
     Weapons and gear:
         Always T8.
@@ -77,6 +78,16 @@ def get_item_image(item_id):
         Use the actual tier from the original item ID.
         Fall back to DEFAULT_IMAGE_TIER if no tier exists.
     """
+
+    if not isinstance(item_id, str) or not item_id:
+        return None
+
+    if not ITEM_ID_PATTERN.fullmatch(item_id):
+        from scripts.item_names import get_item_image_id
+
+        item_id = get_item_image_id(item_id)
+        if not item_id:
+            return None
 
     tier, normalized_id = parse_item_id(item_id)
 

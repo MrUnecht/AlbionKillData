@@ -74,6 +74,7 @@ def load_item_database():
 
     item_names = {}
     item_ids_by_name = {}
+    item_image_ids_by_name = {}
 
     for item in data:
         item_id = item.get("UniqueName")
@@ -101,12 +102,16 @@ def load_item_database():
         # Reverse lookup: display name -> normalized item ID.
         item_ids_by_name.setdefault(display_name, normalized_id)
 
+        # Keep a tiered original ID for item image lookup. Consumable image
+        # tiers matter, while gear and weapon images are promoted to T8 later.
+        item_image_ids_by_name.setdefault(display_name, item_id)
+
     print(f"[ITEMS] Loaded {len(item_names)} normalized item names.")
 
-    return item_names, item_ids_by_name
+    return item_names, item_ids_by_name, item_image_ids_by_name
 
 
-ITEM_NAMES, ITEM_IDS_BY_NAME = load_item_database()
+ITEM_NAMES, ITEM_IDS_BY_NAME, ITEM_IMAGE_IDS_BY_NAME = load_item_database()
 
 
 def normalize_weapon(item_id):
@@ -130,3 +135,11 @@ def get_item_id(item_name):
         return None
 
     return ITEM_IDS_BY_NAME.get(item_name)
+
+
+def get_item_image_id(item_name):
+    """Get a tier-preserving Albion item ID from its display name."""
+    if not item_name:
+        return None
+
+    return ITEM_IMAGE_IDS_BY_NAME.get(item_name)
