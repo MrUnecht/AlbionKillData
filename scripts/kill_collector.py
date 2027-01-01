@@ -58,9 +58,31 @@ def get_database_file():
     return DATA_DIR / f"kills.{current_date}.json"
 
 
-def create_empty_database():
+def get_database_date(file_path):
 
-    return {
+    prefix = "kills."
+    suffix = ".json"
+    filename = file_path.name
+
+    if not filename.startswith(prefix) or not filename.endswith(suffix):
+        raise ValueError(f"Invalid kill database filename: {filename}")
+
+    database_date = filename[len(prefix):-len(suffix)]
+
+    try:
+        return datetime.fromisoformat(database_date).date().isoformat()
+    except ValueError as error:
+        raise ValueError(
+            f"Invalid date in kill database filename: {filename}"
+        ) from error
+
+
+def create_empty_database(database_date=None):
+
+    if database_date is None:
+        database_date = get_current_date()
+
+    database = {
         server: {
             fight_type: []
             for fight_type in FIGHT_TYPES
@@ -68,18 +90,40 @@ def create_empty_database():
         for server in SERVERS
     }
 
+    database["info"] = {
+        "date": database_date,
+        "matrix": False
+    }
+
+    return database
+
 
 def load_database(file_path):
 
+    database_date = get_database_date(file_path)
+
     if not file_path.exists():
         print("[DATABASE] Creating new daily database.")
-        return create_empty_database()
+        return create_empty_database(database_date)
 
     with open(file_path, "r", encoding="utf-8") as file:
         data = json.load(file)
 
     if not isinstance(data, dict):
         raise ValueError("Kill database must contain a JSON object.")
+
+    info = data.get("info")
+    metadata_changed = not isinstance(info, dict)
+    if not isinstance(info, dict):
+        info = {}
+        data["info"] = info
+
+    if info.get("date") != database_date:
+        metadata_changed = True
+    info["date"] = database_date
+    if not isinstance(info.get("matrix"), bool):
+        metadata_changed = True
+        info["matrix"] = False
 
     for server in SERVERS:
 
@@ -100,6 +144,9 @@ def load_database(file_path):
                 raise ValueError(
                     f"Invalid category: {server}/{fight_type}"
                 )
+
+    if metadata_changed:
+        save_database(file_path, data)
 
     return data
 
